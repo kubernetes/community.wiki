@@ -1,5 +1,8 @@
 # Deployment roadmap
 
+Owner:
+Label: https://github.com/kubernetes/kubernetes/labels/area%2Fapp-config-deployment
+
 * [Report lack of rollout progress](https://github.com/kubernetes/kubernetes/issues/14519)
 * Server-side cascading deletion
 * [ConfigMap rollout](https://github.com/kubernetes/kubernetes/issues/22368)
