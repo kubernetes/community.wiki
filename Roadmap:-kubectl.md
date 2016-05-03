@@ -1,6 +1,6 @@
 # kubectl roadmap
 
-Owning team: @kubernetes/kubectl
+Owner: @kubernetes/kubectl
 
 Label: https://github.com/kubernetes/kubernetes/labels/component%2Fkubectl
 
