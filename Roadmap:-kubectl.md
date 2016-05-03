@@ -13,3 +13,4 @@ Label: https://github.com/kubernetes/kubernetes/labels/component%2Fkubectl
 * Fix apply, edit, and validate bugs
 * [Support run and create --edit](https://github.com/kubernetes/kubernetes/issues/18064)
 * [Cleanup kubectl get/describe output](https://github.com/kubernetes/kubernetes/issues/20941)
+* [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
