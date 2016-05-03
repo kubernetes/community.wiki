@@ -6,7 +6,7 @@
 * [Proportional scaling](https://github.com/kubernetes/kubernetes/issues/20754)
 * [Paused cleanup](https://github.com/kubernetes/kubernetes/issues/20966)
 * [Paused scaling](https://github.com/kubernetes/kubernetes/issues/20853)
-* [Infant mortality detection](https://github.com/kubernetes/kubernetes/issues/18568)
+* [Infant-mortality detection](https://github.com/kubernetes/kubernetes/issues/18568)
 * Reconsider defaults
   * [revisionHistoryLimit](https://github.com/kubernetes/kubernetes/issues/23597)
   * [maxUnavailabe](https://github.com/kubernetes/kubernetes/issues/23304)
