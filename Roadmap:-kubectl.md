@@ -8,4 +8,6 @@ Label: https://github.com/kubernetes/kubernetes/labels/component%2Fkubectl
 * [Simplify support for multiple files](https://github.com/kubernetes/kubernetes/issues/24649)
 * [Move functionality to server](https://github.com/kubernetes/kubernetes/issues/12143)
 * [Imperative "set" commands](https://github.com/kubernetes/kubernetes/issues/21648)
-* Fix apply and edit bugs
+* Fix apply, edit, and validate bugs
+* [Support run and create --edit](https://github.com/kubernetes/kubernetes/issues/18064)
+* [Cleanup kubectl get/describe output](https://github.com/kubernetes/kubernetes/issues/20941)
