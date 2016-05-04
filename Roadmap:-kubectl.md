@@ -11,13 +11,22 @@
   * Group kubectl commands [by function](https://github.com/kubernetes/kubernetes/issues/23402#issuecomment-200866975), or list them [in alphabetical order](https://github.com/kubernetes/kubernetes/issues/21585)
 * [Simplify support for multiple files](https://github.com/kubernetes/kubernetes/issues/24649)
 * [Move functionality to server](https://github.com/kubernetes/kubernetes/issues/12143)
-* [Imperative "set" commands](https://github.com/kubernetes/kubernetes/issues/21648)
+* [Imperative `set` commands](https://github.com/kubernetes/kubernetes/issues/21648)
 * Fix apply, edit, and validate bugs
-* [Support run and create --edit](https://github.com/kubernetes/kubernetes/issues/18064)
-* [Cleanup kubectl get/describe output](https://github.com/kubernetes/kubernetes/issues/20941)
+* [Support `run --edit` and `create --edit`](https://github.com/kubernetes/kubernetes/issues/18064)
+* [Cleanup `kubectl get/describe` output](https://github.com/kubernetes/kubernetes/issues/20941)
 * [Move preferences out of kubeconfig](https://github.com/kubernetes/kubernetes/issues/10693)
 * [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
 * kubectl commands aliases
   * [Allow user defined aliases for resources and commands](https://github.com/kubernetes/kubernetes/issues/18023)
   * Suggest or redirect possibly matching kubectl commands
   * `kubectl apropos` to search in kubectl man pages 
+* More `kubectl create <sub-command>`
+* Improve kubectl help messages
+  * Add keywords to help 
+  * List valid resources for each command 
+  * Make short description (that will show in kubectl help) of each command more concrete (most of them are too abstract); use the same language for each command 
+  * Link to docs (kubernetes.io/docs)
+* Improve error messages
+  * [when kubectl doesn’t know what cluster to talk to](https://github.com/kubernetes/kubernetes/issues/24420)
+* [Support `--dry-run` for every mutation](https://github.com/kubernetes/kubernetes/issues/11488)
