@@ -16,3 +16,6 @@ Label: https://github.com/kubernetes/kubernetes/labels/component%2Fkubectl
 * [Cleanup kubectl get/describe output](https://github.com/kubernetes/kubernetes/issues/20941)
 * [Move preferences out of kubeconfig](https://github.com/kubernetes/kubernetes/issues/10693)
 * [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
+* kubectl commands aliases
+  * [Allow user defined aliases for resources and commands](https://github.com/kubernetes/kubernetes/issues/18023)
+  * Suggest or redirect possible matching kubectl commands
