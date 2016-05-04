@@ -2,7 +2,7 @@
 
 **Owner:** @kubernetes/kubectl
 
-**Label:** https://github.com/kubernetes/kubernetes/labels/component%2Fkubectl
+**Label:** [component/kubectl](https://github.com/kubernetes/kubernetes/labels/component%2Fkubectl)
 
 ### Add new commands / subcommands / flags
 * [Simplify support for multiple files](https://github.com/kubernetes/kubernetes/issues/24649)
@@ -33,7 +33,7 @@
   * Link to docs ([kubernetes.io/docs](http://kubernetes.io/docs))
 
 ### Bug fix
-* Fix apply, edit, and validate bugs
+* Fix [apply](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+apply), [edit](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+edit), and [validate](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+validate) bugs
 
 ### Others
 * [Move functionality to server](https://github.com/kubernetes/kubernetes/issues/12143)
