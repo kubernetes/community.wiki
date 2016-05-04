@@ -14,6 +14,9 @@
   * [Allow user defined aliases for resources and commands](https://github.com/kubernetes/kubernetes/issues/18023)
   * Suggest or redirect possibly matching kubectl commands
   * `kubectl apropos` to search in kubectl man pages 
+* Improve `kubectl run`
+  * Make it more obvious what resources can be / will be created (for example, `--depl` to create deployments and `--rc` to create RC)
+  * Make it optional to specify name (auto generate name from image)
 
 ### Improve help / error messages / output 
 * Make kubectl functionality more discoverable
@@ -26,8 +29,8 @@
 * Improve kubectl help messages
   * Add keywords to help 
   * List valid resources for each command 
-  * Make short description (that will show in kubectl help) of each command more concrete (most of them are too abstract); use the same language for each command 
-  * Link to docs (kubernetes.io/docs)
+  * Make short description of each command more concrete; use the same language for each command 
+  * Link to docs ([kubernetes.io/docs](http://kubernetes.io/docs))
 
 ### Bug fix
 * Fix apply, edit, and validate bugs
@@ -36,3 +39,7 @@
 * [Move functionality to server](https://github.com/kubernetes/kubernetes/issues/12143)
 * [Move preferences out of kubeconfig](https://github.com/kubernetes/kubernetes/issues/10693)
 * [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
+* Improve kubectl bash completion 
+  * It's incomplete in some commands now. For example, some commands don't (but should) implement tab completion on objects
+  * `gcloud` should enable kubectl bash completion when installing `kubectl`
+We should also offer a pipe-to-sh solution for installing kubectl, which includes completion (current docs on completion)
