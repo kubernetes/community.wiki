@@ -18,4 +18,5 @@ Label: https://github.com/kubernetes/kubernetes/labels/component%2Fkubectl
 * [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
 * kubectl commands aliases
   * [Allow user defined aliases for resources and commands](https://github.com/kubernetes/kubernetes/issues/18023)
-  * Suggest or redirect possible matching kubectl commands
+  * Suggest or redirect possibly matching kubectl commands
+  * `kubectl apropos` to search in kubectl man pages 
