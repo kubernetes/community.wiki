@@ -31,7 +31,7 @@
 * [Implement `kubectl debug pod/name`] to aggregate logs across cluster components & search / filter 
 * `kubectl rollout` 
   * [Add `kubectl rollout start` to show how to start a rollout](https://github.com/kubernetes/kubernetes/issues/25142)
-  * Add `kubectl rollout status`
+  * [Add `kubectl rollout status`](https://github.com/kubernetes/kubernetes/issues/25235)
 
 ### Improve help / error messages / output 
 * Make kubectl functionality more discoverable
