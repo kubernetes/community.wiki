@@ -12,7 +12,7 @@
 * [Support `--dry-run` for every mutation](https://github.com/kubernetes/kubernetes/issues/11488)
 * kubectl commands aliases
   * [Allow user defined aliases for resources and commands](https://github.com/kubernetes/kubernetes/issues/18023)
-  * Suggest or redirect possibly matching kubectl commands
+  * [Suggest possibly matching kubectl commands](https://github.com/kubernetes/kubernetes/issues/25180)
   * `kubectl apropos` to search in kubectl man pages 
 * Improve `kubectl run`
   * Make generated objects more discoverable (e.g. suggest the user to do `kubectl get all` to see what's generated) 
