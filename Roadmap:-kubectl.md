@@ -43,6 +43,7 @@
   * Improve jsonpath / gotemplate error messages (it's tricky to get the path just right)
 * [Cleanup `kubectl get/describe` output](https://github.com/kubernetes/kubernetes/issues/20941)
 * Improve kubectl help messages
+  * [Print "Usage" at the bottom](https://github.com/kubernetes/kubernetes/issues/7496)
   * Add keywords to help 
   * List valid resources for each command 
   * Make short description of each command more concrete; use the same language for each command 
