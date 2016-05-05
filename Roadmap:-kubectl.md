@@ -55,7 +55,7 @@
 ### Installation / Release
 * `gcloud` should enable kubectl bash completion when installing `kubectl`
 * We should also offer a pipe-to-sh solution for installing `kubectl`, which includes completion
-* [Static build of kubectl for containers](https://github.com/kubernetes/kubernetes/issues/23708) - [we have the it but it's not part of the release](https://github.com/kubernetes/kubernetes/tree/master/examples/kubectl-container)
+* [Static build of kubectl for containers](https://github.com/kubernetes/kubernetes/issues/23708) ([we have the it](https://github.com/kubernetes/kubernetes/tree/master/examples/kubectl-container), but it's not part of the release)
 
 ### Others
 * [Move functionality to server](https://github.com/kubernetes/kubernetes/issues/12143)
