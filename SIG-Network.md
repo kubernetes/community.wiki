@@ -5,7 +5,7 @@ The SIG meets Thursdays @ 14:00 Pacific Time every week or every other week.  Fo
 Follow-up notes with action items from the meeting are typically posted to the [Google Group](https://groups.google.com/forum/#!forum/kubernetes-sig-network) soon after the meeting is done.
 
 ### Where ###
-[With Zoom.](https://zoom.us/j/5806599998)
+[With Zoom](https://zoom.us/j/5806599998), using meeting ID `5806599998`.
 
 ## Google Group ##
 Most discussion happens [on the Google Group](https://groups.google.com/forum/#!forum/kubernetes-sig-network) and the weekly meetings help more quickly resolve issues that come up in PRs or on the group.
