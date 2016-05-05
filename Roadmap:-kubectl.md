@@ -65,4 +65,4 @@
   * Default `--record`, `--save-config`, etc.
 * Improve kubectl bash completion 
   * It's incomplete in some commands now. For example, some commands don't (but should) implement tab completion on objects
-* [Static build of kubectl for containers](https://github.com/kubernetes/kubernetes/issues/23708)
+* [Static build of kubectl for containers](https://github.com/kubernetes/kubernetes/issues/23708) - [we have the it but it's not part of the release](https://github.com/kubernetes/kubernetes/tree/master/examples/kubectl-container)
