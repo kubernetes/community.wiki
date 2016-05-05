@@ -19,7 +19,7 @@
   * Make it optional to specify name (auto generate name from image)
 * [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
   * Implement `kubectl config list-contexts` to have an option list the available cluster names to switch
-  
+* Create commands/flags for common get + template patterns (e.g. getting service IP address)
 
 ### Improve help / error messages / output 
 * Make kubectl functionality more discoverable
