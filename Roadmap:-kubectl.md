@@ -8,7 +8,7 @@
 * [Simplify support for multiple files](https://github.com/kubernetes/kubernetes/issues/24649)
 * [Imperative `set` commands](https://github.com/kubernetes/kubernetes/issues/21648)
 * [Support `run --edit` and `create --edit`](https://github.com/kubernetes/kubernetes/issues/18064)
-* More `kubectl create <sub-command>`
+* More `kubectl create <sub-command>` ([original issue](https://github.com/kubernetes/kubernetes/issues/10495))
 * [Support `--dry-run` for every mutation](https://github.com/kubernetes/kubernetes/issues/11488)
 * kubectl commands aliases
   * [Allow user defined aliases for resources and commands](https://github.com/kubernetes/kubernetes/issues/18023)
