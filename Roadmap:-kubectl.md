@@ -15,7 +15,7 @@
   * Suggest or redirect possibly matching kubectl commands
   * `kubectl apropos` to search in kubectl man pages 
 * Improve `kubectl run`
-  * Make it more obvious what resources can be / will be created (for example, `--depl` to create deployments and `--rc` to create RC)
+  * Make generated objects more discoverable (e.g. suggest the user to do `kubectl get all` to see what's generated) 
   * Make it optional to specify name (auto generate name from image)
 
 ### Improve help / error messages / output 
@@ -35,11 +35,13 @@
 ### Bug fix
 * Fix [apply](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+apply), [edit](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+edit), and [validate](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+validate) bugs
 
+### Installation
+  * `gcloud` should enable kubectl bash completion when installing `kubectl`
+  * We should also offer a pipe-to-sh solution for installing `kubectl`, which includes completion
+
 ### Others
 * [Move functionality to server](https://github.com/kubernetes/kubernetes/issues/12143)
 * [Move preferences out of kubeconfig](https://github.com/kubernetes/kubernetes/issues/10693)
 * [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
 * Improve kubectl bash completion 
   * It's incomplete in some commands now. For example, some commands don't (but should) implement tab completion on objects
-  * `gcloud` should enable kubectl bash completion when installing `kubectl`
-We should also offer a pipe-to-sh solution for installing kubectl, which includes completion (current docs on completion)
