@@ -6,6 +6,11 @@
 
 ### Add new commands / subcommands / flags
 * [Simplify support for multiple files](https://github.com/kubernetes/kubernetes/issues/24649)
+  * [Recursive directory traversal](https://github.com/kubernetes/kubernetes/issues/19767)
+  * Manifest that can specify multiple files / http(s) URLs
+  * [Default manifest manifest](https://github.com/kubernetes/kubernetes/issues/3268) (aka Dockerfile or Makefile)
+  * Unpack archive (tgz, zip) and then invoke “-f” on that directory
+  * URL shortening via default URL prefix
 * [Imperative `set` commands](https://github.com/kubernetes/kubernetes/issues/21648)
 * [Support `run --edit` and `create --edit`](https://github.com/kubernetes/kubernetes/issues/18064)
 * More `kubectl create <sub-command>` ([original issue](https://github.com/kubernetes/kubernetes/issues/10495))
