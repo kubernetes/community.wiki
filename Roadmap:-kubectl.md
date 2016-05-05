@@ -33,6 +33,9 @@
   * Link to docs ([kubernetes.io/docs](http://kubernetes.io/docs))
   * Move [kubectl description in overview doc](http://kubernetes.io/docs/user-guide/kubectl-overview/#operations) into kubectl help
   * Move [kubectl common operations in overview doc](http://kubernetes.io/docs/user-guide/kubectl-overview/#examples-common-operations) into kubectl help (examples)
+* Define canonical format for commands
+  * Suggest the format when commands do not conform (e.g. `kubectl delete service/name-1 service/name-2` could be `kubectl delete service name-1,name-2`)
+  * Suggest resource type when not provide (e.g. `kubectl get my-pod-name` should suggest running `kubectl get pod/my-pod-name`)
 
 ### Bug fix
 * Fix [apply](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+apply), [edit](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+edit), and [validate](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+validate) bugs
