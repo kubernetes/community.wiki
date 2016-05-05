@@ -52,9 +52,10 @@
 ### Bug fix
 * Fix [apply](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+apply), [edit](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+edit), and [validate](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+validate) bugs
 
-### Installation
-  * `gcloud` should enable kubectl bash completion when installing `kubectl`
-  * We should also offer a pipe-to-sh solution for installing `kubectl`, which includes completion
+### Installation / Release
+* `gcloud` should enable kubectl bash completion when installing `kubectl`
+* We should also offer a pipe-to-sh solution for installing `kubectl`, which includes completion
+* [Static build of kubectl for containers](https://github.com/kubernetes/kubernetes/issues/23708) - [we have the it but it's not part of the release](https://github.com/kubernetes/kubernetes/tree/master/examples/kubectl-container)
 
 ### Others
 * [Move functionality to server](https://github.com/kubernetes/kubernetes/issues/12143)
@@ -65,4 +66,3 @@
   * Default `--record`, `--save-config`, etc.
 * Improve kubectl bash completion 
   * It's incomplete in some commands now. For example, some commands don't (but should) implement tab completion on objects
-* [Static build of kubectl for containers](https://github.com/kubernetes/kubernetes/issues/23708) - [we have the it but it's not part of the release](https://github.com/kubernetes/kubernetes/tree/master/examples/kubectl-container)
