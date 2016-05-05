@@ -31,6 +31,8 @@
   * List valid resources for each command 
   * Make short description of each command more concrete; use the same language for each command 
   * Link to docs ([kubernetes.io/docs](http://kubernetes.io/docs))
+  * Move [kubectl description in overview doc](http://kubernetes.io/docs/user-guide/kubectl-overview/#operations) into kubectl help
+  * Move [kubectl common operations in overview doc](http://kubernetes.io/docs/user-guide/kubectl-overview/#examples-common-operations) into kubectl help (examples)
 
 ### Bug fix
 * Fix [apply](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+apply), [edit](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+edit), and [validate](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+validate) bugs
