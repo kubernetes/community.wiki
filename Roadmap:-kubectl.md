@@ -28,6 +28,9 @@
 * `kubectl sh`, an interactive shell that lists pods/containers to choose from, and then spawn a shell (default `/bin/sh`) into that container (a shortcut for `exec`ing into a container for debugging)
 * [Implement `kubectl cp`](https://github.com/kubernetes/kubernetes/issues/13776) to copy files between containers and local for debugging
 * [Implement `kubectl debug pod/name`] to aggregate logs across cluster components & search / filter 
+* `kubectl rollout` 
+  * [Add `kubectl rollout start` to show how to start a rollout](https://github.com/kubernetes/kubernetes/issues/25142)
+  * Add `kubectl rollout status`
 
 ### Improve help / error messages / output 
 * Make kubectl functionality more discoverable
