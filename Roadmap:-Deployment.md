@@ -2,10 +2,10 @@
 
 Owner: @kubernetes/deployment
 
-Label: https://github.com/kubernetes/kubernetes/labels/area%2Fapp-config-deployment
+Label: [area/app-config-deployment](https://github.com/kubernetes/kubernetes/labels/area%2Fapp-config-deployment)
 
 * [Report lack of rollout progress](https://github.com/kubernetes/kubernetes/issues/14519)
-* Server-side cascading deletion
+* [Server-side cascading deletion](https://github.com/kubernetes/kubernetes/issues/19054)
 * [ConfigMap rollout](https://github.com/kubernetes/kubernetes/issues/22368)
 * [Proportional scaling](https://github.com/kubernetes/kubernetes/issues/20754)
 * [Paused cleanup](https://github.com/kubernetes/kubernetes/issues/20966)
