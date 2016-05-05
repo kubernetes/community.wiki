@@ -26,7 +26,8 @@
   * Implement `kubectl config list-contexts` to have an option list the available cluster names to switch
 * Create commands/flags for common get + template patterns (e.g. getting service IP address)
 * `kubectl sh`, an interactive shell that lists pods/containers to choose from, and then spawn a shell (default `/bin/sh`) into that container (a shortcut for `exec`ing into a container for debugging)
-* [Implement `kubectl cp`](https://github.com/kubernetes/kubernetes/issues/13776) to copy files between containers and local for debugging 
+* [Implement `kubectl cp`](https://github.com/kubernetes/kubernetes/issues/13776) to copy files between containers and local for debugging
+* [Implement `kubectl debug pod/name`] to aggregate logs across cluster components & search / filter 
 
 ### Improve help / error messages / output 
 * Make kubectl functionality more discoverable
