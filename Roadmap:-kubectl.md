@@ -42,6 +42,7 @@
   * Group kubectl commands [by function](https://github.com/kubernetes/kubernetes/issues/23402#issuecomment-200866975), or list them [in alphabetical order](https://github.com/kubernetes/kubernetes/issues/21585)
   * Improve jsonpath / gotemplate error messages (it's tricky to get the path just right)
 * [Cleanup `kubectl get/describe` output](https://github.com/kubernetes/kubernetes/issues/20941)
+  * [Clarify kubectl get/describe service output](https://github.com/kubernetes/kubernetes/issues/22702)
 * Improve kubectl help messages
   * [Print "Usage" at the bottom](https://github.com/kubernetes/kubernetes/issues/7496)
   * Add keywords to help 
@@ -66,6 +67,7 @@
 
 ### Others
 * [Move functionality to server](https://github.com/kubernetes/kubernetes/issues/12143)
+* [Eliminate round-trip conversion of API objects in kubectl](https://github.com/kubernetes/kubernetes/issues/3955)
 * [Move preferences out of kubeconfig](https://github.com/kubernetes/kubernetes/issues/10693)
   * Enable/disable explanatory mode (see [kploy output](http://kubernetes.sh/kploy/))
   * Permanently disable warnings once displayed
@@ -73,6 +75,6 @@
   * Default `--record`, `--save-config`, etc.
 * Improve kubectl bash completion 
   * It's incomplete in some commands now. For example, some commands don't (but should) implement tab completion on objects
-
+* ["kubectl-only Ubernetes": enabe kubectl to target any one of many clusters](https://github.com/kubernetes/kubernetes/issues/23492)
 
 **Source:** [kubectl brainstorm](https://docs.google.com/document/d/1tPrTL5Fi8BjlIK_XwNz-W260ll2ZYflrdbtnwE1PQoE/edit?pli=1#)
