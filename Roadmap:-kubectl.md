@@ -52,5 +52,9 @@
 ### Others
 * [Move functionality to server](https://github.com/kubernetes/kubernetes/issues/12143)
 * [Move preferences out of kubeconfig](https://github.com/kubernetes/kubernetes/issues/10693)
+  * Enable/disable explanatory mode (see [kploy output](http://kubernetes.sh/kploy/))
+  * Permanently disable warnings once displayed
+  * Default labels as columns
+  * Default `--record`, `--save-config`, etc.
 * Improve kubectl bash completion 
   * It's incomplete in some commands now. For example, some commands don't (but should) implement tab completion on objects
