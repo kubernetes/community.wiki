@@ -26,6 +26,7 @@
   * Implement `kubectl config list-contexts` to have an option list the available cluster names to switch
 * Create commands/flags for common get + template patterns (e.g. getting service IP address)
 * `kubectl sh`, an interactive shell that lists pods/containers to choose from, and then spawn a shell (default `/bin/sh`) into that container (a shortcut for `exec`ing into a container for debugging)
+* [Implement `kubectl cp`](https://github.com/kubernetes/kubernetes/issues/13776) to copy files between containers and local for debugging 
 
 ### Improve help / error messages / output 
 * Make kubectl functionality more discoverable
@@ -64,3 +65,4 @@
   * Default `--record`, `--save-config`, etc.
 * Improve kubectl bash completion 
   * It's incomplete in some commands now. For example, some commands don't (but should) implement tab completion on objects
+* [Static build of kubectl for containers](https://github.com/kubernetes/kubernetes/issues/23708)
