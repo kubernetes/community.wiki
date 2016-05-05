@@ -20,6 +20,7 @@
 * [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
   * Implement `kubectl config list-contexts` to have an option list the available cluster names to switch
 * Create commands/flags for common get + template patterns (e.g. getting service IP address)
+* `kubectl sh`, an interactive shell that lists pods/containers to choose from, and then spawn a shell (default `/bin/sh`) into that container (a shortcut for `exec`ing into a container for debugging)
 
 ### Improve help / error messages / output 
 * Make kubectl functionality more discoverable
