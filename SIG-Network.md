@@ -1,6 +1,6 @@
 ## Meetings ##
 ### When ###
-The SIG meets Thursdays @ 14:00 Pacific Time every week or every other week.  For up-to-date information on when meetings will be held, please refer to [the SIG calendar](https://calendar.google.com/calendar/embed?src=ODhmZTFsM3FmbjJiNnIxMWs4dW01YW03NmNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
+The SIG meets `Thursdays @ 14:00 Pacific Time` every week or every other week.  For up-to-date information on when meetings will be held, please refer to [the SIG calendar](https://calendar.google.com/calendar/embed?src=ODhmZTFsM3FmbjJiNnIxMWs4dW01YW03NmNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
 
 Follow-up notes with action items from the meeting are typically posted to the [Google Group](https://groups.google.com/forum/#!forum/kubernetes-sig-network) soon after the meeting is done.
 
