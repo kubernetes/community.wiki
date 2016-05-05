@@ -22,6 +22,7 @@
 * Improve `kubectl run`
   * Make generated objects more discoverable (e.g. suggest the user to do `kubectl get all` to see what's generated) 
   * Make it optional to specify name (auto generate name from image)
+  * [Make `kubectl run --restart=Never` creates Pods (instead of Jobs)](https://github.com/kubernetes/kubernetes/issues/24533)
 * [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
   * Implement `kubectl config list-contexts` to have an option list the available cluster names to switch
 * Create commands/flags for common get + template patterns (e.g. getting service IP address)
