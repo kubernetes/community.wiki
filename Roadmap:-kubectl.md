@@ -17,6 +17,9 @@
 * Improve `kubectl run`
   * Make generated objects more discoverable (e.g. suggest the user to do `kubectl get all` to see what's generated) 
   * Make it optional to specify name (auto generate name from image)
+* [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
+  * Implement `kubectl config list-contexts` to have an option list the available cluster names to switch
+  
 
 ### Improve help / error messages / output 
 * Make kubectl functionality more discoverable
@@ -25,6 +28,7 @@
   * Improve error messages
     * [when kubectl doesn’t know what cluster to talk to](https://github.com/kubernetes/kubernetes/issues/24420)
   * Group kubectl commands [by function](https://github.com/kubernetes/kubernetes/issues/23402#issuecomment-200866975), or list them [in alphabetical order](https://github.com/kubernetes/kubernetes/issues/21585)
+  * Improve jsonpath / gotemplate error messages (it's tricky to get the path just right)
 * [Cleanup `kubectl get/describe` output](https://github.com/kubernetes/kubernetes/issues/20941)
 * Improve kubectl help messages
   * Add keywords to help 
@@ -48,6 +52,5 @@
 ### Others
 * [Move functionality to server](https://github.com/kubernetes/kubernetes/issues/12143)
 * [Move preferences out of kubeconfig](https://github.com/kubernetes/kubernetes/issues/10693)
-* [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
 * Improve kubectl bash completion 
   * It's incomplete in some commands now. For example, some commands don't (but should) implement tab completion on objects
