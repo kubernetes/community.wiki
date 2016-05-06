@@ -37,6 +37,14 @@
 ### Improve help / error messages / output 
 * Make kubectl functionality more discoverable
   * [Overhaul kubectl help](https://github.com/kubernetes/kubernetes/issues/16089)
+    * [Print "Usage" at the bottom](https://github.com/kubernetes/kubernetes/issues/7496)
+    * Add keywords to help 
+    * List valid resources for each command 
+    * Make short description of each command more concrete; use the same language for each command 
+    * Link to docs ([kubernetes.io/docs](http://kubernetes.io/docs))
+    * Move [kubectl description in overview doc](http://kubernetes.io/docs/user-guide/kubectl-overview/#operations) into kubectl help
+    * Move [kubectl common operations in overview doc](http://kubernetes.io/docs/user-guide/kubectl-overview/#examples-common-operations) into kubectl help (examples)
+    * [Suppress/hide global flags](https://github.com/kubernetes/kubernetes/issues/23402)
   * [Suggest next/alternative commands](https://github.com/kubernetes/kubernetes/issues/19736)
   * [Add a verbosity flag that explains all the things that it's doing](https://github.com/kubernetes/kubernetes/issues/25272)
   * Improve error messages
@@ -45,15 +53,6 @@
   * Improve jsonpath / gotemplate error messages (it's tricky to get the path just right)
 * [Cleanup `kubectl get/describe` output](https://github.com/kubernetes/kubernetes/issues/20941)
   * [Clarify kubectl get/describe service output](https://github.com/kubernetes/kubernetes/issues/22702)
-* Improve kubectl help messages
-  * [Print "Usage" at the bottom](https://github.com/kubernetes/kubernetes/issues/7496)
-  * Add keywords to help 
-  * List valid resources for each command 
-  * Make short description of each command more concrete; use the same language for each command 
-  * Link to docs ([kubernetes.io/docs](http://kubernetes.io/docs))
-  * Move [kubectl description in overview doc](http://kubernetes.io/docs/user-guide/kubectl-overview/#operations) into kubectl help
-  * Move [kubectl common operations in overview doc](http://kubernetes.io/docs/user-guide/kubectl-overview/#examples-common-operations) into kubectl help (examples)
-  * [Suppress/hide global flags](https://github.com/kubernetes/kubernetes/issues/23402)
 * Define canonical format for commands (we only have [kubectl convention for developers](https://github.com/deads2k/kubernetes/blob/create-guidelines/docs/devel/kubectl-conventions.md) now)
   * Suggest the format when commands do not conform (e.g. `kubectl delete service/name-1 service/name-2` could be `kubectl delete service name-1,name-2`)
   * Suggest resource type when not provide (e.g. `kubectl get my-pod-name` should suggest running `kubectl get pod/my-pod-name`)
