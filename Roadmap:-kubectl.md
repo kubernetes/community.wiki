@@ -12,6 +12,7 @@
   * Unpack archive (tgz, zip) and then invoke “-f” on that directory
   * URL shortening via default URL prefix
 * [Imperative `set` commands](https://github.com/kubernetes/kubernetes/issues/21648)
+  * `kubectl set image`
 * [Support `run --edit` and `create --edit`](https://github.com/kubernetes/kubernetes/issues/18064)
 * More `kubectl create <sub-command>` ([original issue](https://github.com/kubernetes/kubernetes/issues/10495))
 * [Support `--dry-run` for every mutation](https://github.com/kubernetes/kubernetes/issues/11488)
