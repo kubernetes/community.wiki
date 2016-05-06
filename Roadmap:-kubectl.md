@@ -20,7 +20,7 @@
   * [Suggest possibly matching kubectl commands](https://github.com/kubernetes/kubernetes/issues/25180)
   * [Implement `kubectl apropos` to search in kubectl man pages](https://github.com/kubernetes/kubernetes/issues/25234)
 * Improve `kubectl run`
-  * Make generated objects more discoverable (e.g. suggest the user to do `kubectl get all` to see what's generated) 
+  * Make generated objects more discoverable: suggest the user to do `kubectl get all` to see what's generated)
   * Make it optional to specify name (auto generate name from image)
   * [Make `kubectl run --restart=Never` creates Pods (instead of Jobs)](https://github.com/kubernetes/kubernetes/issues/24533)
 * [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
@@ -37,6 +37,7 @@
 * Make kubectl functionality more discoverable
   * [Overhaul kubectl help](https://github.com/kubernetes/kubernetes/issues/16089)
   * [Suggest next/alternative commands](https://github.com/kubernetes/kubernetes/issues/19736)
+  * Add a verbosity flag that explains all the things that it's doing
   * Improve error messages
     * [when kubectl doesn’t know what cluster to talk to](https://github.com/kubernetes/kubernetes/issues/24420)
   * [Categorize kubectl commands or list them in alphabetical order](https://github.com/kubernetes/kubernetes/issues/21585)
