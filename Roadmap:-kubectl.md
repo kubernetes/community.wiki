@@ -29,7 +29,7 @@
 * Create commands/flags for common get + template patterns (e.g. getting service IP address)
 * `kubectl sh`, an interactive shell that lists pods/containers to choose from, and then spawn a shell (default `/bin/sh`) into that container (a shortcut for `exec`ing into a container for debugging)
 * [Implement `kubectl cp`](https://github.com/kubernetes/kubernetes/issues/13776) to copy files between containers and local for debugging
-* [Implement `kubectl debug pod/name`] to aggregate logs across cluster components & search / filter 
+* [Implement `kubectl debug pod/name`](https://github.com/kubernetes/kubernetes/issues/23338#issuecomment-214495121) to aggregate logs across cluster components & search / filter 
 * `kubectl rollout` 
   * [Add `kubectl rollout start` to show how to start a rollout](https://github.com/kubernetes/kubernetes/issues/25142)
   * [Add `kubectl rollout status`](https://github.com/kubernetes/kubernetes/issues/25235)
