@@ -75,8 +75,7 @@
   * Permanently disable warnings once displayed
   * Default labels as columns
   * Default `--record`, `--save-config`, etc.
-* Improve kubectl bash completion 
-  * It's incomplete in some commands now. For example, some commands don't (but should) implement tab completion on objects
+* [Fix incomplete kubectl bash completion](https://github.com/kubernetes/kubernetes/issues/25287)
 * ["kubectl-only Ubernetes": enabe kubectl to target any one of many clusters](https://github.com/kubernetes/kubernetes/issues/23492)
 
 **Source:** [kubectl brainstorm](https://docs.google.com/document/d/1tPrTL5Fi8BjlIK_XwNz-W260ll2ZYflrdbtnwE1PQoE/edit?pli=1#)
