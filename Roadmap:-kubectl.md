@@ -38,7 +38,7 @@
 * Make kubectl functionality more discoverable
   * [Overhaul kubectl help](https://github.com/kubernetes/kubernetes/issues/16089)
   * [Suggest next/alternative commands](https://github.com/kubernetes/kubernetes/issues/19736)
-  * Add a verbosity flag that explains all the things that it's doing
+  * [Add a verbosity flag that explains all the things that it's doing](https://github.com/kubernetes/kubernetes/issues/25272)
   * Improve error messages
     * [when kubectl doesn’t know what cluster to talk to](https://github.com/kubernetes/kubernetes/issues/24420)
   * [Categorize kubectl commands or list them in alphabetical order](https://github.com/kubernetes/kubernetes/issues/21585)
