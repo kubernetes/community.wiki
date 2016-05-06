@@ -42,8 +42,7 @@
     * List valid resources for each command 
     * Make short description of each command more concrete; use the same language for each command 
     * Link to docs ([kubernetes.io/docs](http://kubernetes.io/docs))
-    * Move [kubectl description in overview doc](http://kubernetes.io/docs/user-guide/kubectl-overview/#operations) into kubectl help
-    * Move [kubectl common operations in overview doc](http://kubernetes.io/docs/user-guide/kubectl-overview/#examples-common-operations) into kubectl help (examples)
+    * [Update `kubectl help` descriptions and examples from docs](https://github.com/kubernetes/kubernetes/issues/25290)
     * [Suppress/hide global flags](https://github.com/kubernetes/kubernetes/issues/23402)
   * [Suggest next/alternative commands](https://github.com/kubernetes/kubernetes/issues/19736)
   * [Add a verbosity flag that explains all the things that it's doing](https://github.com/kubernetes/kubernetes/issues/25272)
