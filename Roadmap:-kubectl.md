@@ -39,7 +39,7 @@
   * [Suggest next/alternative commands](https://github.com/kubernetes/kubernetes/issues/19736)
   * Improve error messages
     * [when kubectl doesn’t know what cluster to talk to](https://github.com/kubernetes/kubernetes/issues/24420)
-  * Group kubectl commands [by function](https://github.com/kubernetes/kubernetes/issues/23402#issuecomment-200866975), or list them [in alphabetical order](https://github.com/kubernetes/kubernetes/issues/21585)
+  * [Categorize kubectl commands or list them in alphabetical order](https://github.com/kubernetes/kubernetes/issues/21585)
   * Improve jsonpath / gotemplate error messages (it's tricky to get the path just right)
 * [Cleanup `kubectl get/describe` output](https://github.com/kubernetes/kubernetes/issues/20941)
   * [Clarify kubectl get/describe service output](https://github.com/kubernetes/kubernetes/issues/22702)
