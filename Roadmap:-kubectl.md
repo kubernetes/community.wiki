@@ -51,7 +51,6 @@
   * Link to docs ([kubernetes.io/docs](http://kubernetes.io/docs))
   * Move [kubectl description in overview doc](http://kubernetes.io/docs/user-guide/kubectl-overview/#operations) into kubectl help
   * Move [kubectl common operations in overview doc](http://kubernetes.io/docs/user-guide/kubectl-overview/#examples-common-operations) into kubectl help (examples)
-  * Add and reference `kubectl --help-simple` to show the common commands - e.g. `run`, `get`, `expose`, `delete`, `logs`
   * [Suppress/hide global flags](https://github.com/kubernetes/kubernetes/issues/23402)
 * Define canonical format for commands (we only have [kubectl convention for developers](https://github.com/deads2k/kubernetes/blob/create-guidelines/docs/devel/kubectl-conventions.md) now)
   * Suggest the format when commands do not conform (e.g. `kubectl delete service/name-1 service/name-2` could be `kubectl delete service name-1,name-2`)
