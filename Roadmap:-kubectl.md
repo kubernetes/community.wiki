@@ -19,7 +19,7 @@
 * kubectl commands aliases
   * [Allow user defined aliases for resources and commands](https://github.com/kubernetes/kubernetes/issues/18023)
   * [Suggest possibly matching kubectl commands](https://github.com/kubernetes/kubernetes/issues/25180)
-  * Implement search in `kubectl help`](https://github.com/kubernetes/kubernetes/issues/25234)
+  * [Implement search in `kubectl help`](https://github.com/kubernetes/kubernetes/issues/25234)
 * Improve `kubectl run`
   * Make generated objects more discoverable: suggest the user to do `kubectl get all` to see what's generated)
   * Make it optional to specify name (auto generate name from image)
