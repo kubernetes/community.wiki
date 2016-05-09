@@ -19,7 +19,6 @@
 * kubectl commands aliases
   * [Allow user defined aliases for resources and commands](https://github.com/kubernetes/kubernetes/issues/18023)
   * [Suggest possibly matching kubectl commands](https://github.com/kubernetes/kubernetes/issues/25180)
-  * [Implement search in `kubectl help`](https://github.com/kubernetes/kubernetes/issues/25234)
 * Improve `kubectl run`
   * Make generated objects more discoverable: suggest the user to do `kubectl get all` to see what's generated)
   * Make it optional to specify name (auto generate name from image)
@@ -43,6 +42,7 @@
     * [Update `kubectl help` descriptions and examples from docs](https://github.com/kubernetes/kubernetes/issues/25290)
     * [Suppress/hide global flags](https://github.com/kubernetes/kubernetes/issues/23402)
     * [Categorize kubectl commands or list them in alphabetical order](https://github.com/kubernetes/kubernetes/issues/21585)
+    * [Implement search in `kubectl help`](https://github.com/kubernetes/kubernetes/issues/25234)
   * [Suggest next/alternative commands](https://github.com/kubernetes/kubernetes/issues/19736)
   * [Add a verbosity flag that explains all the things that it's doing](https://github.com/kubernetes/kubernetes/issues/25272)
   * Improve error messages (note that not all of these problems are in kubectl itself)
