@@ -48,6 +48,7 @@
   * [Add a verbosity flag that explains all the things that it's doing](https://github.com/kubernetes/kubernetes/issues/25272)
   * Improve error messages (note that not all of these problems are in kubectl itself)
     * [when kubectl doesn’t know what cluster to talk to](https://github.com/kubernetes/kubernetes/issues/24420)
+    * [non-existent namespace produces obscure error](https://github.com/kubernetes/kubernetes/issues/15542)
     * [line numbers with validation errors](https://github.com/kubernetes/kubernetes/issues/12231)
     * [malformed inputs produce misleading error messages](https://github.com/kubernetes/kubernetes/issues/9012)
     * [error messages for non-existent groups/types](https://github.com/kubernetes/kubernetes/issues/19530)
