@@ -45,6 +45,7 @@
     * [Implement search in `kubectl help`](https://github.com/kubernetes/kubernetes/issues/25234)
   * [Suggest next/alternative commands](https://github.com/kubernetes/kubernetes/issues/19736)
   * [Add a verbosity flag that explains all the things that it's doing](https://github.com/kubernetes/kubernetes/issues/25272)
+  * [Fix incomplete kubectl bash completion](https://github.com/kubernetes/kubernetes/issues/25287)
 * Improve error messages (note that not all of these problems are in kubectl itself)
   * [when kubectl doesn’t know what cluster to talk to](https://github.com/kubernetes/kubernetes/issues/24420)
   * [non-existent namespace produces obscure error](https://github.com/kubernetes/kubernetes/issues/15542)
@@ -86,7 +87,6 @@
   * Permanently disable warnings once displayed
   * Default labels as columns
   * Default `--record`, `--save-config`, etc.
-* [Fix incomplete kubectl bash completion](https://github.com/kubernetes/kubernetes/issues/25287)
 * [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
   * Implement `kubectl config list-contexts` to have an option list the available cluster names to switch
 * ["kubectl-only Ubernetes": enabe kubectl to target any one of many clusters](https://github.com/kubernetes/kubernetes/issues/23492)
