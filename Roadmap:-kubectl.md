@@ -49,6 +49,13 @@
   * Improve error messages
     * [when kubectl doesn’t know what cluster to talk to](https://github.com/kubernetes/kubernetes/issues/24420)
     * [line numbers with validation errors](https://github.com/kubernetes/kubernetes/issues/12231)
+    * [malformed inputs produce misleading error messages](https://github.com/kubernetes/kubernetes/issues/9012)
+    * [error messages for non-existent groups/types](https://github.com/kubernetes/kubernetes/issues/19530)
+    * [lack of apiVersion/kind produces confusing error messages](https://github.com/kubernetes/kubernetes/issues/6439)
+    * [no error for illegal scale](https://github.com/kubernetes/kubernetes/issues/11148)
+    * [deletion timeout doesn't provide any details](https://github.com/kubernetes/kubernetes/issues/19427)
+    * [service creation timeout doesn't provide any details](https://github.com/kubernetes/kubernetes/issues/4860)
+    * [create secret with invalid data has obscure error message](https://github.com/kubernetes/kubernetes/issues/10309)
   * [Categorize kubectl commands or list them in alphabetical order](https://github.com/kubernetes/kubernetes/issues/21585)
   * Improve jsonpath / gotemplate error messages (it's tricky to get the path just right)
 * [Cleanup `kubectl get/describe` output](https://github.com/kubernetes/kubernetes/issues/20941)
