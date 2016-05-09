@@ -20,7 +20,7 @@
   * [Allow user defined aliases for resources and commands](https://github.com/kubernetes/kubernetes/issues/18023)
   * [Suggest possibly matching kubectl commands](https://github.com/kubernetes/kubernetes/issues/25180)
 * Improve `kubectl run`
-  * Make generated objects more discoverable: suggest the user to do `kubectl get all` to see what's generated)
+  * Make generated objects more discoverable: suggest the user to do `kubectl get all` to see what's generated ([extend `all` to more resources](https://github.com/kubernetes/kubernetes/issues/22337))
   * Make it optional to specify name (auto generate name from image)
   * [Make `kubectl run --restart=Never` creates Pods (instead of Jobs)](https://github.com/kubernetes/kubernetes/issues/24533)
 * Create commands/flags for common get + template patterns (e.g. getting service IP address)
