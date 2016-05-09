@@ -60,6 +60,7 @@
     * [deletion timeout doesn't provide any details](https://github.com/kubernetes/kubernetes/issues/19427)
     * [service creation timeout doesn't provide any details](https://github.com/kubernetes/kubernetes/issues/4860)
     * [create secret with invalid data has obscure error message](https://github.com/kubernetes/kubernetes/issues/10309)
+    * [--all-namespaces error is unclear](https://github.com/kubernetes/kubernetes/issues/15834)
   * [Categorize kubectl commands or list them in alphabetical order](https://github.com/kubernetes/kubernetes/issues/21585)
   * Improve jsonpath / gotemplate error messages (it's tricky to get the path just right)
 * [Cleanup `kubectl get/describe` output](https://github.com/kubernetes/kubernetes/issues/20941)
