@@ -24,8 +24,6 @@
   * Make generated objects more discoverable: suggest the user to do `kubectl get all` to see what's generated)
   * Make it optional to specify name (auto generate name from image)
   * [Make `kubectl run --restart=Never` creates Pods (instead of Jobs)](https://github.com/kubernetes/kubernetes/issues/24533)
-* [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
-  * Implement `kubectl config list-contexts` to have an option list the available cluster names to switch
 * Create commands/flags for common get + template patterns (e.g. getting service IP address)
 * `kubectl sh`, an interactive shell that lists pods/containers to choose from, and then spawn a shell (default `/bin/sh`) into that container (a shortcut for `exec`ing into a container for debugging)
 * [Implement `kubectl cp`](https://github.com/kubernetes/kubernetes/issues/13776) to copy files between containers and local for debugging
@@ -89,6 +87,8 @@
   * Default labels as columns
   * Default `--record`, `--save-config`, etc.
 * [Fix incomplete kubectl bash completion](https://github.com/kubernetes/kubernetes/issues/25287)
+* [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
+  * Implement `kubectl config list-contexts` to have an option list the available cluster names to switch
 * ["kubectl-only Ubernetes": enabe kubectl to target any one of many clusters](https://github.com/kubernetes/kubernetes/issues/23492)
 
 **Source:** [kubectl brainstorm](https://docs.google.com/document/d/1tPrTL5Fi8BjlIK_XwNz-W260ll2ZYflrdbtnwE1PQoE/edit?pli=1#)
