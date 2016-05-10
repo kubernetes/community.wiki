@@ -81,6 +81,7 @@
 * [Move functionality to server](https://github.com/kubernetes/kubernetes/issues/12143)
 * [Eliminate round-trip conversion of API objects in kubectl](https://github.com/kubernetes/kubernetes/issues/3955)
 * [Move preferences out of kubeconfig](https://github.com/kubernetes/kubernetes/issues/10693)
+* And then add more preferences
   * Enable/disable explanatory mode (see [kploy output](http://kubernetes.sh/kploy/))
   * Permanently disable warnings once displayed
   * Default labels as columns
