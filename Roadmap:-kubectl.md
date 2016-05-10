@@ -73,7 +73,7 @@
 ### Installation / Release
 * `gcloud` should enable kubectl bash completion when installing `kubectl`
 * [Pipe-to-sh to install kubectl](https://github.com/kubernetes/kubernetes/issues/25386)
-* [Static build of kubectl for containers](https://github.com/kubernetes/kubernetes/issues/23708) ([we have the it](https://github.com/kubernetes/kubernetes/tree/master/examples/kubectl-container), but it's not part of the release)
+* [Static build of kubectl for containers](https://github.com/kubernetes/kubernetes/issues/23708) ([we have it](https://github.com/kubernetes/kubernetes/tree/master/examples/kubectl-container), but it's not part of the release)
 * Make a kubectlshell in contrib and make bash completion part of it (ref [pythonshell](https://gist.github.com/bprashanth/9a3c8dfbba443698ddd960b8087107bf))
 * Create a terminal based console, ref [docker console](https://github.com/dustinlacewell/console) ([video](https://www.youtube.com/watch?v=wSzZxbDYgtY))
 
