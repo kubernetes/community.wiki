@@ -65,7 +65,7 @@
   * Improve jsonpath / gotemplate error messages (it's tricky to get the path just right)
 * [Cleanup `kubectl get/describe` output](https://github.com/kubernetes/kubernetes/issues/20941)
   * [Clarify kubectl get/describe service output](https://github.com/kubernetes/kubernetes/issues/22702)
-* Define and document command conventions for users (we only have [kubectl convention for developers](https://github.com/deads2k/kubernetes/blob/create-guidelines/docs/devel/kubectl-conventions.md) now)
+* Define and document command conventions for users (we only have [kubectl convention for developers](https://github.com/kubernetes/kubernetes/blob/master/docs/devel/kubectl-conventions.md) now)
 
 ### Bug fix
 * Fix [apply](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+apply), [edit](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+edit), and [validate](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+validate) bugs
