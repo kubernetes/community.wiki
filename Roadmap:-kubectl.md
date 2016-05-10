@@ -26,7 +26,6 @@
 * Create commands/flags for common get + template patterns (e.g. getting service IP address)
 * `kubectl sh`, an interactive shell that lists pods/containers to choose from, and then spawn a shell (default `/bin/sh`) into that container (a shortcut for `exec`ing into a container for debugging)
 * [Implement `kubectl cp`](https://github.com/kubernetes/kubernetes/issues/13776) to copy files between containers and local for debugging
-* [Implement `kubectl debug pod/name`](https://github.com/kubernetes/kubernetes/issues/23338#issuecomment-214495121) to aggregate logs across cluster components & search / filter 
 * `kubectl rollout` 
   * [Add `kubectl rollout start` to show how to start a rollout](https://github.com/kubernetes/kubernetes/issues/25142)
   * [Add `kubectl rollout status`](https://github.com/kubernetes/kubernetes/issues/25235)
@@ -52,6 +51,7 @@
   * [line numbers with validation errors](https://github.com/kubernetes/kubernetes/issues/12231)
   * [malformed inputs produce misleading error messages](https://github.com/kubernetes/kubernetes/issues/9012)
   * [error messages for non-existent groups/types](https://github.com/kubernetes/kubernetes/issues/19530)
+    * Suggest resource type when not provided (e.g. `kubectl get my-pod-name` should suggest running `kubectl get pod/my-pod-name`)
   * [lack of apiVersion/kind produces confusing error messages](https://github.com/kubernetes/kubernetes/issues/6439)
   * [update validation errors could be more informative](https://github.com/kubernetes/kubernetes/issues/8668)
   * [field validation errors could be more helpful](https://github.com/kubernetes/kubernetes/issues/10534)
@@ -65,9 +65,7 @@
   * Improve jsonpath / gotemplate error messages (it's tricky to get the path just right)
 * [Cleanup `kubectl get/describe` output](https://github.com/kubernetes/kubernetes/issues/20941)
   * [Clarify kubectl get/describe service output](https://github.com/kubernetes/kubernetes/issues/22702)
-* Define and document canonical format for commands (we only have [kubectl convention for developers](https://github.com/deads2k/kubernetes/blob/create-guidelines/docs/devel/kubectl-conventions.md) now)
-  * Suggest the format when commands do not conform (e.g. `kubectl delete service/name-1 service/name-2` could be `kubectl delete service name-1,name-2`)
-  * Suggest resource type when not provided (e.g. `kubectl get my-pod-name` should suggest running `kubectl get pod/my-pod-name`)
+* Define and document command conventions for users (we only have [kubectl convention for developers](https://github.com/deads2k/kubernetes/blob/create-guidelines/docs/devel/kubectl-conventions.md) now)
 
 ### Bug fix
 * Fix [apply](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+apply), [edit](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+edit), and [validate](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Acomponent%2Fkubectl+label%3Akind%2Fbug+validate) bugs
