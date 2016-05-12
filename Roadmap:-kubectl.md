@@ -89,5 +89,8 @@
 * [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
   * [Add `kubectl config list-contexts`](https://github.com/kubernetes/kubernetes/issues/25383)
 * ["kubectl-only Ubernetes": enabe kubectl to target any one of many clusters](https://github.com/kubernetes/kubernetes/issues/23492)
+* Scripting support
+  * [wait](https://github.com/kubernetes/kubernetes/issues/1899)
+  * [watch](https://github.com/kubernetes/kubernetes/issues/5164)
 
 **Source:** [kubectl brainstorm](https://docs.google.com/document/d/1tPrTL5Fi8BjlIK_XwNz-W260ll2ZYflrdbtnwE1PQoE/edit?pli=1#)
