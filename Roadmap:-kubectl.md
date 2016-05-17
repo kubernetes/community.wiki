@@ -65,6 +65,7 @@
   * [create secret with invalid data has obscure error message](https://github.com/kubernetes/kubernetes/issues/10309)
   * [--all-namespaces error is unclear](https://github.com/kubernetes/kubernetes/issues/15834)
   * [exec has unclear errors](https://github.com/kubernetes/kubernetes/issues/9944)
+  * [improve error reporting by adding URLs](https://github.com/kubernetes/kubernetes/issues/5551)
   * Improve jsonpath / gotemplate error messages (it's tricky to get the path just right)
 * [Cleanup `kubectl get/describe` output](https://github.com/kubernetes/kubernetes/issues/20941)
   * [Clarify kubectl get/describe service output](https://github.com/kubernetes/kubernetes/issues/22702)
