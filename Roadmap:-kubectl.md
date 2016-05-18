@@ -56,6 +56,7 @@
   * [malformed inputs produce misleading error messages](https://github.com/kubernetes/kubernetes/issues/9012)
   * [error messages for non-existent groups/types](https://github.com/kubernetes/kubernetes/issues/19530)
     * Suggest resource type when not provided (e.g. `kubectl get my-pod-name` should suggest running `kubectl get pod/my-pod-name`)
+    * [errors for other non-existent resources](https://github.com/kubernetes/kubernetes/issues/6703)
   * [lack of apiVersion/kind produces confusing error messages](https://github.com/kubernetes/kubernetes/issues/6439)
   * [update validation errors could be more informative](https://github.com/kubernetes/kubernetes/issues/8668)
   * [field validation errors could be more helpful](https://github.com/kubernetes/kubernetes/issues/10534)
