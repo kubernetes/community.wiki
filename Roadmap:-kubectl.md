@@ -61,6 +61,7 @@
   * [update validation errors could be more informative](https://github.com/kubernetes/kubernetes/issues/8668)
   * [field validation errors could be more helpful](https://github.com/kubernetes/kubernetes/issues/10534)
   * [field errors should use json field names](https://github.com/kubernetes/kubernetes/issues/3084)
+  * [clearer error for bad image/registry](https://github.com/kubernetes/kubernetes/issues/7960)
   * [no error for illegal scale](https://github.com/kubernetes/kubernetes/issues/11148)
   * [deletion timeout doesn't provide any details](https://github.com/kubernetes/kubernetes/issues/19427)
   * [service creation timeout doesn't provide any details](https://github.com/kubernetes/kubernetes/issues/4860)
