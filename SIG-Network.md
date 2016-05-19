@@ -13,6 +13,6 @@ Most discussion happens [on the Google Group](https://groups.google.com/forum/#!
 [Old Meeting Notes](https://docs.google.com/document/d/1_w77-zG_Xj0zYvEMfQZTQ-wPP4kXkpGD8smVtW_qqWM/edit)
 
 ## Documents and Proposals ##
-[NetworkPolicy Ingress PR](https://github.com/kubernetes/kubernetes/pull/24154) - a fairly simple ingress filtering proposal.  Now merged into Kubernetes.
+[NetworkPolicy Ingress](https://github.com/kubernetes/kubernetes/pull/24154) - a fairly simple ingress filtering specification [ACCEPTED/MERGED]
 
 [NetworkPolicy Egress proposal](https://docs.google.com/document/d/1yAPpjdIV6aq7qteVIoYUbagE27jYn-6pnA8UXLAr078/edit?pref=2&pli=1#) - an extension of the ingress filtering proposal that we hope to propose very soon after the Egress proposal is accepted.
