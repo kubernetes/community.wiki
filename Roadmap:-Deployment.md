@@ -24,3 +24,4 @@ Label: [area/app-config-deployment](https://github.com/kubernetes/kubernetes/lab
   * [User-defined strategies](https://github.com/kubernetes/kubernetes/issues/14510)
   * [Rolling restart](https://github.com/kubernetes/kubernetes/issues/13488)
   * [In-place updates](https://github.com/kubernetes/kubernetes/issues/9043)
+* [GA requirements](https://github.com/kubernetes/kubernetes/issues/20130)
