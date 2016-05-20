@@ -1,5 +1,9 @@
 # kubectl roadmap
 
+`kubectl` is the Kubernetes CLI.
+
+If you'd like to contribute, please read the [conventions](https://github.com/kubernetes/kubernetes/blob/master/docs/devel/kubectl-conventions.md) and familiarize yourself with [existing commands](http://kubernetes.io/docs/user-guide/kubectl-overview/).
+
 **Owner:** @kubernetes/kubectl
 
 **Label:** [component/kubectl](https://github.com/kubernetes/kubernetes/labels/component%2Fkubectl)
