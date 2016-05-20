@@ -1,6 +1,6 @@
 # Deployment roadmap
 
-[Deployment](http://kubernetes.io/docs/user-guide/deployments/) is an API that supports declarative updates of fungible replicas.
+[Deployment](http://kubernetes.io/docs/user-guide/deployments/) is an API that supports declarative updates of fungible replicas. If you'd like to contribute, please take a look at the [original proposal](https://github.com/kubernetes/kubernetes/blob/master/docs/proposals/deployment.md) and corresponding [kubectl proposal](https://github.com/kubernetes/kubernetes/blob/master/docs/proposals/deploy.md).
 
 Owner: @kubernetes/deployment
 
