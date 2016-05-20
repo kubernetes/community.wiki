@@ -1,5 +1,7 @@
 # Deployment roadmap
 
+[Deployment](http://kubernetes.io/docs/user-guide/deployments/) is an API that supports declarative updates of fungible replicas.
+
 Owner: @kubernetes/deployment
 
 Label: [area/app-config-deployment](https://github.com/kubernetes/kubernetes/labels/area%2Fapp-config-deployment)
