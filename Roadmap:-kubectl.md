@@ -34,7 +34,7 @@ If you'd like to contribute, please read the [conventions](https://github.com/ku
 * Scripting support
   * [wait](https://github.com/kubernetes/kubernetes/issues/1899)
   * [watch](https://github.com/kubernetes/kubernetes/issues/5164)
-* [Add `kubectl top`](https://github.com/kubernetes/kubernetes/issues/11382) for resource metrics. 
+* [Add `kubectl top`](https://github.com/kubernetes/kubernetes/issues/11382) which lists resource metrics. 
 
 ### Improve help / error messages / output 
 * Make kubectl functionality more discoverable
