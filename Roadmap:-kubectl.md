@@ -57,6 +57,7 @@ If you'd like to contribute, please read the [conventions](https://github.com/ku
   * [line numbers with validation errors](https://github.com/kubernetes/kubernetes/issues/12231)
   * [invalid lines with validation errors](https://github.com/kubernetes/kubernetes/issues/6132)
   * [malformed inputs produce misleading error messages](https://github.com/kubernetes/kubernetes/issues/9012)
+  * [non-yaml/json produces obscure error](https://github.com/kubernetes/kubernetes/issues/8838)
   * [error messages for non-existent groups/types](https://github.com/kubernetes/kubernetes/issues/19530)
     * Suggest resource type when not provided (e.g. `kubectl get my-pod-name` should suggest running `kubectl get pod/my-pod-name`)
     * [errors for other non-existent resources](https://github.com/kubernetes/kubernetes/issues/6703)
