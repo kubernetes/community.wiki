@@ -12,3 +12,4 @@ We're currently planning a documentation site overhaul. Join kubernetes-dev@goog
 
 * [Overhaul proposal](https://docs.google.com/document/d/12Nfj2E8tZL-CMnnpkSH9m5k_oqd4qJh4qDwYDxPGJJI/edit?ts=5705b1fc#)
 * [Mocks](https://docs.google.com/presentation/d/14mJwJGlwBJHIpMRGR-nYMSyyNk-kRpabyz74-YYXeTo/edit#slide=id.g12d21f53ed_2_11)
+* [API documentation improvements](https://github.com/kubernetes/kubernetes/issues/19680)
