@@ -33,7 +33,7 @@ If you'd like to contribute, please read the [conventions](https://github.com/ku
   * [Add `kubectl rollout status`](https://github.com/kubernetes/kubernetes/issues/25235)
 * Scripting support
   * [wait](https://github.com/kubernetes/kubernetes/issues/1899)
-  * [watch](https://github.com/kubernetes/kubernetes/issues/5164)
+  * [watch / IFTTT](https://github.com/kubernetes/kubernetes/issues/5164)
 * [Add `kubectl top`](https://github.com/kubernetes/kubernetes/issues/11382) which lists resource metrics. 
 
 ### Improve help / error messages / output 
