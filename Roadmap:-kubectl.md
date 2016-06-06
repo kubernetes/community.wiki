@@ -76,6 +76,7 @@ If you'd like to contribute, please read the [conventions](https://github.com/ku
   * [logs has misleading errors](https://github.com/kubernetes/kubernetes/issues/6376)
   * [improve error reporting by adding URLs](https://github.com/kubernetes/kubernetes/issues/5551)
   * Improve jsonpath / gotemplate error messages (it's tricky to get the path just right)
+  * [error message for user with no permissions is extremely cryptic](https://github.com/kubernetes/kubernetes/issues/26909)
 * [Cleanup `kubectl get/describe` output](https://github.com/kubernetes/kubernetes/issues/20941)
   * [Clarify kubectl get/describe service output](https://github.com/kubernetes/kubernetes/issues/22702)
 * [Define and document command conventions for users](https://github.com/kubernetes/kubernetes/issues/25388)
