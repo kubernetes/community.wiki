@@ -22,6 +22,7 @@ Soon:
 * Reconsider defaults
   * [revisionHistoryLimit](https://github.com/kubernetes/kubernetes/issues/23597)
   * [maxUnavailabe](https://github.com/kubernetes/kubernetes/issues/23304)
+* [Consider renaming `undo` to `rollback`](https://github.com/kubernetes/kubernetes/issues/25236)
 
 Other possibilities:
 * [Automatic rollback](https://github.com/kubernetes/kubernetes/issues/23211)
@@ -29,5 +30,4 @@ Other possibilities:
 * [Hooks](https://github.com/kubernetes/kubernetes/issues/14512)
 * [Rolling restart](https://github.com/kubernetes/kubernetes/issues/13488)
 * [In-place updates](https://github.com/kubernetes/kubernetes/issues/9043)
-* [Consider renaming `undo` to `rollback`](https://github.com/kubernetes/kubernetes/issues/25236)
 * [GA requirements](https://github.com/kubernetes/kubernetes/issues/20130)
