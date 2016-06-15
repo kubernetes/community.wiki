@@ -46,6 +46,7 @@ If you'd like to contribute, please read the [conventions](https://github.com/ku
     * Make short description of each command more concrete; use the same language for each command 
     * Link to docs ([kubernetes.io/docs](http://kubernetes.io/docs))
     * [Update `kubectl help` descriptions and examples from docs](https://github.com/kubernetes/kubernetes/issues/25290)
+    * Embed formatting and post-process for different media (terminal, man, github, etc.)
     * [Suppress/hide global flags](https://github.com/kubernetes/kubernetes/issues/23402)
     * [Categorize kubectl commands or list them in alphabetical order](https://github.com/kubernetes/kubernetes/issues/21585)
     * [Implement search in `kubectl help`](https://github.com/kubernetes/kubernetes/issues/25234)
