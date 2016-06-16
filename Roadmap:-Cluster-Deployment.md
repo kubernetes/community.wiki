@@ -2,23 +2,53 @@ There is no one-size-fits-all solution for cluster deployment and management (e.
 * opinionated solution (easier to use for a narrower solution space) vs. toolkit (easier to adapt and extend)
 * understandability (easier to modify) vs. configurability (addresses a broader solution space without coding)
 
+See also:
+* https://github.com/kubernetes/kubernetes/labels/area%2Fbootstrapping
+* https://github.com/kubernetes/kubernetes/labels/area%2Fcluster-lifecycle
+
 ## Single-node laptop/development cluster
 
 Should be sufficient to kick the tires for most examples and for local development.
+* https://github.com/kubernetes/minikube
 
-https://github.com/kubernetes/minikube
+## Portable multi-node cluster understandable reference implementation
 
-## Portable multi-node cluster reference implementation
+Declarative (understandable), decoupled provisioning and (portable) bootstrapping.
 
 * https://github.com/kubernetes/kubernetes/blob/master/docs/proposals/cluster-deployment.md
+* https://github.com/kubernetes/kube-deploy
+* https://github.com/kubernetes/kubernetes-anywhere
+* https://github.com/Capgemini/kubeform
 
 ## Cluster-building toolkit
 
-We also need to adequately document how to configure our components. An architectural diagram (like the one we use in our presentations) would help, too.
+For people starting from scratch:
+http://kubernetes.io/docs/getting-started-guides/scratch/
 
+* We need to adequately document how to configure our components. An architectural diagram (like the one we use in our presentations) would help, too.
+* Self-host as much as possible, such as using Deployment, DaemonSet, ConfigMap
+* APIs for reusable building blocks, such as [TLS bootstrap](https://github.com/kubernetes/kubernetes/issues/18112)
 
-See:
-* https://github.com/kubernetes/kubernetes/labels/area%2Fbootstrapping
-* https://github.com/kubernetes/kubernetes/labels/area%2Fcluster-lifecycle
-* https://github.com/kubernetes/kube-deploy
-* https://github.com/kubernetes/kubernetes-anywhere
+## Configurable solution
+
+Support commonly desired configurations, such as:
+* cloud provider (including bare metal)
+* OS distro
+* cluster size
+* master and worker node configurations
+* networking solution and parameters (e.g., CIDR)
+* container runtime (Docker or rkt) and its configuration
+* monitoring solutions
+* logging solutions
+* ingress controller
+* image registry
+* IAM
+* HA
+* multi-zone
+* K8s component configuration
+
+## Cluster as a service
+
+Examples:
+* GKE
+* NavOps Launch
