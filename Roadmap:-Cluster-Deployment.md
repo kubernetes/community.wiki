@@ -16,7 +16,11 @@ Should be sufficient to kick the tires for most examples and for local developme
 Declarative (understandable), decoupled provisioning and (portable) bootstrapping.
 
 * https://github.com/kubernetes/kubernetes/blob/master/docs/proposals/cluster-deployment.md
-* https://github.com/kubernetes/kube-deploy
+* [Bootstrap API](https://github.com/kubernetes/kubernetes/issues/5754)
+* Self-host as much as possible, such as using Deployment, DaemonSet, [ConfigMap](https://github.com/kubernetes/kubernetes/issues/1627)
+
+Possible starting points:
+* https://github.com/kubernetes/kube-deploy/tree/master/min-turnup
 * https://github.com/kubernetes/kubernetes-anywhere
 * https://github.com/Capgemini/kubeform
 
@@ -25,9 +29,9 @@ Declarative (understandable), decoupled provisioning and (portable) bootstrappin
 For people starting from scratch:
 http://kubernetes.io/docs/getting-started-guides/scratch/
 
-* We need to adequately document how to configure our components. An architectural diagram (like the one we use in our presentations) would help, too.
-* Self-host as much as possible, such as using Deployment, DaemonSet, ConfigMap
-* APIs for reusable building blocks, such as [TLS bootstrap](https://github.com/kubernetes/kubernetes/issues/18112)
+* Adequately document how to configure our components. 
+* An architectural diagram (like the one we use in our presentations) would help, too.
+* APIs for reusable building blocks, such as [TLS bootstrap](https://github.com/kubernetes/kubernetes/issues/18112), [certificate signing for addons](https://github.com/kubernetes/kubernetes/issues/11725), [teardown](https://github.com/kubernetes/kubernetes/issues/4630)
 
 ## Configurable solution
 
