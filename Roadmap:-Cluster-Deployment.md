@@ -21,7 +21,7 @@ Declarative (understandable), decoupled provisioning and (portable) bootstrappin
 * [Self-host](https://github.com/kubernetes/kubernetes/issues/18735) as much as possible, such as using Deployment, DaemonSet, [ConfigMap](https://github.com/kubernetes/kubernetes/issues/1627)
   * [Kubelet checkpointing](https://github.com/kubernetes/kubernetes/issues/489) in order to reliably run control-plane components without static pods
 
-Possible starting points:
+Starting points:
 * https://github.com/kubernetes/kube-deploy/tree/master/min-turnup
 * https://github.com/kubernetes/kubernetes-anywhere
 * https://github.com/Capgemini/kubeform
