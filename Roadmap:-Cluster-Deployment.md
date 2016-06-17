@@ -14,8 +14,6 @@ See also:
 
 Should be sufficient to kick the tires for most examples and for local development. Should be dead simple to use and highly opinionated rather than configurable.
 
-**In progress.**
-
 See also:
 * https://github.com/kubernetes/minikube
 
@@ -24,8 +22,6 @@ See also:
 For people who want to get Kubernetes running painlessly on an arbitrary set of machines -- any cloud provider (or bare metal), any OS distro, any networking infrastructure. Porting work should be minimized via separation of concerns and ease of modification. Not intended to be highly optimized, but the cluster should be reliable.
 
 To facilitate this, we aim to provide an understandable, declarative, decoupled infrastructure provisioning implementation and a portable cluster bootstrapping implementation.
-
-**In progress.**
 
 See also:
 * https://github.com/kubernetes/kubernetes/blob/master/docs/proposals/cluster-deployment.md
@@ -44,8 +40,6 @@ Starting points:
 
 For people starting from scratch:
 http://kubernetes.io/docs/getting-started-guides/scratch/
-
-**In progress.**
 
 AIs:
 * Finish [converting components to use configuration files rather than command-line flags](https://github.com/kubernetes/kubernetes/issues/12245)
@@ -72,13 +66,20 @@ Support all commonly desired configurations, such as:
 * multi-zone
 * K8s component configuration
 
+## Cluster management tool
+
+Easy to use and opinionated.
+
+Examples:
+* [Kube-AWS](https://github.com/coreos/coreos-kubernetes/tree/master/multi-node/aws)
+* [UpUp](https://github.com/kubernetes/kube-deploy/tree/master/upup)
+
 ## Cluster as a service
 
 Easy to use, robust, and potentially highly optimized, but therefore also highly opinionated and not very portable nor easy to extend/adapt/change.
 
-**In progress.**
-
 Examples:
-* GKE
-* NavOps Launch?
-* https://github.com/kubernetes/kube-deploy/tree/master/upup?
+* [GKE](https://cloud.google.com/container-engine/)
+* [Tectonic](https://tectonic.com/)
+* [NavOps Launch](https://www.navops.io/launch.html)
+* [Photon Cluster Manager](https://github.com/vmware/photon-controller/tree/master/java/cluster-manager)
