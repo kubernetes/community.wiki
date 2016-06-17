@@ -76,7 +76,9 @@ Support all commonly desired configurations, such as:
 
 Easy to use, robust, and potentially highly optimized, but therefore also highly opinionated and not very portable nor easy to extend/adapt/change.
 
+**In progress.**
+
 Examples:
 * GKE
 * NavOps Launch?
-* cloudup?
+* https://github.com/kubernetes/kube-deploy/tree/master/upup?
