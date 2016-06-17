@@ -14,6 +14,8 @@ See also:
 
 Should be sufficient to kick the tires for most examples and for local development. Should be dead simple to use and highly opinionated rather than configurable.
 
+*In progress.*
+
 See also:
 * https://github.com/kubernetes/minikube
 
@@ -22,6 +24,8 @@ See also:
 For people who want to get Kubernetes running painlessly on an arbitrary set of machines -- any cloud provider (or bare metal), any OS distro, any networking infrastructure. Porting work should be minimized via separation of concerns and ease of modification. Not intended to be highly optimized, but the cluster should be reliable.
 
 To facilitate this, we aim to provide an understandable, declarative, decoupled infrastructure provisioning implementation and a portable cluster bootstrapping implementation.
+
+*In progress.*
 
 See also:
 * https://github.com/kubernetes/kubernetes/blob/master/docs/proposals/cluster-deployment.md
@@ -40,6 +44,8 @@ Starting points:
 
 For people starting from scratch:
 http://kubernetes.io/docs/getting-started-guides/scratch/
+
+*In progress.*
 
 AIs:
 * Finish [converting components to use configuration files rather than command-line flags](https://github.com/kubernetes/kubernetes/issues/12245)
