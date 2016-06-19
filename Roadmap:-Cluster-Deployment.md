@@ -16,6 +16,7 @@ Should be sufficient to kick the tires for most examples and for local developme
 
 See also:
 * https://github.com/kubernetes/minikube
+* Replace single-node getting-started guides
 
 ## Portable multi-node cluster understandable reference implementation
 
@@ -30,6 +31,7 @@ See also:
 * [Self-host](https://github.com/kubernetes/kubernetes/issues/18735) as much as possible, such as using Deployment, DaemonSet, [ConfigMap](https://github.com/kubernetes/kubernetes/issues/1627)
   * [Kubelet checkpointing](https://github.com/kubernetes/kubernetes/issues/489) in order to reliably run control-plane components without static pods
 * Adopt a default network overlay
+* [Replace multi-node Docker getting-started guide](https://github.com/kubernetes/kubernetes/issues/24114)
 
 Starting points:
 * https://github.com/kubernetes/kube-deploy/tree/master/min-turnup
