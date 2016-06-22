@@ -56,6 +56,12 @@ To do:
 * Finish [converting components to use configuration files rather than command-line flags](https://github.com/kubernetes/kubernetes/issues/12245)
 * Facilitate [managing that configuration using ConfigMap](https://github.com/kubernetes/kubernetes/issues/1627)
 * Adequately document how to configure our components. 
+* Create guides to help with key decisions
+  * Selecting a networking model
+  * Managing a CA
+  * Managing user authentication and authorization
+  * Initial deployment requirements (memory, cpu, networking, storage)
+  * Upgrading best practices
 * An architectural diagram (like the one we use in our presentations) would help, too.
 * APIs for reusable building blocks, such as [TLS bootstrap](https://github.com/kubernetes/kubernetes/issues/18112), [certificate signing for addons](https://github.com/kubernetes/kubernetes/issues/11725), [teardown](https://github.com/kubernetes/kubernetes/issues/4630)
 
