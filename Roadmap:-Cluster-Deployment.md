@@ -1,3 +1,5 @@
+WIP
+
 There is no one-size-fits-all solution for cluster deployment and management (e.g., upgrades). There's a spectrum of possible solutions, each with different tradeoffs:
 * opinionated solution (easier to use for a narrower solution space) vs. toolkit (easier to adapt and extend)
 * understandability (easier to modify) vs. configurability (addresses a broader solution space without coding)
@@ -7,6 +9,8 @@ Some useful points in the spectrum are described below.
 There are a number of tasks/features/changes that would be useful to multiple points in the spectrum. We should prioritize them, since they would enable multiple solutions.
 
 See also:
+* [Alternatives for distros that can't run Salt](https://github.com/kubernetes/kubernetes/issues/27547)
+* [Cluster deployment v2](https://github.com/kubernetes/kubernetes/issues/23174)
 * https://github.com/kubernetes/kubernetes/labels/area%2Fbootstrapping
 * https://github.com/kubernetes/kubernetes/labels/area%2Fcluster-lifecycle
 
@@ -16,6 +20,8 @@ Should be sufficient to kick the tires for most examples and for local developme
 
 See also:
 * https://github.com/kubernetes/minikube
+
+To do:
 * Replace single-node getting-started guides
 
 ## Portable multi-node cluster understandable reference implementation
@@ -27,10 +33,13 @@ To facilitate this, we aim to provide an understandable, declarative, decoupled 
 See also:
 * https://github.com/kubernetes/kubernetes/blob/master/docs/proposals/cluster-deployment.md
 * [Bootstrap API](https://github.com/kubernetes/kubernetes/issues/5754)
+
+To do:
 * [Dockerize](https://github.com/kubernetes/kubernetes/issues/246) all the components in order to achieve OS-distro independence
 * [Self-host](https://github.com/kubernetes/kubernetes/issues/18735) as much as possible, such as using Deployment, DaemonSet, [ConfigMap](https://github.com/kubernetes/kubernetes/issues/1627)
   * [Kubelet checkpointing](https://github.com/kubernetes/kubernetes/issues/489) in order to reliably run control-plane components without static pods
 * Adopt a default network overlay
+* [Link etcd and the master components](https://github.com/kubernetes/kubernetes/issues/5755) into a monolithic [monokube-like](https://github.com/polvi/monokube) binary
 * [Replace multi-node Docker getting-started guide](https://github.com/kubernetes/kubernetes/issues/24114)
 
 Starting points:
@@ -43,7 +52,7 @@ Starting points:
 For people starting from scratch:
 http://kubernetes.io/docs/getting-started-guides/scratch/
 
-AIs:
+To do:
 * Finish [converting components to use configuration files rather than command-line flags](https://github.com/kubernetes/kubernetes/issues/12245)
 * Facilitate [managing that configuration using ConfigMap](https://github.com/kubernetes/kubernetes/issues/1627)
 * Adequately document how to configure our components. 
