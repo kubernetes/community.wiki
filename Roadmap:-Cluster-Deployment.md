@@ -35,6 +35,7 @@ For people who want to get Kubernetes running painlessly on an arbitrary set of 
 To facilitate this, we aim to provide an understandable, declarative, decoupled infrastructure provisioning implementation and a portable cluster bootstrapping implementation.
 
 See also:
+* [kubernetes-anywhere umbrella issue](https://github.com/kubernetes/kubernetes-anywhere/issues/127)
 * https://github.com/kubernetes/kubernetes/blob/master/docs/proposals/cluster-deployment.md
 * [Bootstrap API](https://github.com/kubernetes/kubernetes/issues/5754)
 
