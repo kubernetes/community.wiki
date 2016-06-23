@@ -22,6 +22,8 @@ See also:
 
 Should be sufficient to kick the tires for most examples and for local development. Should be dead simple to use and highly opinionated rather than configurable.
 
+Owner: @dlorenc
+
 See also:
 * https://github.com/kubernetes/minikube
 
