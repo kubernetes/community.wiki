@@ -1,5 +1,9 @@
 WIP
 
+Cluster deployment (infrastructure provisioning and bootstrapping Kubernetes), scaling, upgrades, and turndown.
+
+Owner: @kubernetes/sig-cluster-lifecycle (kubernetes-sig-cluster-lifecycle at googlegroups.com, sig-cluster-lifecycle on slack)
+
 There is no one-size-fits-all solution for cluster deployment and management (e.g., upgrades). There's a spectrum of possible solutions, each with different tradeoffs:
 * opinionated solution (easier to use for a narrower solution space) vs. toolkit (easier to adapt and extend)
 * understandability (easier to modify) vs. configurability (addresses a broader solution space without coding)
