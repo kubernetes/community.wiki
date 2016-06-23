@@ -13,7 +13,7 @@ Some useful points in the spectrum are described below.
 There are a number of tasks/features/changes that would be useful to multiple points in the spectrum. We should prioritize them, since they would enable multiple solutions.
 
 See also:
-* [Alternatives for distros that can't run Salt](https://github.com/kubernetes/kubernetes/issues/27547)
+* [Feature-tracking issue](https://github.com/kubernetes/features/issues/11)
 * [Cluster deployment v2](https://github.com/kubernetes/kubernetes/issues/23174)
 * https://github.com/kubernetes/kubernetes/labels/area%2Fbootstrapping
 * https://github.com/kubernetes/kubernetes/labels/area%2Fcluster-lifecycle
