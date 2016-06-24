@@ -69,6 +69,8 @@ To do:
 * Finish [converting components to use configuration files rather than command-line flags](https://github.com/kubernetes/kubernetes/issues/12245)
 * Facilitate [managing that configuration using ConfigMap](https://github.com/kubernetes/kubernetes/issues/1627)
 * Adequately document how to configure our components. 
+  * Improve/simplify/organize command help
+  * Hide/remove/deemphasize test-only options
 * [Create guides to help with key decisions for production clusters](https://github.com/kubernetes/kubernetes/issues/10100)
   * Selecting a networking model
   * Managing a CA
