@@ -61,11 +61,13 @@ Starting points:
 For people starting from scratch:
 http://kubernetes.io/docs/getting-started-guides/scratch/
 
+We should simplify this as much as possible, and clearly document it.
+
 To do:
 * Finish [converting components to use configuration files rather than command-line flags](https://github.com/kubernetes/kubernetes/issues/12245)
 * Facilitate [managing that configuration using ConfigMap](https://github.com/kubernetes/kubernetes/issues/1627)
 * Adequately document how to configure our components. 
-* [Create guides to help with key decisions](https://github.com/kubernetes/kubernetes/issues/10100)
+* [Create guides to help with key decisions for production clusters](https://github.com/kubernetes/kubernetes/issues/10100)
   * Selecting a networking model
   * Managing a CA
   * Managing user authentication and authorization
