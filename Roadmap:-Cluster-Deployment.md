@@ -34,6 +34,8 @@ To do:
 
 For people who want to get Kubernetes running painlessly on an arbitrary set of machines -- any cloud provider (or bare metal), any OS distro, any networking infrastructure. Porting work should be minimized via separation of concerns and ease of modification. Not intended to be highly optimized, but the cluster should be reliable.
 
+Also a reference implementation for people who want to understand how to build Kubernetes clusters from scratch.
+
 To facilitate this, we aim to provide an understandable, declarative, decoupled infrastructure provisioning implementation and a portable cluster bootstrapping implementation.
 
 See also:
