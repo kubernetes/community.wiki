@@ -79,6 +79,8 @@ To do:
 
 ## Highly configurable solution
 
+Not entirely sure we want this, nor that it's feasible to maintain. Composable, pluggable pieces is probably going to work better than ultra-configurability.
+
 Support all commonly desired configurations, such as:
 * cloud provider (including bare metal)
 * OS distro
