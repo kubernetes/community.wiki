@@ -47,6 +47,7 @@ To do:
 * [Dockerize](https://github.com/kubernetes/kubernetes/issues/246) all the components in order to achieve OS-distro independence
 * [Self-host](https://github.com/kubernetes/kubernetes/issues/18735) as much as possible, such as using Deployment, DaemonSet, [ConfigMap](https://github.com/kubernetes/kubernetes/issues/1627)
   * [Kubelet checkpointing](https://github.com/kubernetes/kubernetes/issues/489) in order to reliably run control-plane components without static pods
+  * [Run Kubelet in a container](https://github.com/kubernetes/kubernetes/issues/4869)
   * [DaemonSet updates](https://github.com/kubernetes/community/wiki/Roadmap:-DaemonSet)
   * [DaemonSet for bootstrapping](https://github.com/kubernetes/kubernetes/issues/15324)
 * Adopt a default network overlay
