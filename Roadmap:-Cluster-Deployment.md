@@ -36,7 +36,15 @@ For people who want to get Kubernetes running painlessly on an arbitrary set of 
 
 Also a reference implementation for people who want to understand how to build Kubernetes clusters from scratch.
 
-To facilitate this, we aim to provide an understandable, declarative, decoupled infrastructure provisioning implementation and a portable cluster bootstrapping implementation.
+Ideally cluster scaling and upgrades would be supported by this implementation.
+
+To facilitate this, we aim to provide an understandable, declarative, decoupled infrastructure provisioning implementation and a portable cluster bootstrapping implementation. Networking setup needs to be decoupled, so it can be swapped out with alternative implementations.
+
+For portability, all components need to be containerized and we need a default network overlay solution.
+
+Eventually, we'd like to entirely eliminate the need for Chef/Puppet/Ansible/Salt. We shouldn't need to copy files around to host filesystems.
+
+For simplicity, users shouldn't need to install/launch more than one component or execute more than one command per node. This could be achieved a variety of ways: monolithic binaries, monolithic containers, a launcher/controller container that spawns other containers, etc. 
 
 Once we have this, we should delete out-of-date, untested "getting-started guides" ([example broken cluster debugging thread](https://github.com/kubernetes/dashboard/issues/971)).
 
