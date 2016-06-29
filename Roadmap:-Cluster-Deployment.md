@@ -18,6 +18,8 @@ See also:
 * https://github.com/kubernetes/kubernetes/labels/area%2Fbootstrapping
 * https://github.com/kubernetes/kubernetes/labels/area%2Fcluster-lifecycle
 
+We need to improve support/behavior for cluster updates/upgrades, as well. TODO: make a list of open issues. Examples include [feature gating](https://github.com/kubernetes/kubernetes/issues/4855), [node upgrades](https://github.com/kubernetes/kubernetes/issues/6079), and [node draining](https://github.com/kubernetes/kubernetes/issues/6080).
+
 ## Single-node laptop/development cluster
 
 Should be sufficient to kick the tires for most examples and for local development. Should be dead simple to use and highly opinionated rather than configurable.
