@@ -38,6 +38,8 @@ Also a reference implementation for people who want to understand how to build K
 
 To facilitate this, we aim to provide an understandable, declarative, decoupled infrastructure provisioning implementation and a portable cluster bootstrapping implementation.
 
+Once we have this, we should delete out-of-date, untested "getting-started guides" ([example broken cluster debugging thread](https://github.com/kubernetes/dashboard/issues/971)).
+
 See also:
 * [kubernetes-anywhere umbrella issue](https://github.com/kubernetes/kubernetes-anywhere/issues/127)
 * https://github.com/kubernetes/kubernetes/blob/master/docs/proposals/cluster-deployment.md
