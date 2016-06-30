@@ -67,6 +67,8 @@ To do:
 * Adopt a default network overlay
 * [Link etcd and the master components](https://github.com/kubernetes/kubernetes/issues/5755) into a monolithic [monokube-like](https://github.com/polvi/monokube) binary and/or [finish hyperkube](https://github.com/kubernetes/kubernetes/issues/16508)
 * [Replace multi-node Docker getting-started guide](https://github.com/kubernetes/kubernetes/issues/24114)
+* Make it easy to get the right version of Docker on major Linux distros (e.g., apt-get install...)
+  * It's easy to get the wrong version: docker, docker.io, docker-engine, ...
 
 Starting points:
 * https://github.com/kubernetes/kube-deploy/tree/master/min-turnup
