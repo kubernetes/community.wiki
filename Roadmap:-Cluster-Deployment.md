@@ -122,9 +122,9 @@ Support all commonly desired configurations, such as:
 * multi-zone
 * K8s component configuration
 
-## Cluster management tool
+## Production-grade, easy-to-use cluster management tool
 
-Easy to use and opinionated.
+Easy to use and opinionated. No shell scripts. Acceptable for production use.
 
 Examples:
 * [Kube-AWS](https://github.com/coreos/coreos-kubernetes/tree/master/multi-node/aws)
