@@ -64,7 +64,8 @@ To do:
   * [Run Kubelet in a container](https://github.com/kubernetes/kubernetes/issues/4869)
   * [DaemonSet updates](https://github.com/kubernetes/community/wiki/Roadmap:-DaemonSet)
   * [DaemonSet for bootstrapping](https://github.com/kubernetes/kubernetes/issues/15324)
-* Adopt a default network overlay
+* Adopt a default network overlay, but enable others to be swapped in via composition
+  * Need to make it clear that this is for simplicity and portability, but isn't the only option
 * [Link etcd and the master components](https://github.com/kubernetes/kubernetes/issues/5755) into a monolithic [monokube-like](https://github.com/polvi/monokube) binary and/or [finish hyperkube](https://github.com/kubernetes/kubernetes/issues/16508)
 * [Replace multi-node Docker getting-started guide](https://github.com/kubernetes/kubernetes/issues/24114)
 * Make it easy to get the right version of Docker on major Linux distros (e.g., apt-get install...)
