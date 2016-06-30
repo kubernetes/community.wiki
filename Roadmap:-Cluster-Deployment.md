@@ -82,6 +82,7 @@ We should simplify this as much as possible, and clearly document it.
 
 To do:
 * Documentation
+  * [Document how to set up a cluster](https://docs.google.com/document/d/1c4DMomZgS1i6AlKbb_8CiTcuimotkcJZAqJtQTN1iqc/edit#heading=h.58fpuhrw9g2o)
   * Adequately document how to configure our components. 
     * Improve/simplify/organize command help
     * Hide/remove/deemphasize test-only options
