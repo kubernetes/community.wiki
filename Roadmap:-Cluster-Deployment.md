@@ -93,6 +93,10 @@ To do:
     * Link to instructions about how to manage etcd
     * Link to [Chubby paper](http://static.googleusercontent.com/media/research.google.com/en//archive/chubby-osdi06.pdf)
   * Document system requirements
+    * OS distro versions
+    * kernel configuration
+    * resources
+    * IP forwarding
   * [Document how to set up a cluster](https://docs.google.com/document/d/1c4DMomZgS1i6AlKbb_8CiTcuimotkcJZAqJtQTN1iqc/edit#heading=h.58fpuhrw9g2o)
   * Adequately document how to configure our components. 
     * Improve/simplify/organize command help
