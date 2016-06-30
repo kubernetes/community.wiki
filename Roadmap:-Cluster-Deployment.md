@@ -86,6 +86,7 @@ To do:
   * Adequately document how to configure our components. 
     * Improve/simplify/organize command help
     * Hide/remove/deemphasize test-only options
+  * Document how to integrate IAM
   * [Create guides to help with key decisions for production clusters](https://github.com/kubernetes/kubernetes/issues/10100)
     * Selecting a networking model
     * Managing a CA
