@@ -100,6 +100,7 @@ To do:
   * [Cluster config](https://github.com/kubernetes/kubernetes/issues/19831)
   * Reduce external dependencies
     * APIs for reusable building blocks, such as [TLS bootstrap](https://github.com/kubernetes/kubernetes/issues/18112), [certificate signing for addons](https://github.com/kubernetes/kubernetes/issues/11725), [teardown](https://github.com/kubernetes/kubernetes/issues/4630)
+  * Need key/cert rotation ([master](https://github.com/kubernetes/kubernetes/issues/4672), [service accounts](https://github.com/kubernetes/kubernetes/issues/20165))
   * Finish generalization of [component registration](https://github.com/kubernetes/kubernetes/pull/13216)
 
 ## Highly configurable solution
