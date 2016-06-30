@@ -83,6 +83,7 @@ We should simplify this as much as possible, and clearly document it.
 To do:
 * Finish [converting components to use configuration files rather than command-line flags](https://github.com/kubernetes/kubernetes/issues/12245)
 * Facilitate [managing that configuration using ConfigMap](https://github.com/kubernetes/kubernetes/issues/1627)
+* [Cluster config](https://github.com/kubernetes/kubernetes/issues/19831)
 * Adequately document how to configure our components. 
   * Improve/simplify/organize command help
   * Hide/remove/deemphasize test-only options
