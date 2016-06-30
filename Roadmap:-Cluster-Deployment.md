@@ -32,6 +32,7 @@ See also:
 
 To do:
 * Replace single-node getting-started guides
+  * [Docker single-node](http://kubernetes.io/docs/getting-started-guides/docker/)
 
 ## Portable multi-node cluster understandable reference implementation
 
@@ -40,6 +41,8 @@ For people who want to get Kubernetes running painlessly on an arbitrary set of 
 Also a reference implementation for people who want to understand how to build Kubernetes clusters from scratch.
 
 Ideally cluster scaling and upgrades would be supported by this implementation.
+
+Replace [Docker multi-node guide](http://kubernetes.io/docs/getting-started-guides/docker-multinode/).
 
 To facilitate this, we aim to provide an understandable, declarative, decoupled infrastructure provisioning implementation and a portable cluster bootstrapping implementation. Networking setup needs to be decoupled, so it can be swapped out with alternative implementations.
 
