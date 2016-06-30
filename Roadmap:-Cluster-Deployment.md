@@ -15,6 +15,7 @@ There are a number of tasks/features/changes that would be useful to multiple po
 See also:
 * [Feature-tracking issue](https://github.com/kubernetes/features/issues/11)
 * [Cluster deployment v2](https://github.com/kubernetes/kubernetes/issues/23174)
+* [Shared infrastructure](https://github.com/kubernetes/kube-deploy/issues/123)
 * https://github.com/kubernetes/kubernetes/labels/area%2Fbootstrapping
 * https://github.com/kubernetes/kubernetes/labels/area%2Fcluster-lifecycle
 
