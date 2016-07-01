@@ -142,23 +142,19 @@ Support all commonly desired configurations, such as:
 * multi-zone
 * K8s component configuration
 
-## Production-grade, easy-to-use cluster management tool
+## Production-grade, easy-to-use cluster management tools/services
 
-Easy to use and opinionated. No shell scripts. Acceptable for production use.
+Easy to use and opinionated. Potentially highly optimized. Acceptable for production use. Not necessarily easily portable nor easy to extend/adapt/change.
 
 Examples:
 * [Kube-AWS](https://github.com/coreos/coreos-kubernetes/tree/master/multi-node/aws)
 * [kops](https://github.com/kubernetes/kube-deploy/kops)
 * [Kargo](https://github.com/kubespray/kargo)
   * (is https://github.com/kubernetes/contrib/tree/master/ansible still needed?)
-
-## Cluster as a service
-
-Easy to use, robust, and potentially highly optimized, but therefore also highly opinionated and not very portable nor easy to extend/adapt/change.
-
-Examples:
-* [GKE](https://cloud.google.com/container-engine/)
+* [kompose8](https://github.com/digitalrebar/kompos8)
 * [Tectonic](https://tectonic.com/)
+* [Kraken](https://github.com/samsung-cnct/kraken)
 * [NavOps Launch](https://www.navops.io/launch.html)
 * [Photon Cluster Manager](https://github.com/vmware/photon-controller/tree/master/java/cluster-manager)
 * [Platform 9](https://platform9.com/blog/containers-as-a-service-kubernetes-docker/)
+* [GKE](https://cloud.google.com/container-engine/)
