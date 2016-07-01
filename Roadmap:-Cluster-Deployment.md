@@ -87,7 +87,12 @@ http://kubernetes.io/docs/getting-started-guides/scratch/
 We should simplify this as much as possible, and clearly document it.
 
 To do:
+* Simplify release packaging and installation
+  * Finding and installing the right version of Docker itself can be hard (`apt-get install docker/docker.io/docker-engine` isn't the right thing)
+  * Build rpms, debs?
+* Verify that system requirements have been satisfied (docker version, kernel configuration, etc.)
 * Documentation
+  * What is the latest release, how can I find it, how do I install it, what version of Docker/rkt/etc. is required?
   * An architectural diagram (like the one we use in our presentations) would help, too.
   * Explain the architecture
     * Link to instructions about how to manage etcd
