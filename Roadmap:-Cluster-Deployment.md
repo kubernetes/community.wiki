@@ -58,6 +58,7 @@ See also:
 * [kubernetes-anywhere umbrella issue](https://github.com/kubernetes/kubernetes-anywhere/issues/127)
 * https://github.com/kubernetes/kubernetes/blob/master/docs/proposals/cluster-deployment.md
 * [Bootstrap API](https://github.com/kubernetes/kubernetes/issues/5754)
+* [jbeda's simple setup sketch](https://gist.github.com/jbeda/7e66965a23c40a91521cf6bbc3ebf007)
 
 To do:
 * [Dockerize](https://github.com/kubernetes/kubernetes/issues/246) all the components in order to achieve OS-distro independence
