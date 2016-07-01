@@ -75,7 +75,6 @@ To do:
   * It's easy to get the wrong version: docker, docker.io, docker-engine, ...
 
 Starting points:
-* https://github.com/kubernetes/kube-deploy/tree/master/min-turnup
 * https://github.com/kubernetes/kubernetes-anywhere
 * https://github.com/Capgemini/kubeform
 
