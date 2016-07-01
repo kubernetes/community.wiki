@@ -63,10 +63,12 @@ To do:
 * [Dockerize](https://github.com/kubernetes/kubernetes/issues/246) all the components in order to achieve OS-distro independence
 * [Self-host](https://github.com/kubernetes/kubernetes/issues/18735) as much as possible, such as using Deployment, DaemonSet, [ConfigMap](https://github.com/kubernetes/kubernetes/issues/1627)
   * Eliminate the need to read configurations from local disk
+  * [Dynamic Kubelet configuration](https://github.com/kubernetes/kubernetes/issues/27980)
   * [Kubelet checkpointing](https://github.com/kubernetes/kubernetes/issues/489) in order to reliably run control-plane components without static pods
   * [Run Kubelet in a container](https://github.com/kubernetes/kubernetes/issues/4869)
   * [DaemonSet updates](https://github.com/kubernetes/community/wiki/Roadmap:-DaemonSet)
   * [DaemonSet for bootstrapping](https://github.com/kubernetes/kubernetes/issues/15324)
+  * [Bootkube](https://docs.google.com/document/d/1VNp4CMjPPHevh2_JQGMl-hpz9JSLq3s7HlI87CTjl-8/edit)
 * Adopt a default network overlay, but enable others to be swapped in via composition
   * Need to make it clear that this is for simplicity and portability, but isn't the only option
 * [Link etcd and the master components](https://github.com/kubernetes/kubernetes/issues/5755) into a monolithic [monokube-like](https://github.com/polvi/monokube) binary and/or [finish hyperkube](https://github.com/kubernetes/kubernetes/issues/16508)
@@ -121,6 +123,7 @@ To do:
     * APIs for reusable building blocks, such as [TLS bootstrap](https://github.com/kubernetes/kubernetes/issues/18112), [certificate signing for addons](https://github.com/kubernetes/kubernetes/issues/11725), [teardown](https://github.com/kubernetes/kubernetes/issues/4630)
   * Need key/cert rotation ([master](https://github.com/kubernetes/kubernetes/issues/4672), [service accounts](https://github.com/kubernetes/kubernetes/issues/20165))
   * Finish generalization of [component registration](https://github.com/kubernetes/kubernetes/pull/13216)
+  * [Improve addon management](https://github.com/kubernetes/features/issues/18)
 
 ## Highly configurable solution
 
