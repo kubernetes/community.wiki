@@ -148,8 +148,9 @@ Easy to use and opinionated. No shell scripts. Acceptable for production use.
 
 Examples:
 * [Kube-AWS](https://github.com/coreos/coreos-kubernetes/tree/master/multi-node/aws)
-* [UpUp](https://github.com/kubernetes/kube-deploy/tree/master/upup)
+* [kops](https://github.com/kubernetes/kube-deploy/kops)
 * [Kargo](https://github.com/kubespray/kargo)
+  * (is https://github.com/kubernetes/contrib/tree/master/ansible still needed?)
 
 ## Cluster as a service
 
