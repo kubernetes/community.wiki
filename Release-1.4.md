@@ -1,13 +1,11 @@
-_(in draft; written June 3, last update June 7)_
-
 #A Brief History
 - Kubernetes 1.0 - July 21, 2015
 - Kubernetes 1.1 - November 9, 2015 (+3mo19d or 15w6d)
 - Kubernetes 1.2 - March 17, 2016 (+4mo8d or 18w3d - included holidays)
-- Kubernetes 1.3 - June 24, 2016 (+3mo7d or 14w1d)
+- Kubernetes 1.3 - July 1, 2016 (+3mo14d or 15w1d)
 
 #Proposed timeline
-Kubernetes 1.3 ships June 24 ([schedule](https://github.com/kubernetes/kubernetes/wiki/Release-1.3)).  To land 2 more releases in 2016, we should aim for 1.5 in early December (late December is a holiday period), and work back.  December 9 is a decent choice (and allows slip without landing during the holidays, if absolutely necessary).
+Kubernetes 1.3 ships June 24 ([schedule](https://github.com/kubernetes/kubernetes/wiki/Release-1.3)) (actual was July 1).  To land 2 more releases in 2016, we should aim for 1.5 in early December (late December is a holiday period), and work back.  December 9 is a decent choice (and allows slip without landing during the holidays, if absolutely necessary).
 
 A proposal so far has been to not immediately enter 1.4 after 1.3, and to actually build in a week for focusing on flakes and testing across our dev community.
 
