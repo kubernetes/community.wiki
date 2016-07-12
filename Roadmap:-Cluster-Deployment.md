@@ -84,7 +84,8 @@ Starting points:
 ## Cluster-building toolkit
 
 For people starting from scratch:
-http://kubernetes.io/docs/getting-started-guides/scratch/
+* http://kubernetes.io/docs/getting-started-guides/scratch/
+* https://github.com/kelseyhightower/kubernetes-the-hard-way
 
 We should simplify this as much as possible, and clearly document it.
 
