@@ -55,6 +55,7 @@ For simplicity, users shouldn't need to install/launch more than one component o
 Once we have this, we should delete out-of-date, untested "getting-started guides" ([example broken cluster debugging thread](https://github.com/kubernetes/dashboard/issues/971)).
 
 See also:
+* [Summary proposal](https://github.com/kubernetes/kubernetes-anywhere/blob/master/PROPOSAL.md)
 * [kubernetes-anywhere umbrella issue](https://github.com/kubernetes/kubernetes-anywhere/issues/127)
 * https://github.com/kubernetes/kubernetes/blob/master/docs/proposals/cluster-deployment.md
 * [Bootstrap API](https://github.com/kubernetes/kubernetes/issues/5754)
