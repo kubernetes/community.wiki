@@ -86,6 +86,7 @@ Starting points:
 For people starting from scratch:
 * http://kubernetes.io/docs/getting-started-guides/scratch/
 * https://github.com/kelseyhightower/kubernetes-the-hard-way
+* https://news.ycombinator.com/item?id=12022215
 
 We should simplify this as much as possible, and clearly document it.
 
