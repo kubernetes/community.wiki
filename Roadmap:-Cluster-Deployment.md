@@ -1,6 +1,6 @@
 WIP
 
-Cluster deployment (infrastructure provisioning and bootstrapping Kubernetes), scaling, upgrades, and turndown.
+Cluster lifecycle includes deployment (infrastructure provisioning and bootstrapping Kubernetes), scaling, upgrades, and turndown.
 
 Owner: @kubernetes/sig-cluster-lifecycle (kubernetes-sig-cluster-lifecycle at googlegroups.com, sig-cluster-lifecycle on slack)
 
@@ -14,10 +14,11 @@ There are a number of tasks/features/changes that would be useful to multiple po
 
 See also:
 * [Feature-tracking issue](https://github.com/kubernetes/features/issues/11)
-* [Cluster deployment v2](https://github.com/kubernetes/kubernetes/issues/23174)
-* [Shared infrastructure](https://github.com/kubernetes/kube-deploy/issues/123)
+* [Cluster deployment v2 issue](https://github.com/kubernetes/kubernetes/issues/23174)
+* [Shared infrastructure issue](https://github.com/kubernetes/kube-deploy/issues/123)
 * https://github.com/kubernetes/kubernetes/labels/area%2Fbootstrapping
 * https://github.com/kubernetes/kubernetes/labels/area%2Fcluster-lifecycle
+* [Deployment DX Notes](https://docs.google.com/document/d/1jAQ5H222pJzpv-m0OsezZgdhdkf299E7H8Q9yzNrAjg/edit#)
 
 We need to improve support/behavior for cluster updates/upgrades, as well. TODO: make a list of open issues. Examples include [feature gating](https://github.com/kubernetes/kubernetes/issues/4855), [node upgrades](https://github.com/kubernetes/kubernetes/issues/6079), and [node draining](https://github.com/kubernetes/kubernetes/issues/6080).
 
@@ -36,7 +37,7 @@ To do:
 
 ## Portable multi-node cluster understandable reference implementation
 
-For people who want to get Kubernetes running painlessly on an arbitrary set of machines -- any cloud provider (or bare metal), any OS distro, any networking infrastructure. Porting work should be minimized via separation of concerns and ease of modification. Not intended to be highly optimized, but the cluster should be reliable.
+For people who want to get Kubernetes running painlessly on an arbitrary set of machines -- any cloud provider (or bare metal), any OS distro, any networking infrastructure. Porting work should be minimized via separation of concerns (composition) and ease of modification rather than automated configuration transformation. Not intended to be highly optimized by default, but the cluster should be reliable.
 
 Also a reference implementation for people who want to understand how to build Kubernetes clusters from scratch.
 
