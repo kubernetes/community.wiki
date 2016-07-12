@@ -92,6 +92,22 @@ For people starting from scratch:
 
 We should simplify this as much as possible, and clearly document it.
 
+This is probably the only viable way to support people who want to do significant customization:
+* cloud provider (including bare metal)
+* OS distro
+* cluster size
+* master and worker node configurations
+* networking solution and parameters (e.g., CIDR)
+* container runtime (Docker or rkt) and its configuration
+* monitoring solutions
+* logging solutions
+* ingress controller
+* image registry
+* IAM
+* HA
+* multi-zone
+* K8s component configuration
+
 To do:
 * Simplify release packaging and installation
   * Finding and installing the right version of Docker itself can be hard (`apt-get install docker/docker.io/docker-engine` isn't the right thing)
@@ -129,26 +145,6 @@ To do:
   * Need key/cert rotation ([master](https://github.com/kubernetes/kubernetes/issues/4672), [service accounts](https://github.com/kubernetes/kubernetes/issues/20165))
   * Finish generalization of [component registration](https://github.com/kubernetes/kubernetes/pull/13216)
   * [Improve addon management](https://github.com/kubernetes/features/issues/18)
-
-## Highly configurable solution
-
-Not entirely sure we want this, nor that it's feasible to maintain. Composable, pluggable pieces is probably going to work better than ultra-configurability.
-
-Support all commonly desired configurations, such as:
-* cloud provider (including bare metal)
-* OS distro
-* cluster size
-* master and worker node configurations
-* networking solution and parameters (e.g., CIDR)
-* container runtime (Docker or rkt) and its configuration
-* monitoring solutions
-* logging solutions
-* ingress controller
-* image registry
-* IAM
-* HA
-* multi-zone
-* K8s component configuration
 
 ## Production-grade, easy-to-use cluster management tools/services
 
