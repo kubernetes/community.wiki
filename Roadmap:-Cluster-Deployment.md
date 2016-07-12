@@ -15,7 +15,6 @@ See also:
 * [Cluster deployment v2 issue](https://github.com/kubernetes/kubernetes/issues/23174)
 * [Shared infrastructure issue](https://github.com/kubernetes/kube-deploy/issues/123)
 * [Kube-up replacement that works for everyone](https://github.com/kubernetes/kubernetes/issues/23478)
-* https://github.com/kubernetes/kubernetes/labels/area%2Fbootstrapping
 * https://github.com/kubernetes/kubernetes/labels/area%2Fcluster-lifecycle
 * [Deployment DX Notes](https://docs.google.com/document/d/1jAQ5H222pJzpv-m0OsezZgdhdkf299E7H8Q9yzNrAjg/edit#)
 
