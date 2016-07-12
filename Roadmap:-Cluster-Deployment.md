@@ -83,7 +83,7 @@ Starting points:
 * https://github.com/kubernetes/kubernetes-anywhere
 * https://github.com/Capgemini/kubeform
 
-## Cluster-building toolkit
+## Building a cluster from scratch
 
 For people starting from scratch:
 * http://kubernetes.io/docs/getting-started-guides/scratch/
