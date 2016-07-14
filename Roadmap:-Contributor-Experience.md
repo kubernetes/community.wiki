@@ -14,11 +14,11 @@ Action Items:
 * [Use multiple repos](https://github.com/kubernetes/kubernetes/issues/24343)
   * [Make the bot work on all repos](https://github.com/kubernetes/contrib/issues/1304)
   * Move docs/{devel,proposals,design} out of the kubernetes repo
-  * Move cloudproviders out of the kubernetes repo
+  * [Move cloudproviders out of the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/2770)
   * [Move code in contrib to more specific repos](https://github.com/kubernetes/contrib/issues/762)
 * PR and issue automation
   * [Finish OWNERS and distinguish approvers from reviewers](https://github.com/kubernetes/contrib/pull/474#issuecomment-226249631)
-    * Institute a multi-phase review process, including an opportunity for "shadow reviewers" to take a stab before the more experienced reviewer checks it over.
+    * Institute a multi-phase review process, including an opportunity for "shadow reviewers" to take a stab before the more experienced reviewer checks it over. Initial vetting, detailed review, final approval.
   * Mine git history to update pools of potential reviewers and add them to component-centric github teams
   * [Detect new contributors](https://github.com/kubernetes/contrib/issues/1090)
   * [Ping, reassign PRs](https://github.com/kubernetes/kubernetes/issues/24844) ([contrib issue](https://github.com/kubernetes/contrib/issues/869))
@@ -31,6 +31,7 @@ Action Items:
 * Develop a code "readability" / onboarding process, to ensure that contributors know our conventions and standards with respect to testing, docs, etc. Fixing some number of project-health issues.
 * Develop a "karma" system
 * Overhaul developer docs (docs/devel)
+  * Add onboarding docs
 * Unify docs/proposals and docs/design
 * Define responsibilities for owners/maintainers: maintaining docs, fixing tests, user support, PR reviews, issue triage, etc.
 * Establish contributor ladder progression
@@ -40,3 +41,4 @@ Action Items:
 * [PR metrics dashboard](https://github.com/kubernetes/contrib/issues/1096)
 * Cleanup help-wanted labels, maybe subcategorize them, and ensure the issues are actionable by new contributors
 * Run pre-commit checkers as tests instead
+* Institute design/API reviews
