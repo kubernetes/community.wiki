@@ -9,6 +9,9 @@ Action Items:
   * [Stop checking in generated code](https://github.com/kubernetes/kubernetes/issues/8830)
   * Stop checking in generated docs
 * [Use multiple repos](https://github.com/kubernetes/kubernetes/issues/24343)
+  * [Make the bot work on all repos](https://github.com/kubernetes/contrib/issues/1304)
   * Move docs/{devel,proposals,design} out of the kubernetes repo
   * Move cloudproviders out of the kubernetes repo
 * PR and issue automation
+  * [Ping, reassign PRs](https://github.com/kubernetes/kubernetes/issues/24844) ([contrib issue](https://github.com/kubernetes/contrib/issues/869))
+* [kubernetes.github.io automation](https://github.com/kubernetes/kubernetes.github.io/issues?q=is%3Aopen+is%3Aissue+label%3AAutomation)
