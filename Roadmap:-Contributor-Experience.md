@@ -23,8 +23,17 @@ Action Items:
   * [Detect new contributors](https://github.com/kubernetes/contrib/issues/1090)
   * [Ping, reassign PRs](https://github.com/kubernetes/kubernetes/issues/24844) ([contrib issue](https://github.com/kubernetes/contrib/issues/869))
   * Issue auto-categorization
+  * Tie github notifications to labels
+* PR and issue templates
 * [kubernetes.github.io automation](https://github.com/kubernetes/kubernetes.github.io/issues?q=is%3Aopen+is%3Aissue+label%3AAutomation)
 * [Contributor leaderboard](https://github.com/kubernetes/contrib/issues/1029)
-* Develop a code "readability" process, to ensure that contributors know our conventions and standards with respect to testing, docs, etc.
+* Develop a code "readability" / onboarding process, to ensure that contributors know our conventions and standards with respect to testing, docs, etc. Fixing some number of project-health issues.
+* Develop a "karma" system
+* Overhaul developer docs (docs/devel)
+* Unify docs/proposals and docs/design
+* Define responsibilities for owners/maintainers: maintaining docs, fixing tests, user support, PR reviews, issue triage, etc.
+* Establish contributor ladder progression
 * [Release automation](https://docs.google.com/document/d/1OhAjw5YIb_Z0z9-r5QiVovjF1BDOzfo45CgcptVfTgI/edit?ts=57804a39#heading=h.cb3g32ipq9z2)
 * Stackoverflow dashboard of unanswered questions
+* [Evaluate Docker's processes and tools](https://github.com/kubernetes/contrib/issues/1219)
+* [PR metrics dashboard](https://github.com/kubernetes/contrib/issues/1096)
