@@ -40,7 +40,7 @@ If you'd like to contribute, please read the [conventions](https://github.com/ku
 ### Improve help / error messages / output 
 * Make kubectl functionality more discoverable
   * [Overhaul kubectl help](https://github.com/kubernetes/kubernetes/issues/16089)
-    * [Print "Usage" at the bottom](https://github.com/kubernetes/kubernetes/issues/7496)
+    * ~~[Print "Usage" at the bottom](https://github.com/kubernetes/kubernetes/issues/7496)~~
     * Add keywords (critical words) to help 
     * List valid resources for each command 
     * Make short description of each command more concrete; use the same language for each command 
