@@ -34,6 +34,7 @@ Action Items:
   * Add onboarding docs
 * Unify docs/proposals and docs/design
 * Define responsibilities for owners/maintainers: maintaining docs, fixing tests, user support, PR reviews, issue triage, etc.
+* Identify reviewers/shepherds for features
 * Establish contributor ladder progression
 * [Release automation](https://docs.google.com/document/d/1OhAjw5YIb_Z0z9-r5QiVovjF1BDOzfo45CgcptVfTgI/edit?ts=57804a39#heading=h.cb3g32ipq9z2)
 * Stackoverflow dashboard of unanswered questions
