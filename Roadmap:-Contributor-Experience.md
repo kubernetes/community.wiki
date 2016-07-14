@@ -25,6 +25,7 @@ Action Items:
   * Issue auto-categorization
   * Tie github notifications to labels
 * PR and issue templates
+* Develop a sustainable process for issue management
 * [kubernetes.github.io automation](https://github.com/kubernetes/kubernetes.github.io/issues?q=is%3Aopen+is%3Aissue+label%3AAutomation)
 * [Contributor leaderboard](https://github.com/kubernetes/contrib/issues/1029)
 * Develop a code "readability" / onboarding process, to ensure that contributors know our conventions and standards with respect to testing, docs, etc. Fixing some number of project-health issues.
@@ -37,3 +38,4 @@ Action Items:
 * Stackoverflow dashboard of unanswered questions
 * [Evaluate Docker's processes and tools](https://github.com/kubernetes/contrib/issues/1219)
 * [PR metrics dashboard](https://github.com/kubernetes/contrib/issues/1096)
+* Cleanup help-wanted labels, maybe subcategorize them, and ensure the issues are actionable by new contributors
