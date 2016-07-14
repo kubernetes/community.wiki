@@ -39,3 +39,4 @@ Action Items:
 * [Evaluate Docker's processes and tools](https://github.com/kubernetes/contrib/issues/1219)
 * [PR metrics dashboard](https://github.com/kubernetes/contrib/issues/1096)
 * Cleanup help-wanted labels, maybe subcategorize them, and ensure the issues are actionable by new contributors
+* Run pre-commit checkers as tests instead
