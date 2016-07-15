@@ -20,6 +20,7 @@ Owner: @kubernetes/contributor-experience
   * [Ping, reassign PRs](https://github.com/kubernetes/kubernetes/issues/24844) ([contrib issue](https://github.com/kubernetes/contrib/issues/869))
   * [Automatically add retest-not-required](https://github.com/kubernetes/contrib/issues/915)
   * [Issue auto-categorization](https://github.com/kubernetes/kubernetes/issues/24555)
+  * [Automatic label application](https://github.com/kubernetes/kubernetes/issues/24169)
   * Tie github notifications to labels
 * [PR and issue templates](https://github.com/kubernetes/kubernetes/issues/21437)
 * [kubernetes.github.io automation](https://github.com/kubernetes/kubernetes.github.io/issues?q=is%3Aopen+is%3Aissue+label%3AAutomation)
