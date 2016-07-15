@@ -28,10 +28,12 @@ Owner: @kubernetes/contributor-experience
 * Dashboards
   * [PR metrics dashboard](https://github.com/kubernetes/contrib/issues/1096)
   * [Contributor leaderboard](https://github.com/kubernetes/contrib/issues/1029)
+  * [Measure build time](https://github.com/kubernetes/kubernetes/issues/3120)
   * Stackoverflow dashboard of unanswered questions
 * [Evaluate Docker's processes and tools](https://github.com/kubernetes/contrib/issues/1219)
 * Run pre-commit checkers as tests
 * [golint](https://github.com/kubernetes/kubernetes/pull/27911)
+* [Recommend a github CLI](https://github.com/kubernetes/contrib/issues/1229)
 
 ## Code organization
 
@@ -63,6 +65,7 @@ Owner: @kubernetes/contributor-experience
 * Overhaul developer docs (docs/devel)
   * [Add onboarding docs](https://github.com/kubernetes/kubernetes/issues/23033)
   * [Style guide](https://github.com/kubernetes/kubernetes/issues/28322)
+  * [Contributor workflow](https://github.com/kubernetes/kubernetes/issues/7335)
 * Unify docs/proposals and docs/design
 * [API documentation overhaul](https://github.com/kubernetes/kubernetes/issues/19680)
 
