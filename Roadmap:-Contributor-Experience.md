@@ -61,7 +61,7 @@ Owner: @kubernetes/contributor-experience
 ## Documentation
 
 * Overhaul developer docs (docs/devel)
-  * Add onboarding docs
+  * [Add onboarding docs](https://github.com/kubernetes/kubernetes/issues/23033)
   * [Style guide](https://github.com/kubernetes/kubernetes/issues/28322)
 * Unify docs/proposals and docs/design
 * [API documentation overhaul](https://github.com/kubernetes/kubernetes/issues/19680)
