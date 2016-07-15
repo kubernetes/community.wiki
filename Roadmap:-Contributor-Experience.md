@@ -12,6 +12,7 @@ Big problems include:
 * Lack of processes for growing leadership within the community
 * Trying to maintain a large monorepo in github, which is intended for small repos and teams
 * Lack of clear, clean support for building atop Kubernetes 
+* Insufficient project-wide (cross-SIG) communication and coordination
 
 ## Core
 
