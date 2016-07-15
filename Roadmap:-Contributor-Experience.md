@@ -18,6 +18,7 @@ Owner: @kubernetes/contributor-experience
   * [Finish OWNERS and distinguish approvers from reviewers](https://github.com/kubernetes/contrib/pull/474#issuecomment-226249631)
   * [Detect new contributors](https://github.com/kubernetes/contrib/issues/1090)
   * [Ping, reassign PRs](https://github.com/kubernetes/kubernetes/issues/24844) ([contrib issue](https://github.com/kubernetes/contrib/issues/869))
+  * [Automatically add retest-not-required](https://github.com/kubernetes/contrib/issues/915)
   * Issue auto-categorization
   * Tie github notifications to labels
 * PR and issue templates
@@ -60,6 +61,7 @@ Owner: @kubernetes/contributor-experience
 
 * Overhaul developer docs (docs/devel)
   * Add onboarding docs
+  * [Style guide](https://github.com/kubernetes/kubernetes/issues/28322)
 * Unify docs/proposals and docs/design
 * [API documentation overhaul](https://github.com/kubernetes/kubernetes/issues/19680)
 
