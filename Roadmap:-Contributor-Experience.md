@@ -1,6 +1,6 @@
-Developing and sustaining a healthy community of contributors is critical to scaling the project and growing the ecosystem. We need to ensure our contributors are happy and productive, we need to break the [commit-rate ceiling we hit in July 2015](https://github.com/kubernetes/kubernetes/graphs/contributors), and we need to get the monotonically growing PR merge latency and numbers of open PRs and issues under control. 
-
 Owner: @kubernetes/contributor-experience
+
+Developing and sustaining a healthy community of contributors is critical to scaling the project and growing the ecosystem. We need to ensure our contributors are happy and productive, we need to break the [commit-rate ceiling we hit in July 2015](https://github.com/kubernetes/kubernetes/graphs/contributors), and we need to get the monotonically growing PR merge latency and numbers of open PRs and issues under control. 
 
 Big problems include:
 * Too many notifications, which are insufficiently targeted and have too little context, as well as missing notifications for important events
