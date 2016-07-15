@@ -1,13 +1,11 @@
 Developing and sustaining a healthy community of contributors is critical to scaling the project and growing the ecosystem. We need to ensure our contributors are happy and productive, and we need to break the [commit-rate ceiling we hit in July 2015](https://github.com/kubernetes/kubernetes/graphs/contributors).
 
-
 Owner: @kubernetes/contributor-experience
-
-WIP
 
 ## Core
 
 * Supported client libraries in Go, Python, Ruby, Javascript, Java
+  * [Swagger 2.0, bug fixes, and extensions](https://github.com/kubernetes/kubernetes/issues/25716)
 
 ## Tooling
 
@@ -31,6 +29,7 @@ WIP
   * Stackoverflow dashboard of unanswered questions
 * [Evaluate Docker's processes and tools](https://github.com/kubernetes/contrib/issues/1219)
 * Run pre-commit checkers as tests
+* [golint](https://github.com/kubernetes/kubernetes/pull/27911)
 
 ## Code organization
 
@@ -51,6 +50,9 @@ WIP
 * Define responsibilities for owners/maintainers: maintaining docs, fixing tests, user support, PR reviews, issue triage, etc.
 * Identify reviewers/shepherds for features
 * Establish contributor ladder progression
+  * Firm up progression criteria
+  * Decide linkage (or not) to github perms
+* Clear criteria for removing maintainers
 * Cleanup help-wanted labels, maybe subcategorize them, and ensure the issues are actionable by new contributors
 * Institute design/API reviews
 
@@ -59,3 +61,9 @@ WIP
 * Overhaul developer docs (docs/devel)
   * Add onboarding docs
 * Unify docs/proposals and docs/design
+* [API documentation overhaul](https://github.com/kubernetes/kubernetes/issues/19680)
+
+## Debt cleanup
+
+* Delete `revert-*` branches
+* Delete gh-pages and doc placeholders in the kubernetes repo
