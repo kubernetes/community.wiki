@@ -4,7 +4,7 @@ Owner: @kubernetes/contributor-experience
 
 ## Core
 
-* Supported client libraries in Go, Python, Ruby, Javascript, Java
+* [Supported client libraries in Go, Python, Ruby, Javascript, Java](https://github.com/kubernetes/kubernetes/issues/22405)
   * [Swagger 2.0, bug fixes, and extensions](https://github.com/kubernetes/kubernetes/issues/25716)
 
 ## Tooling
