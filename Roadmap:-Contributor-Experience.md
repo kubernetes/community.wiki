@@ -34,6 +34,7 @@ Owner: @kubernetes/contributor-experience
 * [Run pre-commit checkers as tests instead](https://github.com/kubernetes/kubernetes/issues/15630)
 * [golint](https://github.com/kubernetes/kubernetes/pull/27911)
 * [Recommend a github CLI](https://github.com/kubernetes/contrib/issues/1229)
+* [PR dashboard](https://paste.googleplex.com/6273627959853056)
 
 ## Code organization
 
