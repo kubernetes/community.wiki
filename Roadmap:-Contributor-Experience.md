@@ -21,7 +21,7 @@ Owner: @kubernetes/contributor-experience
   * [Automatically add retest-not-required](https://github.com/kubernetes/contrib/issues/915)
   * [Issue auto-categorization](https://github.com/kubernetes/kubernetes/issues/24555)
   * Tie github notifications to labels
-* PR and issue templates
+* [PR and issue templates](https://github.com/kubernetes/kubernetes/issues/21437)
 * [kubernetes.github.io automation](https://github.com/kubernetes/kubernetes.github.io/issues?q=is%3Aopen+is%3Aissue+label%3AAutomation)
 * [Release automation](https://docs.google.com/document/d/1OhAjw5YIb_Z0z9-r5QiVovjF1BDOzfo45CgcptVfTgI/edit?ts=57804a39#heading=h.cb3g32ipq9z2)
 * Dashboards
