@@ -1,45 +1,61 @@
-Developing and sustaining a healthy community of external contributors is critical to scaling the project and growing the ecosystem. We need to ensure our contributors are happy and productive.
+Developing and sustaining a healthy community of contributors is critical to scaling the project and growing the ecosystem. We need to ensure our contributors are happy and productive, and we need to break the [commit-rate ceiling we hit in July 2015](https://github.com/kubernetes/kubernetes/graphs/contributors).
+
 
 Owner: @kubernetes/contributor-experience
 
 WIP
 
-Action Items:
+## Core
+
+* Supported client libraries in Go, Python, Ruby, Javascript, Java
+
+## Tooling
 
 * [CNCF CLA](https://github.com/kubernetes/kubernetes/issues/27796)
 * [Fix test and rebase issues](https://docs.google.com/document/d/1jnGRrZymgnXoVUNnZVER_TOKH_Z11VvsKxlLxU1gg0A/edit#)
   * [Umbrella issue](https://github.com/kubernetes/kubernetes/issues/24753)
-  * [Stop checking in generated code](https://github.com/kubernetes/kubernetes/issues/8830)
-  * Stop checking in generated docs
-* [Use multiple repos](https://github.com/kubernetes/kubernetes/issues/24343)
-  * [Make the bot work on all repos](https://github.com/kubernetes/contrib/issues/1304)
-  * Move docs/{devel,proposals,design} out of the kubernetes repo
-  * [Move cloudproviders out of the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/2770)
-  * [Move code in contrib to more specific repos](https://github.com/kubernetes/contrib/issues/762)
+  * [Stop checking in generated code into the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/8830)
+  * Stop checking in generated docs into the kubernetes repo
 * PR and issue automation
   * [Finish OWNERS and distinguish approvers from reviewers](https://github.com/kubernetes/contrib/pull/474#issuecomment-226249631)
-    * Institute a multi-phase review process, including an opportunity for "shadow reviewers" to take a stab before the more experienced reviewer checks it over. Initial vetting, detailed review, final approval.
-  * Mine git history to update pools of potential reviewers and add them to component-centric github teams
   * [Detect new contributors](https://github.com/kubernetes/contrib/issues/1090)
   * [Ping, reassign PRs](https://github.com/kubernetes/kubernetes/issues/24844) ([contrib issue](https://github.com/kubernetes/contrib/issues/869))
   * Issue auto-categorization
   * Tie github notifications to labels
 * PR and issue templates
-* Develop a sustainable process for issue management
 * [kubernetes.github.io automation](https://github.com/kubernetes/kubernetes.github.io/issues?q=is%3Aopen+is%3Aissue+label%3AAutomation)
-* [Contributor leaderboard](https://github.com/kubernetes/contrib/issues/1029)
-* Develop a code "readability" / onboarding process, to ensure that contributors know our conventions and standards with respect to testing, docs, etc. Fixing some number of project-health issues.
+* [Release automation](https://docs.google.com/document/d/1OhAjw5YIb_Z0z9-r5QiVovjF1BDOzfo45CgcptVfTgI/edit?ts=57804a39#heading=h.cb3g32ipq9z2)
+* Dashboards
+  * [PR metrics dashboard](https://github.com/kubernetes/contrib/issues/1096)
+  * [Contributor leaderboard](https://github.com/kubernetes/contrib/issues/1029)
+  * Stackoverflow dashboard of unanswered questions
+* [Evaluate Docker's processes and tools](https://github.com/kubernetes/contrib/issues/1219)
+* Run pre-commit checkers as tests
+
+## Code organization
+
+* [Use multiple repos](https://github.com/kubernetes/kubernetes/issues/24343)
+  * [Make the bot work on all repos](https://github.com/kubernetes/contrib/issues/1304)
+  * Move docs/{devel,proposals,design} out of the kubernetes repo
+  * [Move cloudproviders out of the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/2770)
+  * [Move code in contrib to more specific repos](https://github.com/kubernetes/contrib/issues/762)
+* [Rationalize directory structure and trim dependencies](https://github.com/kubernetes/kubernetes/issues/4851)
+
+## Process and policy
+
+* Institute a multi-phase review process, including an opportunity for "shadow reviewers" to take a stab before the more experienced reviewer checks it over. Initial vetting, detailed review, final approval.
+* Mine git history to update pools of potential reviewers and add them to component-centric github teams
+* Develop a sustainable process for issue management
+* Develop a code "readability" / onboarding process, to ensure that contributors know our conventions and standards with respect to testing, docs, etc. Fix some number of project-health issues.
 * Develop a "karma" system
-* Overhaul developer docs (docs/devel)
-  * Add onboarding docs
-* Unify docs/proposals and docs/design
 * Define responsibilities for owners/maintainers: maintaining docs, fixing tests, user support, PR reviews, issue triage, etc.
 * Identify reviewers/shepherds for features
 * Establish contributor ladder progression
-* [Release automation](https://docs.google.com/document/d/1OhAjw5YIb_Z0z9-r5QiVovjF1BDOzfo45CgcptVfTgI/edit?ts=57804a39#heading=h.cb3g32ipq9z2)
-* Stackoverflow dashboard of unanswered questions
-* [Evaluate Docker's processes and tools](https://github.com/kubernetes/contrib/issues/1219)
-* [PR metrics dashboard](https://github.com/kubernetes/contrib/issues/1096)
 * Cleanup help-wanted labels, maybe subcategorize them, and ensure the issues are actionable by new contributors
-* Run pre-commit checkers as tests instead
 * Institute design/API reviews
+
+## Documentation
+
+* Overhaul developer docs (docs/devel)
+  * Add onboarding docs
+* Unify docs/proposals and docs/design
