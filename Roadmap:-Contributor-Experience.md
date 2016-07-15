@@ -31,7 +31,7 @@ Owner: @kubernetes/contributor-experience
   * [Measure build time](https://github.com/kubernetes/kubernetes/issues/3120)
   * Stackoverflow dashboard of unanswered questions
 * [Evaluate Docker's processes and tools](https://github.com/kubernetes/contrib/issues/1219)
-* Run pre-commit checkers as tests
+* [Run pre-commit checkers as tests instead](https://github.com/kubernetes/kubernetes/issues/15630)
 * [golint](https://github.com/kubernetes/kubernetes/pull/27911)
 * [Recommend a github CLI](https://github.com/kubernetes/contrib/issues/1229)
 
