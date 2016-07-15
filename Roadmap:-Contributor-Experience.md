@@ -1,4 +1,4 @@
-Developing and sustaining a healthy community of contributors is critical to scaling the project and growing the ecosystem. We need to ensure our contributors are happy and productive, and we need to break the [commit-rate ceiling we hit in July 2015](https://github.com/kubernetes/kubernetes/graphs/contributors).
+Developing and sustaining a healthy community of contributors is critical to scaling the project and growing the ecosystem. We need to ensure our contributors are happy and productive, we need to break the [commit-rate ceiling we hit in July 2015](https://github.com/kubernetes/kubernetes/graphs/contributors), and we need to get the monotonically growing PR merge latency and numbers of open PRs and issues under control. 
 
 Owner: @kubernetes/contributor-experience
 
@@ -8,7 +8,7 @@ Big problems include:
 * Too many flaky tests
 * Excessive PR rebases
 * Inadequate PR reviewer assignment and processes, with too small a reviewer pool
-* Lack of a sustainable approach to issue management
+* Lack of a sustainable approach to issue management (we have 3500 open issues, with over 100 new ones each week)
 * Lack of processes for growing leadership within the community
 * Trying to maintain a large monorepo in github, which is intended for small repos and teams
 * Lack of clear, clean support for building atop Kubernetes 
