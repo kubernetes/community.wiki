@@ -61,7 +61,10 @@ Big problems include:
 
 * [Use multiple repos](https://github.com/kubernetes/kubernetes/issues/24343)
   * [Make the bot work on all repos](https://github.com/kubernetes/contrib/issues/1304)
-  * Investigate [multi-repo management tools](https://github.com/mixu/gr)
+  * Investigate multi-repo management tools
+    * [mixu](https://github.com/mixu/gr)
+    * [murepo](https://github.com/fabioz/mu-repo)
+    * [myrepos](https://github.com/joeyh/myrepos)
   * Move docs/{devel,proposals,design} out of the kubernetes repo
   * [Move cloudproviders out of the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/2770)
   * [Move code in contrib to more specific repos](https://github.com/kubernetes/contrib/issues/762)
