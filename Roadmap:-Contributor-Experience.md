@@ -8,8 +8,10 @@ Big problems include:
 * Too many flaky tests
 * Excessive PR rebases
 * Inadequate PR reviewer assignment and processes, with too small a reviewer pool
-* Trying to maintain a large monorepo in github, which is intended for small repos and teams
+* Lack of a sustainable approach to issue management
 * Lack of processes for growing leadership within the community
+* Trying to maintain a large monorepo in github, which is intended for small repos and teams
+* Lack of clear, clean support for building atop Kubernetes 
 
 ## Core
 
