@@ -2,6 +2,15 @@ Developing and sustaining a healthy community of contributors is critical to sca
 
 Owner: @kubernetes/contributor-experience
 
+Big problems include:
+* Too many notifications, which are insufficiently targeted and have too little context, as well as missing notifications for important events
+* Too-coarse ACLs
+* Too many flaky tests
+* Excessive PR rebases
+* Inadequate PR reviewer assignment and processes, with too small a reviewer pool
+* Trying to maintain a large monorepo in github, which is intended for small repos and teams
+* Lack of processes for growing leadership within the community
+
 ## Core
 
 * [Supported client libraries in Go, Python, Ruby, Javascript, Java](https://github.com/kubernetes/kubernetes/issues/22405)
