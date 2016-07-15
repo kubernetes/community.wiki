@@ -14,7 +14,7 @@ Big problems include:
 * Lack of clear, clean support for building atop Kubernetes 
 * Insufficient project-wide (cross-SIG) communication and coordination
 
-## Core
+## Developer experience
 
 * [Supported client libraries in Go, Python, Ruby, Javascript, Java](https://github.com/kubernetes/kubernetes/issues/22405)
   * [Swagger 2.0, bug fixes, and extensions](https://github.com/kubernetes/kubernetes/issues/25716)
@@ -70,6 +70,7 @@ Big problems include:
   * [Move cloudproviders out of the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/2770)
   * [Move code in contrib to more specific repos](https://github.com/kubernetes/contrib/issues/762)
 * [Rationalize directory structure and trim dependencies](https://github.com/kubernetes/kubernetes/issues/4851)
+* Out-of-process/binary/repo extensions (esp. admission control), which can run on stock Kubernetes releases
 
 ## Process and policy
 
