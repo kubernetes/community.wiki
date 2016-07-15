@@ -35,6 +35,16 @@ Owner: @kubernetes/contributor-experience
 * [golint](https://github.com/kubernetes/kubernetes/pull/27911)
 * [Recommend a github CLI](https://github.com/kubernetes/contrib/issues/1229)
 * [PR dashboard](https://paste.googleplex.com/6273627959853056)
+* Facilitate notification email filtering
+* Generate notifications for important changes that github doesn't notify of
+  * Code pushes
+  * Label additions
+* Improved code-review tool, such as Reviewable
+  * Batch review comments
+  * Provide context in notification emails
+  * Improve commit-by-commit review flow (comment preservation, etc.)
+  * Allow comments on unchanged lines
+  * Large PRs shouldn't display all changes in a single page
 
 ## Code organization
 
