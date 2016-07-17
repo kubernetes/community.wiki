@@ -61,7 +61,7 @@ See also:
 * [jbeda's simple setup sketch](https://gist.github.com/jbeda/7e66965a23c40a91521cf6bbc3ebf007)
 
 To do:
-* [Dockerize](https://github.com/kubernetes/kubernetes/issues/246) all the components in order to achieve OS-distro independence
+* [Containerize](https://github.com/kubernetes/kubernetes/issues/246) all the components in order to achieve OS-distro independence
 * [Self-host](https://github.com/kubernetes/kubernetes/issues/18735) as much as possible, such as using Deployment, DaemonSet, [ConfigMap](https://github.com/kubernetes/kubernetes/issues/1627)
   * Eliminate the need to read configurations from local disk
   * [Dynamic Kubelet configuration](https://github.com/kubernetes/kubernetes/issues/27980)
