@@ -100,6 +100,7 @@ Big problems include:
   * [Contributor workflow](https://github.com/kubernetes/kubernetes/issues/7335)
 * Unify docs/proposals and docs/design
 * [API documentation overhaul](https://github.com/kubernetes/kubernetes/issues/19680)
+* [API examples](https://github.com/kubernetes/kubernetes/issues/17404)
 
 ## Debt cleanup
 
