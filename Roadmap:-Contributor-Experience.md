@@ -27,7 +27,7 @@ Big problems include:
   * **[Stop checking in generated code into the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/8830)**
   * **[Stop checking in generated docs into the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/26205)**
 * PR and issue automation
-  * **[Finish OWNERS and distinguish approvers from reviewers](https://github.com/kubernetes/contrib/pull/474#issuecomment-226249631)**
+  * **[Finish OWNERS and distinguish approvers from reviewers](https://github.com/kubernetes/contrib/issues/1389)**
   * [Detect new contributors](https://github.com/kubernetes/contrib/issues/1090)
   * **[Ping, reassign PRs](https://github.com/kubernetes/kubernetes/issues/24844) ([contrib issue](https://github.com/kubernetes/contrib/issues/869))**
   * **[Automatically add retest-not-required](https://github.com/kubernetes/contrib/issues/915)**
