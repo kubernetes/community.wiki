@@ -66,9 +66,10 @@ Big problems include:
     * [mixu](https://github.com/mixu/gr)
     * [murepo](https://github.com/fabioz/mu-repo)
     * [myrepos](https://github.com/joeyh/myrepos)
-  * **Move docs/{devel,proposals,design} out of the kubernetes repo**
+  * **Move docs/{devel,proposals,design} out of the kubernetes repo** (to community, probably)
   * [Move cloudproviders out of the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/2770)
   * [Move code in contrib to more specific repos](https://github.com/kubernetes/contrib/issues/762)
+    * Find a home for project tools, such as mungegithub
 * [Rationalize directory structure and trim dependencies](https://github.com/kubernetes/kubernetes/issues/4851)
 * Out-of-process/binary/repo extensions (esp. admission control), which can run on stock Kubernetes releases
 
