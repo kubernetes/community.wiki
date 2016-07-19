@@ -39,8 +39,8 @@ Big problems include:
   * [Detect new contributors](https://github.com/kubernetes/contrib/issues/1090)
 * **[kubernetes.github.io automation](https://github.com/kubernetes/kubernetes.github.io/issues?q=is%3Aopen+is%3Aissue+label%3AAutomation)**
 * **[Evaluate Docker's processes and tools](https://github.com/kubernetes/contrib/issues/1219)**
+* **[PR and issue templates](https://github.com/kubernetes/kubernetes/issues/21437)**
 * [Release automation](https://docs.google.com/document/d/1OhAjw5YIb_Z0z9-r5QiVovjF1BDOzfo45CgcptVfTgI/edit?ts=57804a39#heading=h.cb3g32ipq9z2)
-* [PR and issue templates](https://github.com/kubernetes/kubernetes/issues/21437)
 * Dashboards
   * [PR metrics dashboard](https://github.com/kubernetes/contrib/issues/1096)
   * [Contributor leaderboard](https://github.com/kubernetes/contrib/issues/1029)
