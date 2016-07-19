@@ -30,21 +30,21 @@ Big problems include:
   * **[Stop checking in generated docs into the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/26205)**
 * PR and issue automation
   * **[Finish OWNERS and distinguish approvers from reviewers](https://github.com/kubernetes/contrib/issues/1389)**
-  * [Detect new contributors](https://github.com/kubernetes/contrib/issues/1090)
   * **[Ping, reassign PRs](https://github.com/kubernetes/kubernetes/issues/24844) ([contrib issue](https://github.com/kubernetes/contrib/issues/869))**
   * **[Automatically add retest-not-required](https://github.com/kubernetes/contrib/issues/915)**
-  * [Issue auto-categorization](https://github.com/kubernetes/kubernetes/issues/24555)
+  * **[Issue auto-categorization](https://github.com/kubernetes/kubernetes/issues/24555)**
   * [Automatic label application](https://github.com/kubernetes/kubernetes/issues/24169)
   * Tie github notifications to labels
-* [PR and issue templates](https://github.com/kubernetes/kubernetes/issues/21437)
+  * [Detect new contributors](https://github.com/kubernetes/contrib/issues/1090)
 * **[kubernetes.github.io automation](https://github.com/kubernetes/kubernetes.github.io/issues?q=is%3Aopen+is%3Aissue+label%3AAutomation)**
+* **[Evaluate Docker's processes and tools](https://github.com/kubernetes/contrib/issues/1219)**
 * [Release automation](https://docs.google.com/document/d/1OhAjw5YIb_Z0z9-r5QiVovjF1BDOzfo45CgcptVfTgI/edit?ts=57804a39#heading=h.cb3g32ipq9z2)
+* [PR and issue templates](https://github.com/kubernetes/kubernetes/issues/21437)
 * Dashboards
   * [PR metrics dashboard](https://github.com/kubernetes/contrib/issues/1096)
   * [Contributor leaderboard](https://github.com/kubernetes/contrib/issues/1029)
   * [Measure build time](https://github.com/kubernetes/kubernetes/issues/3120)
   * Stackoverflow dashboard of unanswered questions
-* **[Evaluate Docker's processes and tools](https://github.com/kubernetes/contrib/issues/1219)**
 * [Run pre-commit checkers as tests instead](https://github.com/kubernetes/kubernetes/issues/15630)
 * [golint](https://github.com/kubernetes/kubernetes/pull/27911)
 * [Recommend a github CLI](https://github.com/kubernetes/contrib/issues/1229)
