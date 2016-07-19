@@ -16,33 +16,33 @@ Big problems include:
 
 ## Developer experience
 
-* [Supported client libraries in Go, Python, Ruby, Javascript, Java](https://github.com/kubernetes/kubernetes/issues/22405)
-  * [Swagger 2.0, bug fixes, and extensions](https://github.com/kubernetes/kubernetes/issues/25716)
+* **[Supported client libraries in Go, Python, Ruby, Javascript, Java](https://github.com/kubernetes/kubernetes/issues/22405)**
+  * **[Swagger 2.0, bug fixes, and extensions](https://github.com/kubernetes/kubernetes/issues/25716)**
 
 ## Tooling
 
-* [CNCF CLA](https://github.com/kubernetes/kubernetes/issues/27796)
-* [Fix test and rebase issues](https://docs.google.com/document/d/1jnGRrZymgnXoVUNnZVER_TOKH_Z11VvsKxlLxU1gg0A/edit#)
+* **[CNCF CLA](https://github.com/kubernetes/kubernetes/issues/27796)**
+* **[Fix test and rebase issues](https://docs.google.com/document/d/1jnGRrZymgnXoVUNnZVER_TOKH_Z11VvsKxlLxU1gg0A/edit#)**
   * [Umbrella issue](https://github.com/kubernetes/kubernetes/issues/24753)
-  * [Stop checking in generated code into the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/8830)
-  * [Stop checking in generated docs into the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/26205)
+  * **[Stop checking in generated code into the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/8830)**
+  * **[Stop checking in generated docs into the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/26205)**
 * PR and issue automation
-  * [Finish OWNERS and distinguish approvers from reviewers](https://github.com/kubernetes/contrib/pull/474#issuecomment-226249631)
+  * **[Finish OWNERS and distinguish approvers from reviewers](https://github.com/kubernetes/contrib/pull/474#issuecomment-226249631)**
   * [Detect new contributors](https://github.com/kubernetes/contrib/issues/1090)
-  * [Ping, reassign PRs](https://github.com/kubernetes/kubernetes/issues/24844) ([contrib issue](https://github.com/kubernetes/contrib/issues/869))
-  * [Automatically add retest-not-required](https://github.com/kubernetes/contrib/issues/915)
+  * **[Ping, reassign PRs](https://github.com/kubernetes/kubernetes/issues/24844) ([contrib issue](https://github.com/kubernetes/contrib/issues/869))**
+  * **[Automatically add retest-not-required](https://github.com/kubernetes/contrib/issues/915)**
   * [Issue auto-categorization](https://github.com/kubernetes/kubernetes/issues/24555)
   * [Automatic label application](https://github.com/kubernetes/kubernetes/issues/24169)
   * Tie github notifications to labels
 * [PR and issue templates](https://github.com/kubernetes/kubernetes/issues/21437)
-* [kubernetes.github.io automation](https://github.com/kubernetes/kubernetes.github.io/issues?q=is%3Aopen+is%3Aissue+label%3AAutomation)
+* **[kubernetes.github.io automation](https://github.com/kubernetes/kubernetes.github.io/issues?q=is%3Aopen+is%3Aissue+label%3AAutomation)**
 * [Release automation](https://docs.google.com/document/d/1OhAjw5YIb_Z0z9-r5QiVovjF1BDOzfo45CgcptVfTgI/edit?ts=57804a39#heading=h.cb3g32ipq9z2)
 * Dashboards
   * [PR metrics dashboard](https://github.com/kubernetes/contrib/issues/1096)
   * [Contributor leaderboard](https://github.com/kubernetes/contrib/issues/1029)
   * [Measure build time](https://github.com/kubernetes/kubernetes/issues/3120)
   * Stackoverflow dashboard of unanswered questions
-* [Evaluate Docker's processes and tools](https://github.com/kubernetes/contrib/issues/1219)
+* **[Evaluate Docker's processes and tools](https://github.com/kubernetes/contrib/issues/1219)**
 * [Run pre-commit checkers as tests instead](https://github.com/kubernetes/kubernetes/issues/15630)
 * [golint](https://github.com/kubernetes/kubernetes/pull/27911)
 * [Recommend a github CLI](https://github.com/kubernetes/contrib/issues/1229)
@@ -66,7 +66,7 @@ Big problems include:
     * [mixu](https://github.com/mixu/gr)
     * [murepo](https://github.com/fabioz/mu-repo)
     * [myrepos](https://github.com/joeyh/myrepos)
-  * Move docs/{devel,proposals,design} out of the kubernetes repo
+  * **Move docs/{devel,proposals,design} out of the kubernetes repo**
   * [Move cloudproviders out of the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/2770)
   * [Move code in contrib to more specific repos](https://github.com/kubernetes/contrib/issues/762)
 * [Rationalize directory structure and trim dependencies](https://github.com/kubernetes/kubernetes/issues/4851)
