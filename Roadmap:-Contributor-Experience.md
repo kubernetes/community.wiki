@@ -20,6 +20,7 @@ Big problems include:
 
 * **[Supported client libraries in Go, Python, Ruby, Javascript, Java](https://github.com/kubernetes/kubernetes/issues/22405)**
   * **[Swagger 2.0, bug fixes, and extensions](https://github.com/kubernetes/kubernetes/issues/25716)**
+  * [Fix Swagger bugs and omissions](https://github.com/kubernetes/kubernetes/issues/25716)
 
 ## Tooling
 
