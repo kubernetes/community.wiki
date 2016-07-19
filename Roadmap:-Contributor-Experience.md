@@ -14,6 +14,8 @@ Big problems include:
 * Lack of clear, clean support for building atop Kubernetes 
 * Insufficient project-wide (cross-SIG) communication and coordination
 
+**Bold** issues are underway.
+
 ## Developer experience
 
 * **[Supported client libraries in Go, Python, Ruby, Javascript, Java](https://github.com/kubernetes/kubernetes/issues/22405)**
