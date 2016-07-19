@@ -94,6 +94,7 @@ Big problems include:
 ## Documentation
 
 * Overhaul developer docs (docs/devel)
+  * [Guide for new contributors](https://github.com/kubernetes/kubernetes/issues/22923)
   * [Add onboarding docs](https://github.com/kubernetes/kubernetes/issues/23033)
   * [Style guide](https://github.com/kubernetes/kubernetes/issues/28322)
   * [Contributor workflow](https://github.com/kubernetes/kubernetes/issues/7335)
