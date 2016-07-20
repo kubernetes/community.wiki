@@ -35,7 +35,7 @@ Big problems include:
   * **[Automatically add retest-not-required](https://github.com/kubernetes/contrib/issues/915)**
   * **[Issue auto-categorization](https://github.com/kubernetes/kubernetes/issues/24555)**
   * [Automatic label application](https://github.com/kubernetes/kubernetes/issues/24169)
-  * Tie github notifications to labels
+  * [Tie github notifications to labels](https://github.com/kubernetes/contrib/issues/1390)
   * [Detect new contributors](https://github.com/kubernetes/contrib/issues/1090)
 * **[kubernetes.github.io automation](https://github.com/kubernetes/kubernetes.github.io/issues?q=is%3Aopen+is%3Aissue+label%3AAutomation)**
 * **[Evaluate Docker's processes and tools](https://github.com/kubernetes/contrib/issues/1219)**
