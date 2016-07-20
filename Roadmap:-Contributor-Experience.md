@@ -47,7 +47,7 @@ Big problems include:
   * [Test owner dashboard](https://github.com/kubernetes/kubernetes/issues/24759)
   * [Measure build time](https://github.com/kubernetes/kubernetes/issues/3120)
   * Stackoverflow dashboard of unanswered questions
-  * [Personal active PR dashboards](https://paste.googleplex.com/6273627959853056)
+  * [Personal active PR dashboards](https://github.com/kubernetes/contrib/issues/1413)
 * [Run pre-commit checkers as tests instead](https://github.com/kubernetes/kubernetes/issues/15630)
 * [golint](https://github.com/kubernetes/kubernetes/pull/27911)
 * [Recommend a github CLI](https://github.com/kubernetes/contrib/issues/1229)
