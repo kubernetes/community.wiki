@@ -37,6 +37,7 @@ Big problems include:
   * [Automatic label application](https://github.com/kubernetes/kubernetes/issues/24169)
   * [Tie github notifications to labels](https://github.com/kubernetes/contrib/issues/1390)
   * [Detect new contributors](https://github.com/kubernetes/contrib/issues/1090)
+  * [Make it easier to update the testing whitelist](https://github.com/kubernetes/kubernetes/issues/29405)
 * **[kubernetes.github.io automation](https://github.com/kubernetes/kubernetes.github.io/issues?q=is%3Aopen+is%3Aissue+label%3AAutomation)**
 * **[Evaluate Docker's processes and tools](https://github.com/kubernetes/contrib/issues/1219)**
 * **[PR and issue templates](https://github.com/kubernetes/kubernetes/issues/21437)**
