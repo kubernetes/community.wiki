@@ -31,6 +31,7 @@ Big problems include:
   * **[Stop checking in generated docs into the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/26205)**
 * PR and issue automation
   * **[Finish OWNERS and distinguish approvers from reviewers](https://github.com/kubernetes/contrib/issues/1389)**
+    * Unify OWNERS and the [list of feature owners](https://github.com/kubernetes/kubernetes/wiki)
   * **[PR Workflow and automation](https://github.com/kubernetes/contrib/issues/869)**
   * **[Reassign PRs if it doesn't get a review](https://github.com/kubernetes/contrib/issues/1422)**
   * **[Issue auto-categorization](https://github.com/kubernetes/kubernetes/issues/24555)**
@@ -94,6 +95,7 @@ Big problems include:
   * Decide linkage (or not) to github perms
 * Clear criteria for removing maintainers
 * Cleanup help-wanted labels, maybe subcategorize them, and ensure the issues are actionable by new contributors
+* Establish a convention for assigning issues to organization non-members (e.g., assigning to a bot)
 * Institute design/API reviews
 
 ## Documentation
