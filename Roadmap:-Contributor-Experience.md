@@ -106,6 +106,7 @@ Big problems include:
   * [Style guide](https://github.com/kubernetes/kubernetes/issues/28322)
   * [Contributor workflow](https://github.com/kubernetes/kubernetes/issues/7335)
   * [Reorg developer guide steps](https://github.com/kubernetes/kubernetes/issues/13876)
+  * [Document how to get someone's attention](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/kubernetes-wg-contribex/ZkbM2gm41SU/R8URQYZtBQAJ)
 * Unify docs/proposals and docs/design
 * [API documentation overhaul](https://github.com/kubernetes/kubernetes/issues/19680)
 * [API examples](https://github.com/kubernetes/kubernetes/issues/17404)
