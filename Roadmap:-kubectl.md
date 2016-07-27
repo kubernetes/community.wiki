@@ -28,7 +28,7 @@ If you'd like to contribute, please read the [conventions](https://github.com/ku
   * [Make `kubectl run --restart=Never` creates Pods (instead of Jobs)](https://github.com/kubernetes/kubernetes/issues/24533)
 * Create commands/flags for common get + template patterns (e.g. getting service IP address)
 * [Add `kubectl sh`, an interactive shell](https://github.com/kubernetes/kubernetes/issues/25385)
-* [ChatOps](https://www.pagerduty.com/blog/what-is-chatops/) wrapper
+* [ChatOps](https://www.pagerduty.com/blog/what-is-chatops/) bot -- such as [kubebot](https://github.com/harbur/kubebot) (add to tools documentation)
 * [Implement `kubectl cp`](https://github.com/kubernetes/kubernetes/issues/13776) to copy files between containers and local for debugging
 * `kubectl rollout` 
   * [Add `kubectl rollout start` to show how to start a rollout](https://github.com/kubernetes/kubernetes/issues/25142)
