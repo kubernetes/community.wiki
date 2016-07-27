@@ -15,6 +15,7 @@ If you'd like to contribute, please read the [conventions](https://github.com/ku
   * Unpack archive (tgz, zip) and then invoke “-f” on that directory
   * URL shortening via default URL prefix
 * [Imperative `set` commands](https://github.com/kubernetes/kubernetes/issues/21648)
+* [`view` commands](https://github.com/kubernetes/kubernetes/issues/29679)
 * [Support `run --edit` and `create --edit`](https://github.com/kubernetes/kubernetes/issues/18064)
 * [More `kubectl create <sub-command>`](https://github.com/kubernetes/kubernetes/issues/25382)
 * [Support `--dry-run` for every mutation](https://github.com/kubernetes/kubernetes/issues/11488)
