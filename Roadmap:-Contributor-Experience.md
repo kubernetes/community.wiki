@@ -54,11 +54,11 @@ Big problems include:
 * [Release automation](https://docs.google.com/document/d/1OhAjw5YIb_Z0z9-r5QiVovjF1BDOzfo45CgcptVfTgI/edit?ts=57804a39#heading=h.cb3g32ipq9z2)
 * Dashboards
   * [PR metrics dashboard](https://github.com/kubernetes/contrib/issues/1096)
-  * [Contributor leaderboard](https://github.com/kubernetes/contrib/issues/1029)
+  * **[Contributor leaderboard](https://github.com/kubernetes/contrib/issues/1029)**
   * [Test owner dashboard](https://github.com/kubernetes/kubernetes/issues/24759)
   * [Measure build time](https://github.com/kubernetes/kubernetes/issues/3120)
   * Stackoverflow dashboard of unanswered questions
-  * [Personal active PR dashboards](https://github.com/kubernetes/contrib/issues/1413)
+  * **[Personal PR activity dashboards](https://github.com/kubernetes/contrib/issues/1413)**
 * [Run pre-commit checkers as tests instead](https://github.com/kubernetes/kubernetes/issues/15630)
 * [golint](https://github.com/kubernetes/kubernetes/pull/27911)
 * [Recommend a github CLI](https://github.com/kubernetes/contrib/issues/1229)
