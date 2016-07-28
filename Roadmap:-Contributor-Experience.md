@@ -21,6 +21,11 @@ Big problems include:
 * **[Supported client libraries in Go, Python, Ruby, Javascript, Java](https://github.com/kubernetes/kubernetes/issues/22405)**
   * **[Swagger 2.0, bug fixes, and extensions](https://github.com/kubernetes/kubernetes/issues/25716)**
   * [Fix Swagger bugs and omissions](https://github.com/kubernetes/kubernetes/issues/25716)
+  * [Versioned clients](https://github.com/kubernetes/kubernetes/issues/4874)
+  * [Versioned API objects should be a self-contained package](https://github.com/kubernetes/kubernetes/issues/7584)
+  * [Make it easy to include Kubernetes client in another codebase](https://github.com/kubernetes/kubernetes/issues/5660)
+  * [Move Go client to its own repo](https://github.com/kubernetes/kubernetes/issues/28559)
+  * [Kubernetes components should use versioned clients](https://github.com/kubernetes/kubernetes/issues/20193)
 
 ## Tooling
 
