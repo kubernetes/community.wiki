@@ -11,7 +11,7 @@ This is intended to be the home for community-maintained documents and materials
 
 | Milestone  | Primary | Secondary |
 | ---------- | ------- | --------- |
-| 1.2 (up to 1.2.0) | [@briangrant0607](https://github.com/briangrant0607) | NA |
+| 1.2 (up to 1.2.0) | [@bgrant0607](https://github.com/bgrant0607) | NA |
 | 1.2 (post 1.2.0)  | [@robertbailey](https://github.com/robertbailey) | [@zmerlynn](https://github.com/zmerlynn) |
 | 1.3 (up to 1.3.0) | [@erictune](https://github.com/erictune) | NA |
 | 1.3 (post 1.3.0)  | [@fabioy](https://github.com/fabioy) | __TBD__ |
