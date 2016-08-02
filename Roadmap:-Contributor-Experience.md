@@ -37,6 +37,7 @@ Big problems include:
   * ~~**[Stop checking in generated code into the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/8830)**~~
   * **[Stop checking in generated docs into the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/26205)**
 * PR and issue automation
+  * Automatically stage and render docs PRs (using jekyll)
   * **[Finish OWNERS and distinguish approvers from reviewers](https://github.com/kubernetes/contrib/issues/1389)**
     * Unify OWNERS and the [list of feature owners](https://github.com/kubernetes/kubernetes/wiki)
   * **[PR Workflow and automation](https://github.com/kubernetes/contrib/issues/869)**
