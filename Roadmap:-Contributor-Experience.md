@@ -13,6 +13,7 @@ Big problems include:
 * Trying to maintain a large monorepo in github, which is intended for small repos and teams
 * Lack of clear, clean support for building atop Kubernetes 
 * Insufficient project-wide (cross-SIG) communication and coordination
+  * Need to make [slackarchive](http://kubernetes.slackarchive.io/kubernetes-dev) more discoverable
 
 **Bold** issues are underway.
 
