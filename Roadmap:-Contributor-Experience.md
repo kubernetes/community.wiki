@@ -43,6 +43,7 @@ Big problems include:
   * **[Finish OWNERS and distinguish approvers from reviewers](https://github.com/kubernetes/contrib/issues/1389)**
     * Unify OWNERS and the [list of feature owners](https://github.com/kubernetes/kubernetes/wiki)
   * **[PR Workflow and automation](https://github.com/kubernetes/contrib/issues/869)**
+    * [Labels should reflect current state](https://github.com/kubernetes/kubernetes/issues/30034)
   * **[Reassign PRs if it doesn't get a review](https://github.com/kubernetes/contrib/issues/1422)**
   * **[Issue auto-categorization](https://github.com/kubernetes/kubernetes/issues/24555)**
   * [Automatic label application](https://github.com/kubernetes/kubernetes/issues/24169)
