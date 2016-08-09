@@ -45,12 +45,12 @@ Big problems include:
   * **[PR Workflow and automation](https://github.com/kubernetes/contrib/issues/869)**
     * [Labels should reflect current state](https://github.com/kubernetes/kubernetes/issues/30034)
   * **[Reassign PRs if it doesn't get a review](https://github.com/kubernetes/contrib/issues/1422)**
-  * **[Issue auto-categorization](https://github.com/kubernetes/kubernetes/issues/24555)**
   * [Automatic label application](https://github.com/kubernetes/kubernetes/issues/24169)
   * [Tie github notifications to labels](https://github.com/kubernetes/contrib/issues/1390)
   * [Detect new contributors](https://github.com/kubernetes/contrib/issues/1090)
   * [Make it easier to update the testing whitelist](https://github.com/kubernetes/kubernetes/issues/29405)
   * **[Optimize the bot so we can do more](https://github.com/kubernetes/contrib/issues/1406)**
+  * ~~**[Issue auto-categorization](https://github.com/kubernetes/kubernetes/issues/24555)**~~
   * ~~**[Automatically add retest-not-required](https://github.com/kubernetes/contrib/issues/915)**~~
 * **[kubernetes.github.io automation](https://github.com/kubernetes/kubernetes.github.io/issues?q=is%3Aopen+is%3Aissue+label%3AAutomation)**
 * **[Evaluate Docker's processes and tools](https://github.com/kubernetes/contrib/issues/1219)**
