@@ -2,7 +2,7 @@
 
 Projects should publish releases for client side tools.
 
-## Go Projects (Client Side)
+## Go Projects
 
 ### Static Linking
 
