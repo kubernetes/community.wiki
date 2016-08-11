@@ -40,8 +40,12 @@ $ file kompose
 ```
 
 ### Targets
+Build your release binary for the following targets:
+
 - darwin-amd64
+- linux-386
 - linux-amd64
+- linux-armv6l
 - windows-amd64
 
 ### Packaging
