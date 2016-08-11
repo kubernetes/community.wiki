@@ -1,6 +1,6 @@
-# Release Publishing Guidelines
+# Client Tool Release Publishing Guidelines
 
-Projects should publish releases for client side tools.  Guidelines:
+Projects should publish releases for client side tools.
 
 ## Go Projects (Client Side)
 
@@ -51,6 +51,12 @@ Build your release binary for the following targets:
 ### Packaging
 
 Package binaries into a tar.gz file and make available on GitHub releases page.
+
+# Service Side Release Publishing Guidelines
+
+### Packaging
+
+Server side programs should be packaged into container images.  Stateless services should be run as Deployments (as opposed to Replication Controllers).
 
 # Documentation Guidelines
 
