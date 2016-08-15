@@ -18,10 +18,13 @@ If you are new to contributing code to Kubernetes, kubectl is a great place to s
   - Read the code, understand what it does, leave comments and ask questions about potential issues.
 4. Sending your PR for review
   - Once you have shadowed a couple PRs and completed your resolution of the issue send a merge request from your fork to the main repo.
+  - **Make sure you have added automated tests for your changes**
+  - **Make sure you have updated the kubectl cmd text if it should be updated**
   - At-mention either @AdoHe or @pwittrock in a comment to get past email filters e.g. `@pwittrock Ready for review`
-  - Expect some sort of response within 2-3 business days.  If you do not get one in that time see the [How to get help](#how-to-get-help) section
+  - Expect some sort of response within 2-3 business days.  If you do not get one in that time see the [How to get help](#how-to-get-help) section for reaching out more directly
+  - Add to the PR description `fixes #<original issue number>`
 
-# Becoming a maintainer
+# Becoming a kubectl maintainer
 *TODO: Write this*
 
 # Expectations around ownership and maintenance of code you contribute
