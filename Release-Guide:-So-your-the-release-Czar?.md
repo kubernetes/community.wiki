@@ -4,8 +4,9 @@
 - Setup test infrastructure for new release
 - Feature freeze soft (qualifying exceptions permitted at discretion of the release czar)
 - Feature freeze hard (no exceptions permitted)
+- Cut release branch
 - Upgrade testing
-- 
+- ???
 
 # Tasks and Responsibilities
 
