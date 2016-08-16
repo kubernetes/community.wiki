@@ -1,13 +1,30 @@
+# The release life cycle
+
+- Coding period
+- Setup test infrastructure for new release
+- Feature freeze soft (qualifying exceptions permitted at discretion of the release czar)
+- Feature freeze hard (no exceptions permitted)
+- Upgrade testing
+- 
+
 # Tasks and Responsibilities
 
 ## Before feature freeze (Given yourself a week)
 
+In the week leading up to feature freeze you should begin preparing the required release infrastructure
+
 ### Setting up new release specific tests
+
+### Setting up new automated upgrade tests
 
 ## After feature freeze
 
-### Authorizing 1-off exceptions to feature freeze
+### Authorizing 1-off exceptions to *soft* feature freeze
 
 ### Cutting the release branch
 
-### Authorizing and overseeing cherry picks
+### Authorizing and overseeing cherry picks to the release branch
+
+### Building release notes
+
+
