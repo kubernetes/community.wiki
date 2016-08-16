@@ -20,7 +20,14 @@ In the week leading up to feature freeze you should begin preparing the required
 Example PR [kubernetes/test-infra#127](https://github.com/kubernetes/test-infra/pull/127/files)
 
 1. Create the new GCE project repo
-1. 
+1. Set create test targets: Find these be search for the last release version on the jenkins page
+  - kubernetes-build-<RELEASE>
+  - kubernetes-e2e-aws-release-<RELEASE>
+  - kubernetes-e2e-gce-gci-ci-release-<RELEASE>
+  - kubernetes-e2e-gce-gci-ci-serial-release-<RELEASE>
+  - kubernetes-e2e-gce-gci-ci-slow-release-<RELEASE>
+  - kubernetes-e2e-gce-reboot-release-<RELEASE>
+  - ...
 
 ### Setting up new automated upgrade tests
 
