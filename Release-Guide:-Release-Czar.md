@@ -17,6 +17,8 @@ In the week leading up to feature freeze you should begin preparing the required
 
 ### Setting up new release specific tests
 
+- See kubernetes/test-infra#127
+
 ### Setting up new automated upgrade tests
 
 ## After feature freeze
