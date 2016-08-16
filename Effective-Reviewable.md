@@ -1,5 +1,3 @@
-# Reviewable tips and hacks
-
 *One weird trick to make Reviewable awesome*
 
 The Kubernetes team is still pretty new to reviewable.  As you discover new cool features and workflows, add them here.  Once we have built up a good number of tricks we can re-organize and refactor.
