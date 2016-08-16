@@ -17,7 +17,10 @@ In the week leading up to feature freeze you should begin preparing the required
 
 ### Setting up new release specific tests
 
-- Example PR [kubernetes/test-infra#127](https://github.com/kubernetes/test-infra/pull/127/files)
+Example PR [kubernetes/test-infra#127](https://github.com/kubernetes/test-infra/pull/127/files)
+
+1. Create the new GCE project repo
+1. 
 
 ### Setting up new automated upgrade tests
 
