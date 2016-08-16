@@ -29,7 +29,7 @@ Big problems include:
   * [Move Go client to its own repo](https://github.com/kubernetes/kubernetes/issues/28559)
   * [Kubernetes components should use versioned clients](https://github.com/kubernetes/kubernetes/issues/20193)
   * [Package kubectl as reusable library](https://github.com/kubernetes/kubernetes/issues/7311)
-  * Simplify sound usage of the API, from a distributed-systems perspective
+  * [Simplify sound usage of the API, from a distributed-systems perspective](https://github.com/kubernetes/kubernetes/issues/30698)
 
 ## Tooling
 
