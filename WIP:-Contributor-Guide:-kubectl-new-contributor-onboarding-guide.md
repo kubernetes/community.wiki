@@ -12,7 +12,7 @@ If you are new to contributing code to Kubernetes, kubectl is a great place to s
   - [Search query for new contributor kubectl issues](https://github.com/kubernetes/kubernetes/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Agood-for-contributor-onboarding%20label%3Acomponent%2Fkubectl%20-label%3Acontributor-onboarding-assigned)
   - *Pick an issue that does not have an assignee*
 2. Once you have found an issues that you want to commit to completing, leave a comment on the issue stating that you would like to claim it. e.g. `@pwittrock dibs on this issue`.  A repo maintainer will mark the issue with a label indicating it is no longer available `contributor-onboarding-assigned`.
-  - *We use a label for assignment because issues can only be assigned to members of the organization*
+  - *We use a label for assignment because issues can only be assigned to members of the organization and not all contributors are organization members.*
 3. Shadow at least 2 PR reviews: Code reviews are a huge part of Kubernetes development, and it is important that you have familiarized yourself with the process before committing code
   - Find an open [label:component/kubectl PR](https://github.com/kubernetes/kubernetes/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20label%3Acomponent%2Fkubectl)
   - Leave a comment on the PR that you are shadowing the review e.g. `I would like to shadow this code review`
