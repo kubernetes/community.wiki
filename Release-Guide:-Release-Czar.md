@@ -23,13 +23,8 @@ Example PR [kubernetes/test-infra#127](https://github.com/kubernetes/test-infra/
   - Reuse old projects for Scalability and AWS tests
   - Create new projects for all other tests
 1. Create new jenkins jobs for the release test targets: Find these be search for the last release version on the jenkins page
-  - kubernetes-build-<RELEASE>
-  - kubernetes-e2e-aws-release-<RELEASE>
-  - kubernetes-e2e-gce-gci-ci-release-<RELEASE>
-  - kubernetes-e2e-gce-gci-ci-serial-release-<RELEASE>
-  - kubernetes-e2e-gce-gci-ci-slow-release-<RELEASE>
-  - kubernetes-e2e-gce-reboot-release-<RELEASE>
-  - ...
+  - Copy / update release jobs from last release
+  - May need to add new release jobs that have been added since the last release
 
 ### Setting up new automated upgrade tests
 
