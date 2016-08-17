@@ -20,6 +20,8 @@ In the week leading up to feature freeze you should begin preparing the required
 Example PR [kubernetes/test-infra#127](https://github.com/kubernetes/test-infra/pull/127/files)
 
 1. Create the new GCE projects for use by the new jenkins jobs we will be creating
+  - Reuse old projects for Scalability and AWS tests
+  - Create new projects for all other tests
 1. Create new jenkins jobs for the release test targets: Find these be search for the last release version on the jenkins page
   - kubernetes-build-<RELEASE>
   - kubernetes-e2e-aws-release-<RELEASE>
