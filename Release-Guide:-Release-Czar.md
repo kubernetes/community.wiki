@@ -33,6 +33,12 @@ Example PR [kubernetes/test-infra#127](https://github.com/kubernetes/test-infra/
 
 ### Setting up new automated upgrade tests
 
+## At time of freeze
+
+### Update the merge bot to stop merging prs for later milestones
+
+[Example PR](https://github.com/kubernetes/contrib/pull/1549/files)
+
 ## After feature freeze
 
 ### Authorizing 1-off exceptions to *soft* feature freeze
