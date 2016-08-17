@@ -7,3 +7,4 @@ The Kubernetes team is still pretty new to reviewable.  As you discover new cool
 - Use disposition to "close" comments that the author didn't explicitly respond to but did address.
 - To "collapse" a whole file in multi-file view, click the rightmost value in the revisions-range.  This is effectively saying "show no diffs".
 - Use the red/green "eye" icon to keep track of which files you have reviewed already.
+- Reply +lgtm to apply the LGTM label directly from reviewable.
