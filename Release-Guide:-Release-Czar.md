@@ -20,6 +20,7 @@ In the week leading up to feature freeze you should begin preparing the required
 Example PR [kubernetes/test-infra#127](https://github.com/kubernetes/test-infra/pull/127/files)
 
 1. Test the script to create new projects on a fake project first
+  - run `gcloud update` to make sure you have the most recent version of the tool
   - If the script breaks 1/2 through the project will be in a bad state and require manual work.  *Deleting the project will not allow you to recreate it.*  Test to make sure the script works before trying it on a real project.
 1. Create the new GCE projects for use by the new jenkins jobs we will be creating
   - Reuse old projects for Scalability and AWS tests
