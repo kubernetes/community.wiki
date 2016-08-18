@@ -26,8 +26,10 @@ Example PR [kubernetes/test-infra#127](https://github.com/kubernetes/test-infra/
   - Reuse old projects for Scalability and AWS tests
   - Create new projects for all other tests
 1. Create new jenkins jobs for the release test targets: Find these be search for the last release version on the jenkins page
+  - Start out using the `master` branch for testing (defined in `kubernetes-build.yaml`) and switch it when the release branch is cut
   - Copy / update release jobs from last release
-  - May need to add new release jobs that have been added since the last release
+  - Scalability and AWS tests shouldn't be updated until the branch is cut.  Leave a TODO for yourself and come back to this later
+  - You may need to add new release jobs for test jobs have been added since the last release.  Ask around.
 
 ### Setting up new automated upgrade tests
 
