@@ -1,12 +1,15 @@
 # The release life cycle
 
 - Coding period
+...
+- Start cutting alpha releases (sync with @david-mcmahon)
 - Setup test infrastructure for new release
+- Start cutting beta releases (sync with @david-mcmahon)
 - Feature freeze soft (qualifying exceptions permitted at discretion of the release czar)
 - Feature freeze hard (no exceptions permitted)
 - Cut release branch
 - Upgrade testing
-- ???
+- ...
 - Profit
 
 # Tasks and Responsibilities
