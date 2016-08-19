@@ -35,7 +35,7 @@ $ ldd <your_tool>
 $ file <your_tool> 
 /usr/local/your_tool: ELF 64-bit LSB  executable, x86-64, version 1 (SYSV), dynamically linked (uses shared libs), for GNU/Linux 2.6.32, BuildID[sha1]=86c6d2ff21297a06cc7319244f35e2671612beae, not stripped
 # 2. if it's statically linked, you'll see
-$ file kompose 
+$ file  <your_tool>  
 /usr/local/your_tool: ELF 64-bit LSB  executable, x86-64, version 1 (SYSV), statically linked, not stripped
 ```
 
