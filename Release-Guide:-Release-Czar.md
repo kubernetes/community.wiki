@@ -4,8 +4,9 @@
 ...
 - Start cutting alpha releases (sync with @david-mcmahon)
 - Setup test infrastructure for new release
-- Start cutting beta releases (sync with @david-mcmahon)
+- Start cutting alpha releases (sync with @david-mcmahon)
 - Feature freeze soft (qualifying exceptions permitted at discretion of the release czar)
+- Start cutting beta releases (sync with @david-mcmahon)
 - Feature freeze hard (no exceptions permitted)
 - Cut release branch
 - Upgrade testing
