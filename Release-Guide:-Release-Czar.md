@@ -18,7 +18,7 @@
 
 In the week leading up to feature freeze you should begin preparing the required release infrastructure
 
-### Cut a daily beta release
+### Cut a daily alpha release
 
 ### Setting up new release specific tests
 
@@ -40,13 +40,17 @@ Example PR [kubernetes/test-infra#127](https://github.com/kubernetes/test-infra/
 
 ## At time of freeze
 
+### Start [Code Slush](https://github.com/kubernetes/community/wiki/Code-Slush)
+
+- 
+
 ### Update the merge bot to stop merging prs for later milestones
 
 [Example PR](https://github.com/kubernetes/contrib/pull/1549/files)
 
 ## After feature freeze
 
-### Authorizing 1-off exceptions to *soft* feature freeze
+### Authorizing 1-off exceptions to *soft* code freeze
 
 ### Cutting the release branch
 
