@@ -46,7 +46,8 @@ Example PR [kubernetes/test-infra#127](https://github.com/kubernetes/test-infra/
 
 ### Update the merge bot to stop merging prs for later milestones
 
-[Example PR](https://github.com/kubernetes/contrib/pull/1549/files)
+- @lavalamp can help with this
+- [Example PR](https://github.com/kubernetes/contrib/pull/1549/files)
 
 ## After feature freeze
 
