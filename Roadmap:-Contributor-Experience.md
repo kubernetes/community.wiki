@@ -50,6 +50,7 @@ Big problems include:
   * [Tie github notifications to labels](https://github.com/kubernetes/contrib/issues/1390)
   * [Detect new contributors](https://github.com/kubernetes/contrib/issues/1090)
   * [Make it easier to update the testing whitelist](https://github.com/kubernetes/kubernetes/issues/29405)
+  * Command for assigning/re-assigning PRs and issues
   * **[Optimize the bot so we can do more](https://github.com/kubernetes/contrib/issues/1406)**
   * ~~**[Issue auto-categorization](https://github.com/kubernetes/kubernetes/issues/24555)**~~
   * ~~**[Automatically add retest-not-required](https://github.com/kubernetes/contrib/issues/915)**~~
