@@ -45,6 +45,7 @@ Release Scheduler
 
 Release Czar
 - watch features repo and make the call on punting features that don’t hit the feature complete date
+- prep labels in features repo "alpha-in-1.x, beta-in-1.x, stable-in-1.x" and work to get applied to each issue
 - once feature complete is hit, enable Merge Queue [slush](https://github.com/kubernetes/community/wiki/Code-Slush)
   - make a PR against contrib setting the --do-not-merge-milestone flag of the submit queue
   - restart the queue
