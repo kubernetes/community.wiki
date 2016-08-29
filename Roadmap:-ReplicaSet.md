@@ -8,3 +8,4 @@ TODO
 * [Events](https://github.com/kubernetes/kubernetes/issues/21912)
 * [Bulk quota](https://github.com/kubernetes/kubernetes/issues/25146)
 * [Backoff](https://github.com/kubernetes/kubernetes/issues/22298)
+* Unify RC and RS storage and auto-convert between compatible RSes and RCs
