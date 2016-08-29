@@ -11,7 +11,7 @@ Underway:
 * [Server-side cascading deletion](https://github.com/kubernetes/kubernetes/issues/19054)
 * ReplicaSet/ReplicationController unification
 
-Soon:
+Would like to get to soon:
 * [Automatic rollback](https://github.com/kubernetes/kubernetes/issues/23211)
 * [ConfigMap rollout](https://github.com/kubernetes/kubernetes/issues/22368)
 * [Infant-mortality detection](https://github.com/kubernetes/kubernetes/issues/18568)
