@@ -88,6 +88,7 @@ Once the branch is cut, we exit code slush and anything may merge into master (w
 [Phases](https://github.com/kubernetes/kubernetes/blob/master/docs/devel/cherry-picks.md#how-do-cherrypick-candidates-make-it-to-the-release-branch):
 
 Release Czar
+
 1. use a [branch fast forward](https://github.com/kubernetes/release/blob/master/branchff) procedure/tool to resync (“roll-up”) the branch to master on-demand as we stabilize master - for the current milestone. [2 minutes]
 1. switch to batched cherrypicks - the release czar approves all cherrypicks
 
