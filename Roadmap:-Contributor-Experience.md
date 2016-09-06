@@ -72,7 +72,7 @@ Big problems include:
 * Generate notifications for important changes that github doesn't notify of
   * Code pushes
   * Label additions
-* Improved code-review tool, such as Reviewable
+* ~~Improved code-review tool, such as Reviewable~~
   * Batch review comments
   * Provide context in notification emails
   * Improve commit-by-commit review flow (comment preservation, etc.)
