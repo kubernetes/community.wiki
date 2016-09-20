@@ -26,7 +26,7 @@ Big problems include:
   * [Versioned clients](https://github.com/kubernetes/kubernetes/issues/4874)
   * [Versioned API objects should be a self-contained package](https://github.com/kubernetes/kubernetes/issues/7584)
   * [Make it easy to include Kubernetes client in another codebase](https://github.com/kubernetes/kubernetes/issues/5660)
-  * [Move Go client to its own repo](https://github.com/kubernetes/kubernetes/issues/28559)
+  * ~~[Move Go client to its own repo](https://github.com/kubernetes/kubernetes/issues/28559)~~
   * [Kubernetes components should use versioned clients](https://github.com/kubernetes/kubernetes/issues/20193)
   * [Package kubectl as reusable library](https://github.com/kubernetes/kubernetes/issues/7311)
   * [Simplify sound usage of the API, from a distributed-systems perspective](https://github.com/kubernetes/kubernetes/issues/30698)
