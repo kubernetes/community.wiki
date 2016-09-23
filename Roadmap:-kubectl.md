@@ -49,7 +49,7 @@ If you'd like to contribute, please read the [conventions](https://github.com/ku
     * [Update `kubectl help` descriptions and examples from docs](https://github.com/kubernetes/kubernetes/issues/25290)
     * Embed formatting and post-process for different media (terminal, man, github, etc.)
     * [Suppress/hide global flags](https://github.com/kubernetes/kubernetes/issues/23402)
-    * [Categorize kubectl commands or list them in alphabetical order](https://github.com/kubernetes/kubernetes/issues/21585)
+    * ~~[Categorize kubectl commands or list them in alphabetical order]~~(https://github.com/kubernetes/kubernetes/issues/21585)
     * [Implement search in `kubectl help`](https://github.com/kubernetes/kubernetes/issues/25234)
   * [Suggest next/alternative commands](https://github.com/kubernetes/kubernetes/issues/19736)
   * [Add a verbosity flag that explains all the things that it's doing](https://github.com/kubernetes/kubernetes/issues/25272)
