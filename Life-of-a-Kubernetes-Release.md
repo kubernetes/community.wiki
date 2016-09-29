@@ -131,4 +131,4 @@ The 1.3 iteration of upgrade tests took roughly 3 days of work for 5 engineers -
 Release Czar
 - manages incoming patches using github labels [ongoing]
 - works with GKE team to move bug fixes and needed patches [ongoing]
-- initiates a patch release using the Anago Release Tool
+- initiates a patch release using the [Anago Release Tool](https://github.com/kubernetes/release/blob/master/anago)
