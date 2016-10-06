@@ -8,6 +8,8 @@ If you'd like to contribute, please read the [conventions](https://github.com/ku
 
 **Label:** [component/kubectl](https://github.com/kubernetes/kubernetes/labels/component%2Fkubectl)
 
+**Motivation:** [kubectl brainstorm](https://docs.google.com/document/d/1tPrTL5Fi8BjlIK_XwNz-W260ll2ZYflrdbtnwE1PQoE/edit?pli=1#)
+
 ### Add new commands / subcommands / flags
 * [Simplify support for multiple files](https://github.com/kubernetes/kubernetes/issues/24649)
   * Manifest that can specify multiple files / http(s) URLs
@@ -27,8 +29,6 @@ If you'd like to contribute, please read the [conventions](https://github.com/ku
   * [Make it optional to specify name (auto generate name from image)](https://github.com/kubernetes/kubernetes/issues/2643)
   * [Make `kubectl run --restart=Never` creates Pods (instead of Jobs)](https://github.com/kubernetes/kubernetes/issues/24533)
 * Create commands/flags for common get + template patterns (e.g. getting service IP address)
-* [Add `kubectl sh`, an interactive shell](https://github.com/kubernetes/kubernetes/issues/25385)
-* [ChatOps](https://www.pagerduty.com/blog/what-is-chatops/) bot -- such as [kubebot](https://github.com/harbur/kubebot) (add to tools documentation)
 * [Implement `kubectl cp`](https://github.com/kubernetes/kubernetes/issues/13776) to copy files between containers and local for debugging
 * `kubectl rollout` 
   * [Add `kubectl rollout start` to show how to start a rollout](https://github.com/kubernetes/kubernetes/issues/25142)
@@ -37,6 +37,13 @@ If you'd like to contribute, please read the [conventions](https://github.com/ku
   * [wait](https://github.com/kubernetes/kubernetes/issues/1899)
   * [watch / IFTTT](https://github.com/kubernetes/kubernetes/issues/5164)
 * [Add `kubectl top`](https://github.com/kubernetes/kubernetes/issues/11382) which lists resource metrics. 
+
+### Alternative interfaces
+
+* Create a terminal based console, ref [docker console](https://github.com/dustinlacewell/console) ([video](https://www.youtube.com/watch?v=wSzZxbDYgtY))
+* [Add `kubectl sh`, an interactive shell](https://github.com/kubernetes/kubernetes/issues/25385), or make a kubectlshell in contrib and make bash completion part of it (ref [pythonshell](https://gist.github.com/bprashanth/9a3c8dfbba443698ddd960b8087107bf))
+* Think about how/whether to invoke generation commands such as `kubectl run` or `kubectl create configmap` in bulk, declaratively, such as part of the `apply` flow. 
+* [ChatOps](https://www.pagerduty.com/blog/what-is-chatops/) bot -- such as [kubebot](https://github.com/harbur/kubebot) (add to tools documentation)
 
 ### Improve help / error messages / output 
 * Make kubectl functionality more discoverable
@@ -90,8 +97,6 @@ If you'd like to contribute, please read the [conventions](https://github.com/ku
 * `gcloud` should enable kubectl bash completion when installing `kubectl`
 * [Pipe-to-sh to install kubectl](https://github.com/kubernetes/kubernetes/issues/25386)
 * [Static build of kubectl for containers](https://github.com/kubernetes/kubernetes/issues/23708) ([we have it](https://github.com/kubernetes/kubernetes/tree/master/examples/kubectl-container), but it's not part of the release)
-* Make a kubectlshell in contrib and make bash completion part of it (ref [pythonshell](https://gist.github.com/bprashanth/9a3c8dfbba443698ddd960b8087107bf))
-* Create a terminal based console, ref [docker console](https://github.com/dustinlacewell/console) ([video](https://www.youtube.com/watch?v=wSzZxbDYgtY))
 
 ### Others
 * [Move functionality to server](https://github.com/kubernetes/kubernetes/issues/12143)
@@ -105,5 +110,3 @@ If you'd like to contribute, please read the [conventions](https://github.com/ku
 * [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
   * [Delete cluster from `kubectl config`](https://github.com/kubernetes/kubernetes/issues/25601)
 * ["kubectl-only Ubernetes": enabe kubectl to target any one of many clusters](https://github.com/kubernetes/kubernetes/issues/23492)
-
-**Source:** [kubectl brainstorm](https://docs.google.com/document/d/1tPrTL5Fi8BjlIK_XwNz-W260ll2ZYflrdbtnwE1PQoE/edit?pli=1#)
