@@ -16,6 +16,6 @@ This is intended to be the home for community-maintained documents and materials
 | 1.3 (up to 1.3.0) | [@erictune](https://github.com/erictune) | NA |
 | 1.3 (post 1.3.0)  | [@fabioy](https://github.com/fabioy) | [@timstclair](https://github.com/timstclair) |
 | 1.4 (up to 1.4.0) | [@pwittrock](https://github.com/pwittrock)  | __TBD__ |
-| 1.4 (post 1.4.0) | __TBD__ | __TBD__ |
-| 1.5 (up to 1.5.0) | __TBD__ | __TBD__ |
+| 1.4 (post 1.4.0) | [@jessfraz](https://github.com/jessfraz) | __TBD__ |
+| 1.5 (up to 1.5.0) | [@saad-ali](https://github.com/saad-al) | __TBD__ |
 | 1.5 (post 1.5.0) | __TBD__ | __TBD__ |
