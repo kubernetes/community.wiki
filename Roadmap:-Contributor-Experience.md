@@ -110,6 +110,7 @@ Big problems include:
 * Cleanup help-wanted labels, maybe subcategorize them, and ensure the issues are actionable by new contributors
 * Establish a convention for assigning issues to organization non-members (e.g., assigning to a bot)
 * Institute design/API reviews
+* Earn a [core infrastructure best practices badge](https://bestpractices.coreinfrastructure.org/)
 
 ## Documentation
 
