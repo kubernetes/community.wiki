@@ -60,7 +60,7 @@ If you'd like to contribute, please read the [conventions](https://github.com/ku
     * [Implement search in `kubectl help`](https://github.com/kubernetes/kubernetes/issues/25234)
   * [Suggest next/alternative commands](https://github.com/kubernetes/kubernetes/issues/19736)
   * [Add a verbosity flag that explains all the things that it's doing](https://github.com/kubernetes/kubernetes/issues/25272)
-  * [Fix incomplete kubectl bash completion](https://github.com/kubernetes/kubernetes/issues/25287)
+  * ~~[Fix incomplete kubectl bash completion](https://github.com/kubernetes/kubernetes/issues/25287)~~
 * Improve error messages (note that not all of these problems are in kubectl itself)
   * [when kubectl doesn’t know what cluster to talk to](https://github.com/kubernetes/kubernetes/issues/24420)
   * ~~[non-existent namespace produces obscure error](https://github.com/kubernetes/kubernetes/issues/15542)~~
