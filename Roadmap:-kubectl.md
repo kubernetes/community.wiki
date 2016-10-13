@@ -109,4 +109,4 @@ If you'd like to contribute, please read the [conventions](https://github.com/ku
   * Default `--record`, `--save-config`, etc.
 * [Overhaul cluster-related commands](https://github.com/kubernetes/kubernetes/issues/20605)
   * [Delete cluster from `kubectl config`](https://github.com/kubernetes/kubernetes/issues/25601)
-* ["kubectl-only Ubernetes": enabe kubectl to target any one of many clusters](https://github.com/kubernetes/kubernetes/issues/23492)
+* ~~["kubectl-only Ubernetes": enabe kubectl to target any one of many clusters](https://github.com/kubernetes/kubernetes/issues/23492)~~
