@@ -160,3 +160,4 @@ Examples:
 * [Photon Cluster Manager](https://github.com/vmware/photon-controller/tree/master/java/cluster-manager)
 * [Platform 9](https://platform9.com/blog/containers-as-a-service-kubernetes-docker/)
 * [GKE](https://cloud.google.com/container-engine/)
+* [Stackpoint.io](https://stackpoint.io/)
