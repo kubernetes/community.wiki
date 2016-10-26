@@ -96,6 +96,8 @@ Big problems include:
 
 ## Process and policy
 
+* Need a policy/procedure for donated code (e.g., kubernetes-anywhere, kompose, kargo)
+* Need a policy about acceptable open-source licences for vendored dependencies (Apache 2 and what else?)
 * Institute a multi-phase review process, including an opportunity for "shadow reviewers" to take a stab before the more experienced reviewer checks it over. Initial vetting, detailed review, final approval.
 * Mine git history to update pools of potential reviewers and add them to component-centric github teams
 * Develop a sustainable process for issue management
