@@ -72,6 +72,7 @@ Big problems include:
 * Generate notifications for important changes that github doesn't notify of
   * Code pushes
   * Label additions
+* Ensure our repos are set up correctly (follow template, correct LICENSE, etc.)
 * ~~Improved code-review tool, such as Reviewable~~
   * Batch review comments
   * Provide context in notification emails
@@ -97,7 +98,7 @@ Big problems include:
 ## Process and policy
 
 * Need a policy/procedure for donated code (e.g., kubernetes-anywhere, kompose, kargo)
-* Need a policy about acceptable open-source licences for vendored dependencies (Apache 2 and what else?)
+* Need a policy about acceptable open-source licences for vendored dependencies (Apache 2 and [what else?](https://opensource.org/licenses))
 * Institute a multi-phase review process, including an opportunity for "shadow reviewers" to take a stab before the more experienced reviewer checks it over. Initial vetting, detailed review, final approval.
 * Mine git history to update pools of potential reviewers and add them to component-centric github teams
 * Develop a sustainable process for issue management
