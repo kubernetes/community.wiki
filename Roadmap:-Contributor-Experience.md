@@ -4,7 +4,7 @@ Developing and sustaining a healthy community of contributors is critical to sca
 
 Big problems include:
 * Too many notifications, which are insufficiently targeted and have too little context, as well as missing notifications for important events
-* Too-coarse ACLs
+* [Too-coarse ACLs](https://github.com/kubernetes/contrib/issues/1908)
 * Too many flaky tests
 * Excessive PR rebases
 * Inadequate PR reviewer assignment and processes, with too small a reviewer pool
