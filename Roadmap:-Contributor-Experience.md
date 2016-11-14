@@ -54,6 +54,7 @@ Big problems include:
   * **[Optimize the bot so we can do more](https://github.com/kubernetes/contrib/issues/1406)**
   * ~~**[Issue auto-categorization](https://github.com/kubernetes/kubernetes/issues/24555)**~~
   * ~~**[Automatically add retest-not-required](https://github.com/kubernetes/contrib/issues/915)**~~
+* Automatically unassign inactive issues
 * **[kubernetes.github.io automation](https://github.com/kubernetes/kubernetes.github.io/issues?q=is%3Aopen+is%3Aissue+label%3AAutomation)**
 * **[Evaluate Docker's processes and tools](https://github.com/kubernetes/contrib/issues/1219)**
 * **[PR and issue templates](https://github.com/kubernetes/kubernetes/issues/21437)**
