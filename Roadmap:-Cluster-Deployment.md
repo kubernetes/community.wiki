@@ -161,3 +161,4 @@ Examples:
 * [Platform 9](https://platform9.com/blog/containers-as-a-service-kubernetes-docker/)
 * [GKE](https://cloud.google.com/container-engine/)
 * [Stackpoint.io](https://stackpoint.io/)
+* [Juju][https://jujucharms.com/canonical-kubernetes
