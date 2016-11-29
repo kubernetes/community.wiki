@@ -33,7 +33,7 @@ Big problems include:
 
 ## Tooling
 
-* **[CNCF CLA](https://github.com/kubernetes/kubernetes/issues/27796)** [@foxish]
+* **~~[CNCF CLA](https://github.com/kubernetes/kubernetes/issues/27796)~~**
 * **[Fix test and rebase issues](https://docs.google.com/document/d/1jnGRrZymgnXoVUNnZVER_TOKH_Z11VvsKxlLxU1gg0A/edit#)**
   * [Umbrella issue](https://github.com/kubernetes/kubernetes/issues/24753)
   * ~~**[Stop checking in generated code into the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/8830)**~~
