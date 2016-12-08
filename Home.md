@@ -15,7 +15,7 @@ This is intended to be the home for community-maintained documents and materials
 | 1.2 patch (post 1.2.0)  | Robert Bailey [@roberthbailey](https://github.com/roberthbailey) | [@zmerlynn](https://github.com/zmerlynn) | - | - | 
 | 1.3 minor (up to 1.3.0) | Eric Tune [@erictune](https://github.com/erictune) | NA | - | - | 
 | 1.3 patch (post 1.3.0)  | Fabio Yeon [@fabioy](https://github.com/fabioy) | [@timstclair](https://github.com/timstclair) | - | - | 
-| 1.4 minor (up to 1.4.0) | Phillip Wittrock [@pwittrock](https://github.com/pwittrock)  | __TBD__ | - | - | 
+| 1.4 minor (up to 1.4.0) | Phillip Wittrock [@pwittrock](https://github.com/pwittrock)  | NA | - | - | 
 | 1.4 patch (post 1.4.0) | Jess Frazelle [@jessfraz](https://github.com/jessfraz) | __TBD__ | - | - | 
-| 1.5 minor (up to 1.5.0) | Saad Ali [@saad-ali](https://github.com/saad-ali) | __TBD__ | - | - | 
+| 1.5 minor (up to 1.5.0) | Saad Ali [@saad-ali](https://github.com/saad-ali) | NA | - | - | 
 | 1.5 patch (post 1.5.0) | __TBD__ | __TBD__ | - | - | 
