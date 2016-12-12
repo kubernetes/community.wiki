@@ -7,9 +7,8 @@ Owner: @kubernetes/deployment
 Label: [area/app-config-deployment](https://github.com/kubernetes/kubernetes/labels/area%2Fapp-config-deployment)
 
 Underway:
-* [Report lack of rollout progress](https://github.com/kubernetes/kubernetes/issues/14519)
+* [Migration from adler to fnv](https://github.com/kubernetes/kubernetes/issues/29735)
 * [Server-side cascading deletion](https://github.com/kubernetes/kubernetes/issues/19054)
-* ReplicaSet/ReplicationController unification
 
 Would like to get to soon:
 * [Automatic rollback](https://github.com/kubernetes/kubernetes/issues/23211)
