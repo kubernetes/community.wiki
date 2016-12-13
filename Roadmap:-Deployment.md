@@ -4,7 +4,7 @@
 
 Owner: @kubernetes/deployment
 
-Label: [area/app-config-deployment](https://github.com/kubernetes/kubernetes/labels/area%2Fapp-config-deployment)
+Label: [area/workload-api/deployment](https://github.com/kubernetes/kubernetes/labels/area%2Fworkload-api%2Fdeployment)
 
 Underway:
 * [Migration from adler to fnv](https://github.com/kubernetes/kubernetes/issues/29735)
