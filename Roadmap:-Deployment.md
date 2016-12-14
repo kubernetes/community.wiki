@@ -2,7 +2,7 @@
 
 [Deployment](http://kubernetes.io/docs/user-guide/deployments/) is an API that supports declarative updates of fungible replicas. If you'd like to contribute, please take a look at the [original proposal](https://github.com/kubernetes/kubernetes/blob/master/docs/proposals/deployment.md) and corresponding [kubectl proposal](https://github.com/kubernetes/kubernetes/blob/master/docs/proposals/deploy.md).
 
-Owner: @kubernetes/deployment
+Owner: [@kubernetes/deployment](https://github.com/orgs/kubernetes/teams/deployment)
 
 Label: [area/workload-api/deployment](https://github.com/kubernetes/kubernetes/labels/area%2Fworkload-api%2Fdeployment)
 
