@@ -4,4 +4,6 @@
 
 Owner: @kubernetes/daemonset
 
+Label: [area/workload-api/daemonset](https://github.com/kubernetes/kubernetes/labels/area%2Fworkload-api%2Fdaemonset)
+
 Tracking issue: https://github.com/kubernetes/kubernetes/issues/15310
