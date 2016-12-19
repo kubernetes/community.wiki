@@ -19,3 +19,4 @@ This is intended to be the home for community-maintained documents and materials
 | 1.4 patch (post 1.4.0) | Jess Frazelle [@jessfraz](https://github.com/jessfraz) | __TBD__ | - | - | 
 | 1.5 minor (up to 1.5.0) | Saad Ali [@saad-ali](https://github.com/saad-ali) | NA | - | - | 
 | 1.5 patch (post 1.5.0) | __TBD__ | __TBD__ | - | - | 
+| 1.6 minor (up to 1.6.0) | __TBD__ | __TBD__ | - | - | 
