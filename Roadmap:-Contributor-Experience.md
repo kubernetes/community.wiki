@@ -52,6 +52,7 @@ Big problems include:
   * [Make it easier to update the testing whitelist](https://github.com/kubernetes/kubernetes/issues/29405)
   * Command for assigning/re-assigning PRs and issues
   * **[Optimize the bot so we can do more](https://github.com/kubernetes/contrib/issues/1406)**
+  * Associate all code, tests, docs, etc. with some SIG
   * ~~**[Issue auto-categorization](https://github.com/kubernetes/kubernetes/issues/24555)**~~
   * ~~**[Automatically add retest-not-required](https://github.com/kubernetes/contrib/issues/915)**~~
 * Automatically unassign inactive issues
