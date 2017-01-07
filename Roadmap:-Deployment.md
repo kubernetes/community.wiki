@@ -8,7 +8,6 @@ Label: [area/workload-api/deployment](https://github.com/kubernetes/kubernetes/l
 
 Underway:
 * [Migration from adler to fnv](https://github.com/kubernetes/kubernetes/issues/29735)
-* [Server-side cascading deletion](https://github.com/kubernetes/kubernetes/issues/19054)
 
 Would like to get to soon:
 * [Automatic rollback](https://github.com/kubernetes/kubernetes/issues/23211)
