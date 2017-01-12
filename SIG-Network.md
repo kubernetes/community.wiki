@@ -8,7 +8,7 @@ Follow-up notes with action items from the meeting are typically posted to the [
 [With Zoom](https://zoom.us/j/5806599998), using meeting ID `5806599998`.
 
 ### Records ###
-Meetings are often recorded and available on YouTube.  Minutes are kept in the group's [Agenda Google Doc](https://docs.google.com/document/d/1_w77-zG_Xj0zYvEMfQZTQ-wPP4kXkpGD8smVtW_qqWM).
+Meetings are often recorded and available on [YouTube](https://www.youtube.com/playlist?list=PL69nYSiGNLP2E8vmnqo5MwPOY25sDWIxb).  Minutes are kept in the group's [Agenda Google Doc](https://docs.google.com/document/d/1_w77-zG_Xj0zYvEMfQZTQ-wPP4kXkpGD8smVtW_qqWM).
 
 ## Google Group ##
 Most discussion happens [on the Google Group](https://groups.google.com/forum/#!forum/kubernetes-sig-network) and the weekly meetings help more quickly resolve issues that come up in PRs or on the group.
