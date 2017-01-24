@@ -1,4 +1,7 @@
-Owner: @kubernetes/contributor-experience, kubernetes-wg-contribex@googlegroups.com
+Note: This page is obsolete and will be removed. Please see instead the [Contributor Experience README](https://github.com/kubernetes/community/blob/master/sig-contribx/README.md).
+
+
+Owner: kubernetes-wg-contribex@googlegroups.com
 
 Developing and sustaining a healthy community of contributors is critical to scaling the project and growing the ecosystem. We need to ensure our contributors are happy and productive, we need to break the [commit-rate ceiling we hit in July 2015](https://github.com/kubernetes/kubernetes/graphs/contributors), and we need to get the monotonically growing PR merge latency and numbers of open PRs and issues under control. 
 
@@ -49,7 +52,7 @@ Big problems include:
   * [Automatic label application](https://github.com/kubernetes/kubernetes/issues/24169)
   * [Tie github notifications to labels](https://github.com/kubernetes/contrib/issues/1390)
   * [Detect new contributors](https://github.com/kubernetes/contrib/issues/1090)
-  * [Make it easier to update the testing whitelist](https://github.com/kubernetes/kubernetes/issues/29405)
+  * ~~[Make it easier to update the testing whitelist](https://github.com/kubernetes/kubernetes/issues/29405)~~
   * Command for assigning/re-assigning PRs and issues
   * **[Optimize the bot so we can do more](https://github.com/kubernetes/contrib/issues/1406)**
   * Associate all code, tests, docs, etc. with some SIG
@@ -66,7 +69,7 @@ Big problems include:
   * [Test owner dashboard](https://github.com/kubernetes/kubernetes/issues/24759)
   * [Measure build time](https://github.com/kubernetes/kubernetes/issues/3120)
   * Stackoverflow dashboard of unanswered questions
-  * **[Personal PR activity dashboards](https://github.com/kubernetes/contrib/issues/1413)**
+  * ~~**[Personal PR activity dashboards](https://github.com/kubernetes/contrib/issues/1413)**~~
 * [Run pre-commit checkers as tests instead](https://github.com/kubernetes/kubernetes/issues/15630)
 * [golint](https://github.com/kubernetes/kubernetes/pull/27911)
 * [Recommend a github CLI](https://github.com/kubernetes/contrib/issues/1229)
@@ -90,7 +93,7 @@ Big problems include:
     * [mixu](https://github.com/mixu/gr)
     * [murepo](https://github.com/fabioz/mu-repo)
     * [myrepos](https://github.com/joeyh/myrepos)
-  * **Move docs/{devel,proposals,design} out of the kubernetes repo** (to community, probably)
+  * ~~**Move docs/{devel,proposals,design} out of the kubernetes repo** (to community, probably)~~
   * [Move cloudproviders out of the kubernetes repo](https://github.com/kubernetes/kubernetes/issues/2770)
   * [Move code in contrib to more specific repos](https://github.com/kubernetes/contrib/issues/762)
     * Find a home for project tools, such as mungegithub
@@ -100,9 +103,9 @@ Big problems include:
 ## Process and policy
 
 * Need a policy/procedure for donated code (e.g., kubernetes-anywhere, kompose, kargo)
-* Need a policy about acceptable open-source licences for vendored dependencies (Apache 2 and [what else?](https://opensource.org/licenses))
-* Institute a multi-phase review process, including an opportunity for "shadow reviewers" to take a stab before the more experienced reviewer checks it over. Initial vetting, detailed review, final approval.
-* Mine git history to update pools of potential reviewers and add them to component-centric github teams
+* ~~Need a policy about acceptable open-source licences for vendored dependencies (Apache 2 and [what else?](https://opensource.org/licenses))~~
+* ~~Institute a multi-phase review process, including an opportunity for "shadow reviewers" to take a stab before the more experienced reviewer checks it over. Initial vetting, detailed review, final approval.~~
+* ~~Mine git history to update pools of potential reviewers and add them to component-centric github teams~~
 * Develop a sustainable process for issue management
 * Develop a code "readability" / onboarding process, to ensure that contributors know our conventions and standards with respect to testing, docs, etc. Fix some number of project-health issues.
 * Develop a "karma" system
@@ -113,7 +116,7 @@ Big problems include:
   * Decide linkage (or not) to github perms
 * Clear criteria for removing maintainers
 * Cleanup help-wanted labels, maybe subcategorize them, and ensure the issues are actionable by new contributors
-* Establish a convention for assigning issues to organization non-members (e.g., assigning to a bot)
+* ~~Establish a convention for assigning issues to organization non-members (e.g., assigning to a bot)~~
 * Institute design/API reviews
 * Earn a [core infrastructure best practices badge](https://bestpractices.coreinfrastructure.org/)
 
