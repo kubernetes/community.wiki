@@ -1,5 +1,6 @@
 Note: This page is obsolete and will be removed. Please see instead the [Contributor Experience README](https://github.com/kubernetes/community/blob/master/sig-contribx/README.md).
 
+[Doc with early (2015) ideas](https://docs.google.com/document/d/1Z_yfylLugXpE8RchHxKCXl_6esyywyxyF939v22ARjU/edit#)
 
 Owner: kubernetes-wg-contribex@googlegroups.com
 
