@@ -46,6 +46,7 @@ Build your release binary for the following targets:
 - linux-386
 - linux-amd64
 - linux-armv6l
+- linux-ppc64le
 - windows-amd64
 
 ### Packaging
