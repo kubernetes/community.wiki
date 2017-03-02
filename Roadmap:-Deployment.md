@@ -2,7 +2,7 @@
 
 [Deployment](http://kubernetes.io/docs/user-guide/deployments/) is an API that supports declarative updates of fungible replicas. If you'd like to contribute, please take a look at the [original proposal](https://github.com/kubernetes/kubernetes/blob/master/docs/proposals/deployment.md) and corresponding [kubectl proposal](https://github.com/kubernetes/kubernetes/blob/master/docs/proposals/deploy.md).
 
-Owner: [@kubernetes/deployment](https://github.com/orgs/kubernetes/teams/deployment)
+Owner: [@kubernetes/sig-apps-feature-requests](https://github.com/orgs/kubernetes/teams/sig-apps-feature-requests)
 
 Label: [area/workload-api/deployment](https://github.com/kubernetes/kubernetes/labels/area%2Fworkload-api%2Fdeployment)
 
@@ -14,9 +14,6 @@ Would like to get to soon:
 * [ConfigMap rollout](https://github.com/kubernetes/kubernetes/issues/22368)
 * [Infant-mortality detection](https://github.com/kubernetes/kubernetes/issues/18568)
 * [User-defined strategies](https://github.com/kubernetes/kubernetes/issues/14510)
-* Reconsider defaults
-  * [revisionHistoryLimit](https://github.com/kubernetes/kubernetes/issues/23597)
-  * [maxUnavailabe](https://github.com/kubernetes/kubernetes/issues/23304)
 * [Consider renaming `undo` to `rollback`](https://github.com/kubernetes/kubernetes/issues/25236)
 
 Other possibilities:
