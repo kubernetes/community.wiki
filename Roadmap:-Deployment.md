@@ -7,17 +7,17 @@ Owner: [@kubernetes/sig-apps-feature-requests](https://github.com/orgs/kubernete
 Label: [area/workload-api/deployment](https://github.com/kubernetes/kubernetes/labels/area%2Fworkload-api%2Fdeployment)
 
 Underway:
-* [Migration from adler to fnv](https://github.com/kubernetes/kubernetes/issues/29735)
+* [Migration to a stable hashing algorithm](https://github.com/kubernetes/kubernetes/issues/29735)
 
 Would like to get to soon:
-* [Automatic rollback](https://github.com/kubernetes/kubernetes/issues/23211)
+* [Auto-pause](https://github.com/kubernetes/kubernetes/issues/11505)
 * [ConfigMap rollout](https://github.com/kubernetes/kubernetes/issues/22368)
 * [Infant-mortality detection](https://github.com/kubernetes/kubernetes/issues/18568)
 * [User-defined strategies](https://github.com/kubernetes/kubernetes/issues/14510)
 * [Consider renaming `undo` to `rollback`](https://github.com/kubernetes/kubernetes/issues/25236)
 
 Other possibilities:
-* [Auto-pause](https://github.com/kubernetes/kubernetes/issues/11505)
+* [Automatic rollback](https://github.com/kubernetes/kubernetes/issues/23211)
 * [Hooks](https://github.com/kubernetes/kubernetes/issues/14512)
 * [Rolling restart](https://github.com/kubernetes/kubernetes/issues/13488)
 * [In-place updates](https://github.com/kubernetes/kubernetes/issues/9043)
