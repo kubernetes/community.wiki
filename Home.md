@@ -21,3 +21,4 @@ This is intended to be the home for community-maintained documents and materials
 | 1.5 patch (post 1.5.0) | Saad Ali [@saad-ali](https://github.com/saad-ali) until 1.5.3. Marcin Wielgus [@mwielgus](https://github.com/mwielgus) post 1.5.3 | Saad Ali [@saad-ali](https://github.com/saad-ali) | - | - | 
 | 1.6 minor (up to 1.6.0) | Dan Gillespie [@ethernetdan](https://github.com/ethernetdan) | Anthony Yeh [@enisoc](https://github.com/enisoc) | - | - | 
 | 1.6 patch (post 1.6.0) | Anthony Yeh [@enisoc](https://github.com/enisoc) | NA | - | - |
+| 1.7 | See [kubernetes/features/release-1.7/release_team.md](https://github.com/kubernetes/features/blob/master/release-1.7/release_team.md) |
