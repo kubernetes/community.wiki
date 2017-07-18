@@ -2,6 +2,8 @@
 
 ## Automated testing health
 
+### Open issues
+
 - [ ] Add SIG labels to each of the e2e tests.
   - We had a fixit to do this, but many still don't have labels.  Who owns these tests?
   - Owner: ???
@@ -17,8 +19,4 @@
   - Owner: ???
 - [ ] [Kubectl skew tests](https://k8s-testgrid.appspot.com/master-kubectl-skew#gce-1.7-master-cvm&sort-by-failures=) are flaky 
   - Owner: @pwittrock
-
-- Stop running any tests or test-jobs that don't have owners
-- Reduce flaky-ness
-
 
