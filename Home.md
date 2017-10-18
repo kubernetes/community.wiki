@@ -25,3 +25,5 @@ This is intended to be the home for community-maintained documents and materials
 | 1.7 patch (post 1.7.0) | Wojciech Tyczynski [@wojtek-t](https://github.com/wojtek-t) | NA | - | - | 
 | 1.8 minor (up to 1.8.0) | Jaice Singer DuMars [@jdumars](https://github.com/jdumars) | Caleb Miles [@calebamiles](https://github.com/calebamiles) | - | - |
 | 1.8 patch (post 1.8.0) | Joe Betz [@jpbetz](https://github.com/jpbetz) | NA | - | - | 
+| 1.9 minor (up to 1.9.0) | Anthony Yeh [@enisoc](https://github.com/enisoc) | Jaice Singer DuMars [@jdumars](https://github.com/jdumars) | - | - |
+| 1.9 patch (post 1.9.0) | Mehdy Bohlool [@mbohlool](https://github.com/mbohlool) | NA | - | - |
