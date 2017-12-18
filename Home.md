@@ -4,4 +4,4 @@ This is wiki deprecated and intended to be turned off once an appropriate home h
 
 # Release Managers
 
-Are now at https://github.com/kubernetes/sig-release/blob/master/release-managers.md
+Are now at https://git.k8s.io/sig-release/release-managers.md
