@@ -1,1 +1,0 @@
-Please see https://github.com/kubernetes/community/blob/master/sig-cli/CONTRIBUTING.md
